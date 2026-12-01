@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-01",
+  "baselineCommit": "07824dc3d5b5e88e38981acabc2345879c5c53f6",
+  "before": {
+    "shops": 315,
+    "items": 6658
+  },
+  "after": {
+    "shops": 315,
+    "items": 6664
+  },
+  "baselineItemIdsSha256": "0fffc7b17759a35038a5851e1d343d7d5d7ee3b24e55777d340d1957853d0f05",
+  "baselineShopIdsSha256": "54343faff3deb2d1f92d18bb0871357e3be41216dac2fe4113e3e012e3c3939e",
+  "summary": {
+    "editedItems": 20,
+    "priceChanges": 2,
+    "addedItems": 6,
+    "editedShops": 10
+  },
+  "byEra": {
+    "modern": {
+      "shops": 195,
+      "items": 4117
+    },
+    "showa": {
+      "shops": 30,
+      "items": 636
+    },
+    "victorian": {
+      "shops": 30,
+      "items": 636
+    },
+    "america-1920s": {
+      "shops": 30,
+      "items": 639
+    },
+    "heisei": {
+      "shops": 30,
+      "items": 636
+    }
+  },
+  "sources": [
+    {
+      "id": "maff-meat-eggs-20261109",
+      "title": "農林水産省 食品価格動向調査（食肉・鶏卵）2026年11月",
+      "url": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-72.pdf",
+      "catalogUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/index.html",
+      "accessed": "2026-12-01",
+      "period": "2026-11-09/2026-11-11",
+      "pages": [
+        1,
+        2
+      ],
+      "sha256": "941a8a54f0fba74a8c216f6ec7eef49bd99bc2a79ee7526fbcda4b4b8f45cc6d",
+      "type": "official-statistics",
+      "observed": "税込・特売を除く全国470店舗の単純平均。混合サイズ鶏卵10個311円、豚ロース292円/100g、鶏もも156円/100g。原表1・2ページを画像で確認。豚・鶏は原則国産で、輸入品のみ扱う店では輸入品も対象。",
+      "limits": "12月1日時点の最新公表は11月調査。次回公表予定12月15日。地域別や小包装の実売価格ではない。豚こま・挽肉は比較品目と異なる。"
+    },
+    {
+      "id": "hottomotto-chiba-20261201",
+      "title": "ほっともっと 千葉県メニュー",
+      "url": "https://www.hottomotto.com/menu_list/index/12",
+      "detailUrl": "https://www.hottomotto.com/menu_list/view/12/2662",
+      "accessed": "2026-12-01",
+      "type": "official-menu",
+      "observed": "税込でのり弁当480円、唐揚げ四個弁当640円とおかずのみ540円、生姜焼き弁当700円とおかずのみ600円。のり弁当詳細は大盛り追加60円。",
+      "limits": "地域・店舗で取扱いが異なる。改定適用日とご飯の重量は未確認。14〜18時のおかず割引は通常価格に適用していない。唐揚げ詳細ページは取得失敗し一覧で確認。"
+    },
+    {
+      "id": "yayoiken-ginger-20261201",
+      "title": "やよい軒 しょうが焼定食",
+      "url": "https://www.yayoiken.com/menu_list/view/8/672",
+      "accessed": "2026-12-01",
+      "type": "official-menu",
+      "observed": "該当地域の税込価格890円。白ご飯のおかわり無料の条件も確認。",
+      "limits": "改定適用日と主菜の重量は未確認。架空店へ無料おかわり制度は転用しない。"
+    },
+    {
+      "id": "lawson100-kanto-future-20261202",
+      "title": "ローソンストア100 関東価格案内",
+      "url": "https://store100.lawson.co.jp/special/campaign/2026/valueprice/pdf/kanto_2612.pdf",
+      "accessed": "2026-12-01",
+      "type": "excluded-future-offer",
+      "observed": "表紙に2026年12月2日〜2027年1月5日と記載。",
+      "limits": "参照日の翌日からの案内のため、12月1日現在の価格根拠から除外。商品価格の原表画像の確認は行っていない。"
+    }
+  ],
+  "checks": [
+    {
+      "shopId": "supermarket-1",
+      "itemIds": [
+        "supermarket-1-item-4"
+      ],
+      "decision": "price-retained-not-directly-comparable",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "reason": "全国平均の豚ロース292円・鶏もも156円/100gは主に国産品。部位・産地が一致しない既存商品を同じ価格に揃えない。"
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemIds": [
+        "supermarket-1-curated-1"
+      ],
+      "decision": "price-retained-not-directly-comparable",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "reason": "全国平均の豚ロース292円・鶏もも156円/100gは主に国産品。部位・産地が一致しない既存商品を同じ価格に揃えない。"
+    },
+    {
+      "shopId": "supermarket-2",
+      "itemIds": [
+        "supermarket-2-curated-2"
+      ],
+      "decision": "price-retained-not-directly-comparable",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "reason": "全国平均の豚ロース292円・鶏もも156円/100gは主に国産品。部位・産地が一致しない既存商品を同じ価格に揃えない。"
+    },
+    {
+      "shopId": "supermarket-3",
+      "itemIds": [
+        "supermarket-3-original-2"
+      ],
+      "decision": "price-retained-not-directly-comparable",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "reason": "全国平均の豚ロース292円・鶏もも156円/100gは主に国産品。部位・産地が一致しない既存商品を同じ価格に揃えない。"
+    },
+    {
+      "shopId": "bento-1",
+      "itemIds": [
+        "bento-1-item-1",
+        "bento-1-item-2",
+        "bento-1-item-3",
+        "bento-1-item-11"
+      ],
+      "decision": "price-retained",
+      "sources": [
+        "hottomotto-chiba-20261201"
+      ],
+      "reason": "千葉県の公式メニューはのり480円、唐揚げ四個640円、生姜焼き700円、大盛り60円。架空店の分量・店格が同一ではなく、既存の弁当450〜720円と増量80〜90円を維持。公式店のご飯重量は確認していない。"
+    },
+    {
+      "shopId": "bento-2",
+      "itemIds": [
+        "bento-2-item-2",
+        "bento-2-item-3",
+        "bento-2-item-11"
+      ],
+      "decision": "price-retained",
+      "sources": [
+        "hottomotto-chiba-20261201"
+      ],
+      "reason": "千葉県の公式メニューはのり480円、唐揚げ四個640円、生姜焼き700円、大盛り60円。架空店の分量・店格が同一ではなく、既存の弁当450〜720円と増量80〜90円を維持。公式店のご飯重量は確認していない。"
+    },
+    {
+      "shopId": "bento-3",
+      "itemIds": [
+        "bento-3-staple-1",
+        "bento-3-staple-3",
+        "bento-3-staple-9"
+      ],
+      "decision": "price-retained",
+      "sources": [
+        "hottomotto-chiba-20261201"
+      ],
+      "reason": "千葉県の公式メニューはのり480円、唐揚げ四個640円、生姜焼き700円、大盛り60円。架空店の分量・店格が同一ではなく、既存の弁当450〜720円と増量80〜90円を維持。公式店のご飯重量は確認していない。"
+    },
+    {
+      "shopId": "teishoku-1",
+      "itemIds": [
+        "teishoku-1-item-1"
+      ],
+      "decision": "price-retained",
+      "sources": [
+        "yayoiken-ginger-20261201"
+      ],
+      "reason": "公式のしょうが焼定食890円を比較例として確認。既存850円は維持。主菜の重量やおかわり条件が一致しないため、定食店全体の価格を確認済みとはしない。"
+    }
+  ],
+  "sourceRegister": "docs/catalog-review.md",
+  "scope": "全件のID・通貨・分類・設定年・非負整数価格・件数を構造走査。未照合だった現代の卵・肉・昼食を部分照合。スーパー3店、弁当3店、定食3店の数量・条件と、学食1店の完成した丼の分類を修正。各店の全商品価格や学食の実売価格を確認済みとはしない。歴史4時代の価格は再照合していない。",
+  "remainingCandidates": [],
+  "unverified": [
+    {
+      "groups": [
+        "modern/supermarket"
+      ],
+      "reason": "豚こま・挽肉、産地未固定の鶏ももと六個卵の直接実売価格は未確認。部位・品質が揃う資料を引き継ぐ。"
+    },
+    {
+      "groups": [
+        "modern/bento",
+        "modern/teishoku",
+        "modern/student-cafeteria"
+      ],
+      "reason": "部分的な比較例のみ。公式店と架空店の主菜重量は一致を確認していない。学食価格は未照合。その他の麺・食堂・飲食カテゴリも未照合が残る。"
+    },
+    {
+      "groups": [
+        "showa",
+        "victorian/confectionery",
+        "victorian/stationery",
+        "america-1920s/delicatessen",
+        "america-1920s/cinema"
+      ],
+      "reason": "前回までの未確認範囲を継続。数量を定義しただけの商品の史料照合日を更新しない。"
+    }
+  ],
+  "nextTargets": [
+    "昭和の飲食店：1968年のメニュー・広告とビールの一次統計。未照合の店種を優先",
+    "1890年の菓子・文具、1926年のデリ・映画館売店の数量付き小売価格",
+    "現代の未照合の学食・麺類、肉の部位・産地が一致する資料",
+    "部分照合が古い現代の米・牛乳・おにぎりを再確認。卵は12月15日以降の次回統計へ"
+  ],
+  "changes": [
+    {
+      "shopId": "bento-1",
+      "itemId": "bento-1-item-2",
+      "before": {
+        "description": "醤油味の唐揚げ四個入り。"
+      },
+      "after": {
+        "description": "醤油味の唐揚げ四個と白ご飯200g、付け合わせを詰めた弁当一個。ご飯は炊飯後の重さ。"
+      },
+      "reason": "弁当一個の内容を定義。四個入りは既存設定、ご飯200gは架空店の仕様。公式店の分量を再現したものではない。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-1",
+      "itemId": "bento-1-item-11",
+      "before": {
+        "description": "弁当のご飯を増量。"
+      },
+      "after": {
+        "description": "弁当一個のご飯を炊飯後100g増やす追加料金。通常200gから300gになる。おかずは増えない。"
+      },
+      "reason": "増量だけの料金を、弁当一食やご飯単品と区別。既存80〜90円は維持する。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-1",
+      "itemId": "bento-1-item-12",
+      "before": {
+        "description": "容器一杯の炊きたてご飯。"
+      },
+      "after": {
+        "description": "炊飯後200gの白ご飯を容器一個に詰める単品。おかずは含まない。"
+      },
+      "reason": "単品一個の分量と別売条件を定義。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-2",
+      "itemId": "bento-2-item-2",
+      "before": {
+        "description": "醤油味の唐揚げ四個入り。"
+      },
+      "after": {
+        "description": "醤油味の唐揚げ四個と白ご飯200g、付け合わせを詰めた弁当一個。ご飯は炊飯後の重さ。"
+      },
+      "reason": "弁当一個の内容を定義。四個入りは既存設定、ご飯200gは架空店の仕様。公式店の分量を再現したものではない。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-2",
+      "itemId": "bento-2-item-11",
+      "before": {
+        "description": "弁当のご飯を増量。"
+      },
+      "after": {
+        "description": "弁当一個のご飯を炊飯後100g増やす追加料金。通常200gから300gになる。おかずは増えない。"
+      },
+      "reason": "増量だけの料金を、弁当一食やご飯単品と区別。既存80〜90円は維持する。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-2",
+      "itemId": "bento-2-item-12",
+      "before": {
+        "description": "容器一杯の炊きたてご飯。"
+      },
+      "after": {
+        "description": "炊飯後200gの白ご飯を容器一個に詰める単品。おかずは含まない。"
+      },
+      "reason": "単品一個の分量と別売条件を定義。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-3",
+      "itemId": "bento-3-staple-3",
+      "before": {
+        "description": "醤油味の唐揚げ四個入り。"
+      },
+      "after": {
+        "description": "醤油味の唐揚げ四個と白ご飯200g、付け合わせを詰めた弁当一個。ご飯は炊飯後の重さ。"
+      },
+      "reason": "弁当一個の内容を定義。四個入りは既存設定、ご飯200gは架空店の仕様。公式店の分量を再現したものではない。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-3",
+      "itemId": "bento-3-original-7",
+      "before": {
+        "description": "弁当の白飯をしらすと青菜のご飯に替える。"
+      },
+      "after": {
+        "description": "白飯を含む弁当一個のご飯を、炊飯後200gのしらすと青菜の混ぜご飯へ替える追加料金。大盛りを併用する場合は増量料金も必要。"
+      },
+      "reason": "白飯の変更が対象であることと、大盛りの料金を別に数える条件を明記。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-3",
+      "itemId": "bento-3-staple-9",
+      "before": {
+        "description": "弁当のご飯を増量。"
+      },
+      "after": {
+        "description": "弁当一個のご飯を炊飯後100g増やす追加料金。通常200gから300gになる。おかずは増えない。"
+      },
+      "reason": "増量だけの料金を、弁当一食やご飯単品と区別。既存80〜90円は維持する。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "bento-3",
+      "itemId": "bento-3-staple-11",
+      "before": {
+        "description": "容器一杯の炊きたてご飯。"
+      },
+      "after": {
+        "description": "炊飯後200gの白ご飯を容器一個に詰める単品。おかずは含まない。"
+      },
+      "reason": "単品一個の分量と別売条件を定義。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "itemId": "student-cafeteria-1-curated-1",
+      "before": {
+        "description": "食べ盛り向けの鶏カツとご飯。",
+        "kind": "addon",
+        "recommendationGroup": null
+      },
+      "after": {
+        "description": "鶏カツと炊飯後300gのご飯を盛った丼一杯。620円は大盛り分を含む一食の価格。",
+        "kind": "food",
+        "recommendationGroup": "main"
+      },
+      "reason": "完成した丼を追加料金に分類していた誤りを修正。大盛りという語だけでaddonにしない。ご飯量は架空店の仕様であり学食の実売価格は未照合。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemId": "supermarket-1-item-1",
+      "before": {
+        "price": 258
+      },
+      "after": {
+        "price": 298
+      },
+      "reason": "11月9〜11日の通常卵10個の税込全国平均311円を参考に、安価な架空店として298円へ見直す。従来の258円を誤記とは断定しない。10月平均312円からの値上がりを理由にした変更ではない。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemId": "supermarket-1-item-4",
+      "before": {
+        "description": "小分け料理に便利な薄切り肉。"
+      },
+      "after": {
+        "description": "複数の部位を含む豚の薄切り肉。加熱調理前の正味200g入り一パック。"
+      },
+      "reason": "重量が生肉の正味量であることを明記。豚こま・挽肉はロース統計と部位が一致せず、既存の鶏ももも産地が固定されていないため価格は維持。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemId": "supermarket-1-curated-1",
+      "before": {
+        "description": "家族の夕食向けの大きめパック。"
+      },
+      "after": {
+        "description": "家族の夕食向けの大きめパック。加熱調理前の正味600g入り。産地は入荷ごとの表示で確認する。"
+      },
+      "reason": "重量が生肉の正味量であることを明記。豚こま・挽肉はロース統計と部位が一致せず、既存の鶏ももも産地が固定されていないため価格は維持。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "supermarket-2",
+      "itemId": "supermarket-2-curated-2",
+      "before": {
+        "description": "一人分に使いやすい小パック。"
+      },
+      "after": {
+        "description": "一人分に使いやすい豚挽肉。加熱調理前の正味100g入り一パック。"
+      },
+      "reason": "重量が生肉の正味量であることを明記。豚こま・挽肉はロース統計と部位が一致せず、既存の鶏ももも産地が固定されていないため価格は維持。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "supermarket-3",
+      "itemId": "supermarket-3-original-2",
+      "before": {
+        "description": "一〜二人の料理に使いやすい小分け肉。"
+      },
+      "after": {
+        "description": "複数の部位を含む豚の薄切り肉。加熱調理前の正味150g入り一パック。"
+      },
+      "reason": "重量が生肉の正味量であることを明記。豚こま・挽肉はロース統計と部位が一致せず、既存の鶏ももも産地が固定されていないため価格は維持。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "supermarket-3",
+      "itemId": "supermarket-3-staple-1",
+      "before": {
+        "price": 258
+      },
+      "after": {
+        "price": 298
+      },
+      "reason": "11月9〜11日の通常卵10個の税込全国平均311円を参考に、安価な架空店として298円へ見直す。従来の258円を誤記とは断定しない。10月平均312円からの値上がりを理由にした変更ではない。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "teishoku-1",
+      "itemId": "teishoku-1-item-9",
+      "before": {
+        "description": "定食のご飯を増量。"
+      },
+      "after": {
+        "description": "定食のご飯を炊飯後100g増やし、180gから280gにする追加料金。主菜や汁物は増えない。"
+      },
+      "reason": "増量の対象と一回の量を明記。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "teishoku-1",
+      "itemId": "teishoku-1-item-14",
+      "before": {
+        "description": "食事注文時の小さな一杯。"
+      },
+      "after": {
+        "description": "食事を注文した人が追加で頼めるコーヒー一杯150ml。食事代は別。"
+      },
+      "reason": "既存の食事注文条件を保ち、分量と別料金を明記。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    },
+    {
+      "shopId": "teishoku-3",
+      "itemId": "teishoku-3-original-1",
+      "before": {
+        "description": "焼き魚、納豆、ご飯と味噌汁。午前10時まで。"
+      },
+      "after": {
+        "description": "焼き魚、納豆、ご飯と味噌汁。営業日の6:30から10:00まで提供。"
+      },
+      "reason": "店舗の開店時刻と既存の午前10時までという条件を一致させる。",
+      "sources": [],
+      "basis": "quantity-clarification"
+    }
+  ],
+  "shopChanges": [
+    {
+      "shopId": "bento-1",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "税込・容器代込み。弁当は一個の価格で、ご飯は炊飯後200gを含みます。別の量を記した品は説明を優先します。大盛り・ご飯変更は弁当への追加料金です。「おかずのみ」にはご飯が付かず、ご飯単品は別料金です。"
+      },
+      "reason": "弁当・単品・増量の会計条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-2",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "税込・容器代込み。弁当は一個の価格で、ご飯は炊飯後200gを含みます。別の量を記した品は説明を優先します。大盛り・ご飯変更は弁当への追加料金です。「おかずのみ」にはご飯が付かず、ご飯単品は別料金です。"
+      },
+      "reason": "弁当・単品・増量の会計条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-3",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "税込・容器代込み。弁当は一個の価格で、ご飯は炊飯後200gを含みます。別の量を記した品は説明を優先します。大盛り・ご飯変更は弁当への追加料金です。「おかずのみ」にはご飯が付かず、ご飯単品は別料金です。"
+      },
+      "reason": "弁当・単品・増量の会計条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-1",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "税込価格。定食は主菜・通常は炊飯後180gのご飯・汁物一杯を含みます。汁物や小鉢の種類は各品の説明を優先します。単品の小鉢・飲料や、記載された追加料金は別です。提供時間を記した品はその時間帯のみ注文できます。"
+      },
+      "reason": "定食に含まれる範囲と時間条件を明記。ご飯180gは架空店の仕様であり、公式チェーンの量・無料おかわり制度は転用しない。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-2",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "税込価格。定食は主菜・通常は炊飯後180gのご飯・汁物一杯を含みます。汁物や小鉢の種類は各品の説明を優先します。単品の小鉢・飲料や、記載された追加料金は別です。提供時間を記した品はその時間帯のみ注文できます。選べる小鉢二品も定食に含みます。小鉢をさらに追加する場合は単品料金です。"
+      },
+      "reason": "定食に含まれる範囲と時間条件を明記。ご飯180gは架空店の仕様であり、公式チェーンの量・無料おかわり制度は転用しない。 既存の接客設定にある選べる小鉢二品を維持し、定食に含むと明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-3",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "税込価格。定食は主菜・通常は炊飯後180gのご飯・汁物一杯を含みます。汁物や小鉢の種類は各品の説明を優先します。単品の小鉢・飲料や、記載された追加料金は別です。提供時間を記した品はその時間帯のみ注文できます。"
+      },
+      "reason": "定食に含まれる範囲と時間条件を明記。ご飯180gは架空店の仕様であり、公式チェーンの量・無料おかわり制度は転用しない。",
+      "sources": [],
+      "basis": "editorial-setting"
+    }
+  ],
+  "additions": [
+    {
+      "shopId": "supermarket-1",
+      "sectionId": "supermarket-1-section-1",
+      "item": {
+        "id": "supermarket-1-review-20261201-1",
+        "name": "国産豚ロース 生姜焼き用200g",
+        "price": 598,
+        "kind": "goods",
+        "description": "国産の豚ロース薄切り。加熱調理前の正味200g入り一パック。味付け前の生肉。",
+        "recommendationGroup": "goods"
+      },
+      "reason": "全国平均292円/100gを200gに換算すると584円。包装販売する架空商品として598円を設定。こま肉との部位の違いを選べる品を追加。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "supermarket-2",
+      "sectionId": "supermarket-2-section-1",
+      "item": {
+        "id": "supermarket-2-review-20261201-1",
+        "name": "国産鶏もも肉 300g",
+        "price": 478,
+        "kind": "goods",
+        "description": "国産の鶏もも肉。加熱調理前の正味300g入り一パック。少人数の炒め物や煮物用。",
+        "recommendationGroup": "goods"
+      },
+      "reason": "主に国産の調査平均156円/100gから300gで468円を参考に478円とした。国産品だけの平均や特定店舗の実売価格ではない。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "supermarket-3",
+      "sectionId": "supermarket-3-section-1",
+      "item": {
+        "id": "supermarket-3-review-20261201-1",
+        "name": "卵 六個",
+        "price": 188,
+        "kind": "goods",
+        "description": "サイズ混合の通常飼育卵、六個入り一パック。少量を使う家庭向け。銘柄卵や平飼い卵ではない。",
+        "recommendationGroup": "goods"
+      },
+      "reason": "10個平均311円の六個換算186.6円を参考に、架空の少量包装を188円とした。六個パックの直接価格は未確認。",
+      "sources": [
+        "maff-meat-eggs-20261109"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "bento-1",
+      "sectionId": "bento-1-section-2",
+      "item": {
+        "id": "bento-1-review-20261201-1",
+        "name": "唐揚げ四個 おかずのみ",
+        "price": 490,
+        "kind": "food",
+        "description": "唐揚げ弁当と同じ醤油味の唐揚げ四個と付け合わせ。ご飯を含まない一人前の容器。",
+        "recommendationGroup": "side"
+      },
+      "reason": "公式の唐揚げ弁当640円とおかずのみ540円の差100円を参考に、既存弁当590円から100円引いた架空価格。ご飯を自宅で用意する場合の選択肢を追加。",
+      "sources": [
+        "hottomotto-chiba-20261201"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "bento-2",
+      "sectionId": "bento-2-section-2",
+      "item": {
+        "id": "bento-2-review-20261201-1",
+        "name": "生姜焼き おかずのみ",
+        "price": 620,
+        "kind": "food",
+        "description": "生姜焼き弁当と同じ豚肉と玉ねぎの炒め物、付け合わせを一人前。ご飯は含まない。",
+        "recommendationGroup": "side"
+      },
+      "reason": "公式の生姜焼き弁当700円とおかずのみ600円の差100円を参考に、既存弁当720円から100円引いた架空価格。肉の量は公式店と同一とはしない。",
+      "sources": [
+        "hottomotto-chiba-20261201"
+      ],
+      "basis": "reference-based-estimate"
+    },
+    {
+      "shopId": "bento-3",
+      "sectionId": "bento-3-section-2",
+      "item": {
+        "id": "bento-3-review-20261201-1",
+        "name": "焼き鮭と煮物 おかずのみ",
+        "price": 650,
+        "kind": "food",
+        "description": "焼き鮭弁当と同じ焼き鮭一切れと小さな煮物を一人前。ご飯は含まない。",
+        "recommendationGroup": "side"
+      },
+      "reason": "ご飯なしの魚のおかずを追加。公式の肉弁当とおかずのみの差100円を参考に、既存の焼き鮭弁当750円から100円引いた創作。鮭の公式価格の直接照合ではない。",
+      "sources": [
+        "hottomotto-chiba-20261201"
+      ],
+      "basis": "reference-based-estimate"
+    }
+  ],
+  "validation": {
+    "tests": {
+      "passed": 39,
+      "failed": 0
+    },
+    "productionBuild": "passed (includes TypeScript)",
+    "catalogAudit": {
+      "shops": 315,
+      "items": 6664,
+      "errors": 0,
+      "candidates": 0
+    },
+    "pagesPaths": [
+      "/",
+      "/machikado-menu-catalog/"
+    ],
+    "lint": {
+      "baseline": 82,
+      "current": 82,
+      "comparison": "same filename/rule counts"
+    },
+    "ui": "not-verified: no browser available; native app enumeration timed out",
+    "regression": [
+      "stable IDs",
+      "default modern era",
+      "search",
+      "recommendations",
+      "currency totals",
+      "exports",
+      "backup round trip",
+      "invalid backup handling"
+    ]
+  }
+}

@@ -38,7 +38,7 @@
               "id": "bento-1-item-2",
               "name": "唐揚げ弁当",
               "price": 590,
-              "description": "醤油味の唐揚げ四個入り。",
+              "description": "醤油味の唐揚げ四個と白ご飯200g、付け合わせを詰めた弁当一個。ご飯は炊飯後の重さ。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -120,6 +120,14 @@
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "side"
+            },
+            {
+              "id": "bento-1-review-20261201-1",
+              "name": "唐揚げ四個 おかずのみ",
+              "price": 490,
+              "kind": "food",
+              "description": "唐揚げ弁当と同じ醤油味の唐揚げ四個と付け合わせ。ご飯を含まない一人前の容器。",
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -131,7 +139,7 @@
               "id": "bento-1-item-11",
               "name": "ご飯大盛り",
               "price": 80,
-              "description": "弁当のご飯を増量。",
+              "description": "弁当一個のご飯を炊飯後100g増やす追加料金。通常200gから300gになる。おかずは増えない。",
               "recommended": false,
               "kind": "addon"
             },
@@ -139,7 +147,7 @@
               "id": "bento-1-item-12",
               "name": "白ご飯 単品",
               "price": 180,
-              "description": "容器一杯の炊きたてご飯。",
+              "description": "炊飯後200gの白ご飯を容器一個に詰める単品。おかずは含まない。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "side"
@@ -239,7 +247,8 @@
         "service": "注文を受けてから詰め、揚げ物が必要な場合は待ち時間を先に伝える。",
         "signature": "鶏の生姜照り焼き弁当と鮭と彩り野菜の二段弁当",
         "localFlavor": "近くの事務所から昼休みの客が集まる。まとまった予約弁当は、名前を書いた棚へ分けてある。"
-      }
+      },
+      "priceNote": "税込・容器代込み。弁当は一個の価格で、ご飯は炊飯後200gを含みます。別の量を記した品は説明を優先します。大盛り・ご飯変更は弁当への追加料金です。「おかずのみ」にはご飯が付かず、ご飯単品は別料金です。"
     },
     {
       "id": "bento-2",
@@ -273,7 +282,7 @@
               "id": "bento-2-item-2",
               "name": "唐揚げ弁当",
               "price": 650,
-              "description": "醤油味の唐揚げ四個入り。",
+              "description": "醤油味の唐揚げ四個と白ご飯200g、付け合わせを詰めた弁当一個。ご飯は炊飯後の重さ。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -355,6 +364,14 @@
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "side"
+            },
+            {
+              "id": "bento-2-review-20261201-1",
+              "name": "生姜焼き おかずのみ",
+              "price": 620,
+              "kind": "food",
+              "description": "生姜焼き弁当と同じ豚肉と玉ねぎの炒め物、付け合わせを一人前。ご飯は含まない。",
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -366,7 +383,7 @@
               "id": "bento-2-item-11",
               "name": "ご飯大盛り",
               "price": 90,
-              "description": "弁当のご飯を増量。",
+              "description": "弁当一個のご飯を炊飯後100g増やす追加料金。通常200gから300gになる。おかずは増えない。",
               "recommended": false,
               "kind": "addon"
             },
@@ -374,7 +391,7 @@
               "id": "bento-2-item-12",
               "name": "白ご飯 単品",
               "price": 200,
-              "description": "容器一杯の炊きたてご飯。",
+              "description": "炊飯後200gの白ご飯を容器一個に詰める単品。おかずは含まない。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "side"
@@ -474,7 +491,8 @@
         "service": "ご飯の量を聞き、汁気のあるおかずは小容器へ分ける。夕方は温め直し方もひとこと添える。",
         "signature": "鯖の香味焼きのり弁と豚と蓮根の甘酢弁当",
         "localFlavor": "家へ帰る途中の客が一人分を買い、工事のある日は作業員の注文が朝から入る。"
-      }
+      },
+      "priceNote": "税込・容器代込み。弁当は一個の価格で、ご飯は炊飯後200gを含みます。別の量を記した品は説明を優先します。大盛り・ご飯変更は弁当への追加料金です。「おかずのみ」にはご飯が付かず、ご飯単品は別料金です。"
     },
     {
       "id": "bento-3",
@@ -545,7 +563,7 @@
               "id": "bento-3-staple-3",
               "name": "唐揚げ弁当",
               "price": 590,
-              "description": "醤油味の唐揚げ四個入り。",
+              "description": "醤油味の唐揚げ四個と白ご飯200g、付け合わせを詰めた弁当一個。ご飯は炊飯後の重さ。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -627,6 +645,14 @@
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "side"
+            },
+            {
+              "id": "bento-3-review-20261201-1",
+              "name": "焼き鮭と煮物 おかずのみ",
+              "price": 650,
+              "kind": "food",
+              "description": "焼き鮭弁当と同じ焼き鮭一切れと小さな煮物を一人前。ご飯は含まない。",
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -638,7 +664,7 @@
               "id": "bento-3-original-7",
               "name": "しらす青菜ご飯への変更",
               "price": 120,
-              "description": "弁当の白飯をしらすと青菜のご飯に替える。",
+              "description": "白飯を含む弁当一個のご飯を、炊飯後200gのしらすと青菜の混ぜご飯へ替える追加料金。大盛りを併用する場合は増量料金も必要。",
               "kind": "addon",
               "recommended": false
             },
@@ -664,7 +690,7 @@
               "id": "bento-3-staple-9",
               "name": "ご飯大盛り",
               "price": 80,
-              "description": "弁当のご飯を増量。",
+              "description": "弁当一個のご飯を炊飯後100g増やす追加料金。通常200gから300gになる。おかずは増えない。",
               "recommended": false,
               "kind": "addon"
             },
@@ -681,7 +707,7 @@
               "id": "bento-3-staple-11",
               "name": "白ご飯 単品",
               "price": 180,
-              "description": "容器一杯の炊きたてご飯。",
+              "description": "炊飯後200gの白ご飯を容器一個に詰める単品。おかずは含まない。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "side"
@@ -703,7 +729,8 @@
         "service": "注文を受けてからご飯を詰め、持ち歩く時間を聞いて袋を分ける。",
         "signature": "鶏の柚子味噌焼き弁当と里芋とひき肉の照り煮",
         "localFlavor": "朝は通勤客、夕方は近所の住民が集まる。雨の日には店先の軒下で受け取りを待つ。"
-      }
+      },
+      "priceNote": "税込・容器代込み。弁当は一個の価格で、ご飯は炊飯後200gを含みます。別の量を記した品は説明を優先します。大盛り・ご飯変更は弁当への追加料金です。「おかずのみ」にはご飯が付かず、ご飯単品は別料金です。"
     },
     {
       "id": "bento-heisei-1",

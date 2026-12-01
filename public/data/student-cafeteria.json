@@ -74,9 +74,10 @@
               "id": "student-cafeteria-1-curated-1",
               "name": "大盛りチキンカツ丼",
               "price": 620,
-              "description": "食べ盛り向けの鶏カツとご飯。",
+              "description": "鶏カツと炊飯後300gのご飯を盛った丼一杯。620円は大盛り分を含む一食の価格。",
               "recommended": false,
-              "kind": "addon"
+              "kind": "food",
+              "recommendationGroup": "main"
             }
           ]
         },

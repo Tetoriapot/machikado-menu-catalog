@@ -28,7 +28,7 @@
             {
               "id": "supermarket-1-item-1",
               "name": "卵 十個",
-              "price": 258,
+              "price": 298,
               "description": "サイズ混合の通常飼育卵、十個入り一パック。特別な銘柄や平飼い卵の設定ではない。",
               "recommended": true,
               "kind": "food",
@@ -56,7 +56,7 @@
               "id": "supermarket-1-item-4",
               "name": "豚こま肉 200g",
               "price": 298,
-              "description": "小分け料理に便利な薄切り肉。",
+              "description": "複数の部位を含む豚の薄切り肉。加熱調理前の正味200g入り一パック。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -74,10 +74,18 @@
               "id": "supermarket-1-curated-1",
               "name": "鶏もも肉 600g",
               "price": 698,
-              "description": "家族の夕食向けの大きめパック。",
+              "description": "家族の夕食向けの大きめパック。加熱調理前の正味600g入り。産地は入荷ごとの表示で確認する。",
               "recommended": true,
               "kind": "food",
               "recommendationGroup": "main"
+            },
+            {
+              "id": "supermarket-1-review-20261201-1",
+              "name": "国産豚ロース 生姜焼き用200g",
+              "price": 598,
+              "kind": "goods",
+              "description": "国産の豚ロース薄切り。加熱調理前の正味200g入り一パック。味付け前の生肉。",
+              "recommendationGroup": "goods"
             }
           ]
         },
@@ -301,7 +309,7 @@
               "id": "supermarket-2-curated-2",
               "name": "少量の豚挽肉 100g",
               "price": 138,
-              "description": "一人分に使いやすい小パック。",
+              "description": "一人分に使いやすい豚挽肉。加熱調理前の正味100g入り一パック。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -330,6 +338,14 @@
               "price": 1480,
               "kind": "goods",
               "description": "近郊の架空産地から仕入れる精米2kg一袋。品種は入荷ごとに札で知らせる。",
+              "recommendationGroup": "goods"
+            },
+            {
+              "id": "supermarket-2-review-20261201-1",
+              "name": "国産鶏もも肉 300g",
+              "price": 478,
+              "kind": "goods",
+              "description": "国産の鶏もも肉。加熱調理前の正味300g入り一パック。少人数の炒め物や煮物用。",
               "recommendationGroup": "goods"
             }
           ]
@@ -529,7 +545,7 @@
               "id": "supermarket-3-original-2",
               "name": "豚こま肉 少量百五十グラム",
               "price": 298,
-              "description": "一〜二人の料理に使いやすい小分け肉。",
+              "description": "複数の部位を含む豚の薄切り肉。加熱調理前の正味150g入り一パック。",
               "kind": "goods",
               "recommendationGroup": "goods",
               "recommended": false
@@ -546,7 +562,7 @@
             {
               "id": "supermarket-3-staple-1",
               "name": "卵 十個",
-              "price": 258,
+              "price": 298,
               "description": "サイズ混合の通常飼育卵、十個入り一パック。特別な銘柄や平飼い卵の設定ではない。",
               "recommended": false,
               "kind": "food",
@@ -578,6 +594,14 @@
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
+            },
+            {
+              "id": "supermarket-3-review-20261201-1",
+              "name": "卵 六個",
+              "price": 188,
+              "kind": "goods",
+              "description": "サイズ混合の通常飼育卵、六個入り一パック。少量を使う家庭向け。銘柄卵や平飼い卵ではない。",
+              "recommendationGroup": "goods"
             }
           ]
         },

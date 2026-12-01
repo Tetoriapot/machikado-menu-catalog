@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import type { Shop, MenuItem } from '../src/data/types.ts';
+import { kindOf } from '../scripts/classify-menu-items.ts';
 import { auditCatalog } from '../scripts/audit-catalog.ts';
 import { recommendItems, matchingItems } from '../src/lib/catalog.ts';
 import { toMenuDocument } from '../src/lib/menu-document.ts';
@@ -122,4 +123,41 @@ void test('米英の容量と重量を区別し、無料の挽き分けは豆代
     assert.match(salad.description, /正味四オンス.*113g/);
     assert.ok(menuPlainText(toMenuDocument(shop, { itemIds: [salad.id] })).includes(salad.description));
   }
+});
+
+void test('大盛りの完成した料理は主食になり、増量料金は追加として区別する', () => {
+  const shop = shops.find(s => s.id === 'student-cafeteria-1')!;
+  const meal = items(shop).find(i => i.name === '大盛りチキンカツ丼')!;
+  assert.equal(meal.kind, 'food'); assert.equal(meal.recommendationGroup, 'main');
+  assert.equal(kindOf(shop, 0, meal), 'food');
+  assert.equal(kindOf(shop, 0, { ...meal, name: 'カツ丼 大盛り' }), 'food');
+  for (const name of ['ご飯大盛り', '麺大盛', 'ライス大盛り', '大盛り料金']) {
+    assert.equal(kindOf(shop, 0, { ...meal, name }), 'addon');
+  }
+  assert.ok(recommendItems([meal]).some(i => i.id === meal.id));
+  assert.equal(menuTotal(toMenuDocument(shop, { itemIds: [meal.id] })), 620);
+});
+
+void test('おかずのみ・白ご飯・増量の条件が出力され、追加料金はおすすめから除かれる', () => {
+  for (const id of ['bento-1', 'bento-2', 'bento-3']) {
+    const shop = shops.find(s => s.id === id)!;
+    const only = items(shop).find(i => i.name.includes('おかずのみ'))!;
+    const rice = items(shop).find(i => i.name === '白ご飯 単品')!;
+    const large = items(shop).find(i => i.name === 'ご飯大盛り')!;
+    assert.match(only.description, /ご飯.*含まない/);
+    assert.match(rice.description, /炊飯後200g/);
+    assert.match(large.description, /100g.*追加料金/);
+    assert.equal(large.kind, 'addon');
+    assert.ok(!recommendItems([only, rice, large]).some(i => i.id === large.id));
+    const doc = toMenuDocument(shop, { itemIds: [only.id, rice.id] });
+    assert.equal(menuTotal(doc), only.price + rice.price);
+    assert.ok(menuPlainText(doc).includes(only.description));
+    assert.ok(menuPlainText(doc).includes(shop.priceNote!));
+  }
+  const sideDishShop = shops.find(s => s.id === 'teishoku-2')!;
+  assert.match(sideDishShop.scene!.service, /小鉢を二つ選ぶ/);
+  assert.match(sideDishShop.priceNote!, /選べる小鉢二品も定食に含みます/);
+  const morningShop = shops.find(s => s.id === 'teishoku-3')!;
+  assert.match(morningShop.openingHours, /6:30/);
+  assert.match(items(morningShop).find(i => i.name === '焼きほっけと納豆の朝定食')!.description, /6:30から10:00/);
 });
