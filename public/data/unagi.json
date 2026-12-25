@@ -876,7 +876,7 @@
               "name": "小瓶ビール",
               "price": 120,
               "kind": "drink",
-              "description": "ビールを小さな瓶で。",
+              "description": "ビールの小瓶一本（約334ml）。",
               "recommendationGroup": "drink",
               "id": "unagi-showa-1-signature-3",
               "recommended": true

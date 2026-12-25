@@ -2,10 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import type { Shop, MenuItem } from '../src/data/types.ts';
+import type { Shop, ShopSummary, MenuItem } from '../src/data/types.ts';
 import { kindOf } from '../scripts/classify-menu-items.ts';
 import { auditCatalog } from '../scripts/audit-catalog.ts';
-import { recommendItems, matchingItems } from '../src/lib/catalog.ts';
+import { defaultFilters, matchesFilters, recommendItems, matchingItems } from '../src/lib/catalog.ts';
 import { toMenuDocument } from '../src/lib/menu-document.ts';
 import { menuPlainText, menuTotal } from '../src/lib/menu-export.ts';
 
@@ -22,7 +22,16 @@ test('月次変更台帳は既存の全IDを保持し、記録された変更・
   const expected = new Map<string, Record<string, unknown>>();
   for (const r of records) {
     for (const a of r.additions) expected.set(a.item.id, { ...a.item });
-    for (const c of r.changes) { assert.ok(c.reason); expected.set(c.itemId, { ...expected.get(c.itemId), ...c.after }); }
+    for (const c of r.changes) {
+      assert.ok(c.reason);
+      const fields: Record<string, unknown> = { ...expected.get(c.itemId), ...c.after };
+      for (const key of c.cleared ?? []) {
+        assert.equal(key, 'recommendationGroup');
+        assert.ok(c.before[key]);
+        fields[key] = undefined;
+      }
+      expected.set(c.itemId, fields);
+    }
   }
   const expectedShops = new Map<string, Record<string, unknown>>();
   for (const r of records) for (const c of r.shopChanges) {
@@ -160,4 +169,87 @@ void test('おかずのみ・白ご飯・増量の条件が出力され、追加
   const morningShop = shops.find(s => s.id === 'teishoku-3')!;
   assert.match(morningShop.openingHours, /6:30/);
   assert.match(items(morningShop).find(i => i.name === '焼きほっけと納豆の朝定食')!.description, /6:30から10:00/);
+});
+
+void test('商品名の完全一致を各店の先頭に表示し、珈琲の表記にかかわらず同じ品を検索できる', () => {
+  const summaries: ShopSummary[] = JSON.parse(readFileSync('src/data/generated-index.json', 'utf8')).shops;
+  for (const shop of summaries) {
+    const original = shops.find(s => s.id === shop.id)!;
+    assert.deepEqual(shop.menuIndex, items(original));
+    for (const item of shop.menuIndex) {
+      const filters = { ...defaultFilters, era: shop.era, query: item.name };
+      assert.ok(matchesFilters(shop, filters), item.id);
+      assert.equal(matchingItems(shop, item.name)[0]?.id, item.id);
+      if (/珈琲|コーヒー/.test(item.name)) {
+        for (const word of ['珈琲', 'コーヒー', 'こーひー']) {
+          assert.ok(matchingItems(shop, word).some(i => i.id === item.id), item.id);
+        }
+      }
+    }
+  }
+  const diner = summaries.find(s => s.id === 'diner-america-1920s-1')!;
+  for (const query of ['珈', '珈琲', 'コーヒー']) {
+    const filter = { ...defaultFilters, era: diner.era, query };
+    assert.ok(!matchesFilters(diner, { ...filter, maxItemPrice: '4' }));
+    assert.ok(matchesFilters(diner, { ...filter, maxItemPrice: '5' }));
+  }
+});
+
+void test('追加の具を予算検索とおすすめから外し、料理と同時に選べば会計に含める', () => {
+  const summaries: ShopSummary[] = JSON.parse(readFileSync('src/data/generated-index.json','utf8')).shops;
+  for (const shop of shops.filter(s => ['curry', 'udon'].includes(s.category))) {
+    const base = items(shop).find(i => i.recommendationGroup === 'main')!;
+    const summary = summaries.find(s => s.id === shop.id)!;
+    for (const name of shop.category === 'udon' ? ['温泉卵'] : ['チーズ', 'ゆで卵']) {
+      const extra = items(shop).find(i => i.name === name)!;
+      assert.equal(extra.kind, 'addon');
+      assert.equal(kindOf(shop, shop.menuSections.findIndex(t => t.items.includes(extra)), extra), 'addon');
+      assert.deepEqual(recommendItems([extra, base]), [base]);
+      assert.ok(!matchingItems(summary, name, String(extra.price)).some(i => i.id === extra.id));
+      const doc = toMenuDocument(shop, { itemIds: [base.id, extra.id] });
+      assert.equal(menuTotal(doc), base.price + extra.price);
+      assert.ok(menuPlainText(doc).includes(extra.description));
+    }
+  }
+  for (const shop of shops) for (const item of items(shop)) {
+    if (['エスプレッソ', 'アールグレイ'].includes(item.name)) assert.equal(item.kind, 'drink');
+    if (shop.category === 'student-cafeteria' && ['かけうどん', '醤油ラーメン'].includes(item.name)) assert.equal(item.recommendationGroup, 'main');
+  }
+});
+
+void test('カラオケの各時間帯とネットカフェの延長料金を確認し、パックと延長分を合計できる', () => {
+  const shop = structuredClone(shops.find(s => s.id === 'karaoke-3')!);
+  const fee = (name: string) => items(shop).find(i => i.kind === 'fee' && i.name === name)!;
+  const daytime = fee('平日昼 三十分');
+  assert.ok(fee('平日午後 三時間パック').price <= daytime.price * 6);
+  assert.ok(fee('全日朝練 一時間パック').price <= daytime.price * 2);
+  const night = fee('日曜夜 二時間パック'), extension = fee('週末夜 三十分');
+  assert.equal(menuTotal(toMenuDocument(shop, { itemIds: [night.id, extension.id] })), 1760);
+  const net = structuredClone(shops.find(s => s.id === 'net-cafe-2')!);
+  const rate = items(net).find(i => i.name === '延長十分')!;
+  assert.equal(rate.price, 110);
+  assert.deepEqual(recommendItems([night, extension, rate]), []);
+  assert.deepEqual(auditCatalog(shops).candidates.filter(c => ['missing-room-rate','missing-extension'].includes(c.code)), []);
+  extension.kind = 'goods';
+  rate.kind = 'goods';
+  const codes = auditCatalog([shop, net]).candidates.map(c => c.code);
+  assert.ok(codes.includes('missing-room-rate') && codes.includes('missing-extension'));
+});
+
+void test('朝の営業、飲料の分類、説明だけにある小袋の分量も再点検できる', () => {
+  const early = structuredClone(shops.find(s => s.id === 'udon-showa-3')!);
+  assert.match(early.openingHours, /^5:00/);
+  const cafe = structuredClone(shops.find(s => s.id === 'cafe-1')!);
+  const cinema = structuredClone(shops.find(s => s.id === 'cinema-america-1920s-2')!);
+  const mint = items(cinema).find(i => i.name === 'ペパーミント飴')!;
+  assert.match(mint.description, /二オンス.*57g/);
+  assert.deepEqual(auditCatalog([early, cafe, cinema]).candidates, []);
+  early.openingHours = '10:30〜20:00';
+  mint.description = '小袋入りのミント飴。';
+  items(cafe).find(i => i.name === 'アールグレイ')!.kind = 'food';
+  const review = auditCatalog([early, cafe, cinema]);
+  assert.ok(review.errors.some(e => e.code === 'recommendation-group'));
+  for (const code of ['morning-hours', 'drink-section', 'unspecified-quantity']) {
+    assert.ok(review.candidates.some(c => c.code === code));
+  }
 });

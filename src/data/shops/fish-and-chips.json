@@ -120,7 +120,7 @@
               "name": "チップス 小",
               "price": 2,
               "kind": "food",
-              "description": "揚げた芋の小包み。",
+              "description": "揚げたじゃがいもを四オンス（約113g）包む。",
               "recommendationGroup": "side",
               "id": "fish-and-chips-victorian-1-item-7",
               "recommended": false
@@ -129,7 +129,7 @@
               "name": "チップス 大",
               "price": 3,
               "kind": "food",
-              "description": "揚げた芋を多めに。",
+              "description": "揚げたじゃがいもを六オンス（約170g）包む。",
               "recommendationGroup": "side",
               "id": "fish-and-chips-victorian-1-item-8",
               "recommended": false
@@ -357,7 +357,7 @@
               "name": "チップス 小",
               "price": 2,
               "kind": "food",
-              "description": "揚げた芋の小包み。",
+              "description": "揚げたじゃがいもを四オンス（約113g）包む。",
               "recommendationGroup": "side",
               "id": "fish-and-chips-victorian-2-item-7",
               "recommended": false
@@ -366,7 +366,7 @@
               "name": "チップス 大",
               "price": 3,
               "kind": "food",
-              "description": "揚げた芋を多めに。",
+              "description": "揚げたじゃがいもを六オンス（約170g）包む。",
               "recommendationGroup": "side",
               "id": "fish-and-chips-victorian-2-item-8",
               "recommended": false
@@ -594,7 +594,7 @@
               "name": "チップス 小",
               "price": 2,
               "kind": "food",
-              "description": "揚げた芋の小包み。",
+              "description": "揚げたじゃがいもを四オンス（約113g）包む。",
               "recommendationGroup": "side",
               "id": "fish-and-chips-victorian-3-item-7",
               "recommended": false
@@ -603,7 +603,7 @@
               "name": "チップス 大",
               "price": 3,
               "kind": "food",
-              "description": "揚げた芋を多めに。",
+              "description": "揚げたじゃがいもを六オンス（約170g）包む。",
               "recommendationGroup": "side",
               "id": "fish-and-chips-victorian-3-item-8",
               "recommended": false

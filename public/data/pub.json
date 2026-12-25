@@ -42,7 +42,7 @@
               "name": "ブリッジのマイルド 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "穏やかな樽酒の杯。",
+              "description": "穏やかな味わいの樽生ビール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-1-signature-1",
               "recommended": true
@@ -51,7 +51,7 @@
               "name": "エール 半パイント",
               "price": 2,
               "kind": "drink",
-              "description": "樽のエールを小杯で。",
+              "description": "樽から注ぐエール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-1-item-1",
               "recommended": false
@@ -60,7 +60,7 @@
               "name": "エール 一パイント",
               "price": 4,
               "kind": "drink",
-              "description": "樽のエールを一杯。",
+              "description": "樽から注ぐエール。一杯は一英パイント（約568ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-1-item-2",
               "recommended": false
@@ -69,7 +69,7 @@
               "name": "ポーター 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "濃い色の酒を小杯で。",
+              "description": "濃い色のビール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-1-item-3",
               "recommended": false
@@ -78,7 +78,7 @@
               "name": "サイダー 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "りんごの酒を注ぐ。",
+              "description": "りんごの酒。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-1-item-4",
               "recommended": false
@@ -279,7 +279,7 @@
               "name": "港のポーター 一パイント",
               "price": 5,
               "kind": "drink",
-              "description": "濃い色の樽酒を注ぐ。",
+              "description": "濃い色の樽生ビール。一杯は一英パイント（約568ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-2-signature-1",
               "recommended": true
@@ -288,7 +288,7 @@
               "name": "エール 半パイント",
               "price": 2,
               "kind": "drink",
-              "description": "樽のエールを小杯で。",
+              "description": "樽から注ぐエール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-2-item-1",
               "recommended": false
@@ -297,7 +297,7 @@
               "name": "エール 一パイント",
               "price": 4,
               "kind": "drink",
-              "description": "樽のエールを一杯。",
+              "description": "樽から注ぐエール。一杯は一英パイント（約568ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-2-item-2",
               "recommended": false
@@ -306,7 +306,7 @@
               "name": "ポーター 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "濃い色の酒を小杯で。",
+              "description": "濃い色のビール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-2-item-3",
               "recommended": false
@@ -315,7 +315,7 @@
               "name": "サイダー 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "りんごの酒を注ぐ。",
+              "description": "りんごの酒。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-2-item-4",
               "recommended": false
@@ -516,7 +516,7 @@
               "name": "アップルサイダー 一パイント",
               "price": 6,
               "kind": "drink",
-              "description": "りんごの酒を大きな杯で。",
+              "description": "りんごの酒。一杯は一英パイント（約568ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-3-signature-1",
               "recommended": true
@@ -525,7 +525,7 @@
               "name": "エール 半パイント",
               "price": 2,
               "kind": "drink",
-              "description": "樽のエールを小杯で。",
+              "description": "樽から注ぐエール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-3-item-1",
               "recommended": false
@@ -534,7 +534,7 @@
               "name": "エール 一パイント",
               "price": 4,
               "kind": "drink",
-              "description": "樽のエールを一杯。",
+              "description": "樽から注ぐエール。一杯は一英パイント（約568ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-3-item-2",
               "recommended": false
@@ -543,7 +543,7 @@
               "name": "ポーター 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "濃い色の酒を小杯で。",
+              "description": "濃い色のビール。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-3-item-3",
               "recommended": false
@@ -552,7 +552,7 @@
               "name": "サイダー 半パイント",
               "price": 3,
               "kind": "drink",
-              "description": "りんごの酒を注ぐ。",
+              "description": "りんごの酒。一杯は半英パイント（約284ml）。",
               "recommendationGroup": "drink",
               "id": "pub-victorian-3-item-4",
               "recommended": false

@@ -89,19 +89,19 @@
               "id": "student-cafeteria-1-item-6",
               "name": "かけうどん",
               "price": 280,
-              "description": "温かい出汁のうどん。",
+              "description": "温かいだしのかけうどん一杯。小鉢は別料金。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "student-cafeteria-1-item-7",
               "name": "醤油ラーメン",
               "price": 380,
-              "description": "チャーシュー一枚入りの定番麺。",
+              "description": "チャーシュー一枚をのせた醤油ラーメン一杯。小鉢は別料金。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "student-cafeteria-1-item-8",
@@ -161,7 +161,7 @@
               "description": "個食サイズの乳製品。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "student-cafeteria-1-item-13",
@@ -325,10 +325,10 @@
               "id": "student-cafeteria-2-item-6",
               "name": "かけうどん",
               "price": 310,
-              "description": "温かい出汁のうどん。",
+              "description": "温かいだしのかけうどん一杯。小鉢は別料金。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "student-cafeteria-2-curated-4",
@@ -415,7 +415,7 @@
               "description": "刻んだ果実を合わせた小カップ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "student-cafeteria-2-item-15",
@@ -598,10 +598,10 @@
               "id": "student-cafeteria-3-staple-5",
               "name": "かけうどん",
               "price": 280,
-              "description": "温かい出汁のうどん。",
+              "description": "温かいだしのかけうどん一杯。小鉢は別料金。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "student-cafeteria-3-staple-6",
@@ -616,10 +616,10 @@
               "id": "student-cafeteria-3-staple-7",
               "name": "醤油ラーメン",
               "price": 380,
-              "description": "チャーシュー一枚入りの定番麺。",
+              "description": "チャーシュー一枚をのせた醤油ラーメン一杯。小鉢は別料金。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "student-cafeteria-3-staple-8",
@@ -688,7 +688,7 @@
               "description": "個食サイズの乳製品。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "student-cafeteria-3-staple-12",

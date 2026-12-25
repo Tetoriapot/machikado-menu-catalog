@@ -134,7 +134,7 @@
               "description": "珈琲を含ませた大人のデザート。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "pizza-1-item-12",
@@ -143,7 +143,7 @@
               "description": "ミルクの風味を楽しむ一玉。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "pizza-1-item-13",
@@ -167,10 +167,10 @@
               "id": "pizza-1-item-15",
               "name": "エスプレッソ",
               "price": 350,
-              "description": "小さなカップに凝縮した香り。",
+              "description": "小さなカップで出すエスプレッソ一杯。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "drink",
+              "recommendationGroup": "drink"
             }
           ]
         },
@@ -370,7 +370,7 @@
               "description": "珈琲を含ませた大人のデザート。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "pizza-2-item-12",
@@ -379,7 +379,7 @@
               "description": "ミルクの風味を楽しむ一玉。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "pizza-2-item-13",
@@ -403,10 +403,10 @@
               "id": "pizza-2-item-15",
               "name": "エスプレッソ",
               "price": 390,
-              "description": "小さなカップに凝縮した香り。",
+              "description": "小さなカップで出すエスプレッソ一杯。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "drink",
+              "recommendationGroup": "drink"
             }
           ]
         },
@@ -670,16 +670,16 @@
               "description": "珈琲を含ませた大人のデザート。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "pizza-3-staple-10",
               "name": "エスプレッソ",
               "price": 390,
-              "description": "小さなカップに凝縮した香り。",
+              "description": "小さなカップで出すエスプレッソ一杯。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "drink",
+              "recommendationGroup": "drink"
             },
             {
               "id": "pizza-3-staple-11",
@@ -688,7 +688,7 @@
               "description": "ミルクの風味を楽しむ一玉。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "pizza-3-staple-12",

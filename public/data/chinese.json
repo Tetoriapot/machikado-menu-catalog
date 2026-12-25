@@ -170,7 +170,7 @@
               "description": "なめらかな口当たりの食後の甘味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "chinese-1-item-14",
@@ -406,7 +406,7 @@
               "description": "なめらかな口当たりの食後の甘味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "chinese-2-curated-8",
@@ -919,7 +919,7 @@
               "name": "瓶ビール",
               "price": 180,
               "kind": "drink",
-              "description": "中瓶。冷えたグラスと一緒に。",
+              "description": "中瓶一本（500ml）に冷えたグラスを添える。",
               "recommendationGroup": "drink",
               "id": "chinese-showa-1-item-16",
               "recommended": false
@@ -1156,7 +1156,7 @@
               "name": "瓶ビール",
               "price": 180,
               "kind": "drink",
-              "description": "中瓶。冷えたグラスと一緒に。",
+              "description": "中瓶一本（500ml）に冷えたグラスを添える。",
               "recommendationGroup": "drink",
               "id": "chinese-showa-2-item-16",
               "recommended": false
@@ -1202,7 +1202,7 @@
         "港町の町中華"
       ],
       "description": "1968年の日本の架空都市・東町を舞台にした港町の町中華。港で働く人が早朝から訪れる。夕方には近隣の住民が持ち帰りの炒飯を頼む。",
-      "openingHours": "11:00〜14:30 / 17:00〜22:00",
+      "openingHours": "7:00〜14:30 / 17:00〜22:00",
       "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。",
       "scene": {
         "interior": "青いタイルの壁と回転椅子のカウンター。入口近くに水差し、奥に大きな中華鍋が掛かる。レジの横に黒電話と伝票の束を置く。",
@@ -1393,7 +1393,7 @@
               "name": "瓶ビール",
               "price": 180,
               "kind": "drink",
-              "description": "中瓶。冷えたグラスと一緒に。",
+              "description": "中瓶一本（500ml）に冷えたグラスを添える。",
               "recommendationGroup": "drink",
               "id": "chinese-showa-3-item-16",
               "recommended": false

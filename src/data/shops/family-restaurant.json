@@ -92,7 +92,7 @@
               "description": "三種のきのこを醤油バターで仕上げたパスタ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-1-item-7",
@@ -101,7 +101,7 @@
               "description": "トマトとチーズの薄焼きピザ。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-1-item-8",
@@ -128,7 +128,7 @@
               "description": "小さなハンバーグとオムレツ、ゼリーのセット。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-1-curated-2",
@@ -161,7 +161,7 @@
               "description": "濃厚なブラウニーにバニラアイスを添えて。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "family-restaurant-1-item-13",
@@ -327,7 +327,7 @@
               "description": "三種のきのこを醤油バターで仕上げたパスタ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-2-curated-4",
@@ -336,7 +336,7 @@
               "description": "衣をつけた卵焼きをパンで挟んだ軽食。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-2-item-8",
@@ -363,7 +363,7 @@
               "description": "小さなハンバーグとオムレツ、ゼリーのセット。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-2-curated-6",
@@ -372,7 +372,7 @@
               "description": "日替わりポタージュと焼きたての小パン。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -396,7 +396,7 @@
               "description": "温かいバナナを薄い生地で包んで。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "family-restaurant-2-item-13",
@@ -609,7 +609,7 @@
               "description": "三種のきのこを醤油バターで仕上げたパスタ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-3-staple-6",
@@ -618,7 +618,7 @@
               "description": "日替わりポタージュと焼きたての小パン。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-3-staple-7",
@@ -627,7 +627,7 @@
               "description": "トマトとチーズの薄焼きピザ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "family-restaurant-3-staple-8",
@@ -636,7 +636,7 @@
               "description": "小さなハンバーグとオムレツ、ゼリーのセット。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -696,7 +696,7 @@
               "description": "濃厚なブラウニーにバニラアイスを添えて。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "family-restaurant-3-staple-12",

@@ -27,6 +27,11 @@ export function auditCatalog(shops: Shop[]) {
     if (all.length < 21) errors.push({ shopId: shop.id, code: 'short-menu', detail: String(all.length) });
     for (const field of ['name', 'description', 'openingHours'] as const) if (!shop[field]?.trim()) errors.push({ shopId: shop.id, code: 'missing-content', detail: field });
     const names = new Set<string>();
+    const opens = /^(\d{1,2}):\d{2}/.exec(shop.openingHours);
+    const context = [shop.description, shop.scene?.localFlavor, ...shop.tags].join(' ');
+    if (opens && Number(opens[1]) >= 10 && !shop.openingHours.includes('翌') && /早朝|始発を待つ|明け方/.test(context)) {
+      candidates.push({ shopId: shop.id, code: 'morning-hours', detail: '開店時刻と早朝の描写を確認' });
+    }
     for (const section of shop.menuSections) {
       id(section.id, shop);
       if (!section.title || !section.items.length) errors.push({ shopId: shop.id, code: 'empty-section', detail: section.id });
@@ -38,11 +43,31 @@ export function auditCatalog(shops: Shop[]) {
         if (!Number.isSafeInteger(item.price) || item.price < 0) report('price', String(item.price));
         if (!item.description || item.description.length < 4) report('description', item.name);
         if (!['food', 'drink', 'goods', 'fee', 'addon', 'service'].includes(item.kind)) report('kind', item.kind);
+        const group = item.recommendationGroup;
+        if (['fee', 'service', 'addon'].includes(item.kind)) {
+          if (item.recommended || group !== undefined) report('excluded-recommendation', item.name);
+        } else if (group !== undefined && (item.kind === 'food' ? !['main', 'side', 'dessert'].includes(group) : group !== item.kind)) {
+          report('recommendation-group', item.name);
+        }
+        if (item.kind === 'food' && /トッピング。|への追加用|に添える追加の|に追加できる/.test(item.description)) report('possible-addon', item.name, true);
+        if (item.kind === 'food' && /^(DRINK|飲みもの|お飲みもの)$/.test(section.title)) report('drink-section', item.name, true);
+        if (group === 'side' && /^(温かい蕎麦|冷たい蕎麦|SWEETS|DESSERT)$/.test(section.title)) report('section-group', item.name, true);
         if (['木の箸', '絵葉書'].includes(item.name) && item.kind !== 'goods') report('nonfood', item.name);
         if (shop.category === 'kissaten' && item.name === 'アメリカン' && item.kind !== 'drink') report('coffee-kind', item.name);
         if (['victorian', 'america-1920s'].includes(shop.era) && /斤/.test(item.name)) report('ambiguous-weight', item.name, true);
-        if (['victorian', 'america-1920s'].includes(shop.era) && /小袋|小瓶|小缶|小壺/.test(item.name) && !/ポンド|オンス|パイント|\d+\s*(ml|g)/i.test(item.description)) report('unspecified-quantity', item.name, true);
+        const packaging = [item.name, item.description].join(' ');
+        if (['victorian', 'america-1920s'].includes(shop.era) && /小袋|小瓶|小缶|小壺/.test(packaging) && !/ポンド|オンス|パイント|\d+\s*(ml|g)/i.test(packaging)) report('unspecified-quantity', item.name, true);
         if (item.kind === 'addon' && /小盛り.*変更/.test(item.name) && item.price > 0) report('portion-fee', '減量で料金が増える条件を確認', true);
+      }
+    }
+    if (shop.category === 'net-cafe' && /延長/.test(shop.priceNote ?? '') && !all.some(i => i.kind === 'fee' && i.name.startsWith('延長'))) {
+      candidates.push({ shopId: shop.id, code: 'missing-extension', detail: '延長料金の記載を確認' });
+    }
+    if (shop.category === 'karaoke') {
+      for (const period of ['平日昼', '平日夜', '週末昼', '週末夜']) {
+        if (!all.some(i => i.kind === 'fee' && [period+' 三十分', period+' 一時間'].includes(i.name))) {
+          candidates.push({ shopId: shop.id, code: 'missing-room-rate', detail: period+'の通常料金を確認' });
+        }
       }
     }
     if (shop.era === 'heisei' && shop.category === 'net-cafe') {

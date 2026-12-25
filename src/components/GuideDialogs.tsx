@@ -17,12 +17,12 @@ export function HelpDialog({ open, onOpenChange }: GuideDialogProps) {
       <header className="guide-header">
         <p className="guide-eyebrow"><BookOpen size={16} /> GUIDE</p>
         <DialogTitle className="guide-title">Help・使い方</DialogTitle>
-        <DialogDescription>セッション中に、お店を探して、メニューを渡すまで。</DialogDescription>
+        <DialogDescription>店舗の検索、メニューの共有、保存と復元の手順です。</DialogDescription>
         <CloseGuide />
       </header>
       <div className="guide-content" tabIndex={0} role="region" aria-label="使い方の本文">
         <section className="guide-start">
-          <h2>まずは、この3ステップ</h2>
+          <h2>検索から共有までの手順</h2>
           <ol className="guide-steps">
             <li><Search size={18} /><div><b>お店を探す</b><p>商品名を検索するか、カテゴリから選びます。「適当な店を出す」でも一軒を選べます。</p></div></li>
             <li><BookOpen size={18} /><div><b>メニューを開く</b><p>「メニューを見る」で商品と価格を確認。しおりマークでお気に入りに保存できます。</p></div></li>
@@ -31,8 +31,9 @@ export function HelpDialog({ open, onOpenChange }: GuideDialogProps) {
         </section>
         <div className="guide-topics">
           <details><summary>検索・絞り込み・ランダム</summary><div>
-            <p>店舗名・商品名・説明・タグをまとめて検索できます。空白で区切ると、すべての言葉に合う店舗を探します。商品名の一致結果を押すと、その商品へ移動します。</p>
-            <p>価格帯は店舗全体の目安、商品予算は1品の価格上限です。立地・規模・雰囲気も組み合わせられます。検索欄へは <kbd>/</kbd> キーでも移動できます。</p>
+            <p>検索対象は店舗名・商品名・説明・タグです。「珈琲」と「コーヒー」は同じ語として扱います。複数の語をすべて含む店舗を探すには、空白で区切ってください。結果の商品名を押すと、その商品へ移動します。</p>
+            <p>価格帯は店舗全体の目安です。商品予算では料理・飲料・物販の1品あたりの上限を指定します。室料、サービス料、トッピングなどの追加料金を探すときは、上限を空欄にしてください。</p>
+            <p>立地・規模・雰囲気も組み合わせられます。検索欄へは <kbd>/</kbd> キーでも移動できます。</p>
             <p>抽選は現在の条件から選びます。「この卓で出した店舗を除外」をオンにすると、同じ卓での重複を避けられます。候補がなくなったら条件をゆるめるか、使用済みの記録をリセットしてください。</p>
           </div></details>
           <details><summary>時代の選び方と、価格の単位</summary><div>
@@ -42,8 +43,8 @@ export function HelpDialog({ open, onOpenChange }: GuideDialogProps) {
           </div></details>
           <details><summary>価格の目安と、セットの会計</summary><div>
             <p>価格は創作向けの目安です。実際の価格例や歴史資料を参考に点検していますが、すべての商品を資料で確認済みではありません。同じ時代でも場所・数量・店の特色によって異なります。</p>
-            <p>時間料金は人数・時間・延長条件、量り売りは重量・容量も確認してください。ポンド・重量オンスは重さ、液量オンス・パイントは容量です。半英パイントは約284ml、半米液量パイントは約237mlで異なります。小袋・瓶詰め・惣菜は説明の正味量と容器代の条件で一品を数えます。セットに含まれる品の単品料金は重ねて加算しません。無料の変更や試奏は0円と表示します。</p>
-            <p>選択した合計は各項目を1点ずつ足すため、セットと内訳の単品を両方選ぶと両方が加算されます。セットだけを選ぶか、単品で組み合わせてください。</p>
+            <p>時間料金は人数・時間・延長条件、量り売りは重量・容量も確認してください。ポンド・重量オンスは重さ、液量オンス・パイントは容量です。半英パイントは約284ml、半米液量パイントは約237mlで異なります。小袋・瓶詰め・惣菜は説明の正味量と容器代の条件で一品を数えます。無料の変更や試奏は0円と表示します。</p>
+            <p>合計には選んだ項目が各1点ずつ入ります。セットに含まれる品を単品でも選ぶと、その分も加算されます。セットだけを注文する場合は、セットのみを選んでください。</p>
             <p>ご飯の「大盛り」が追加料金として載っている場合は、料理本体と合わせて選びます。「大盛りチキンカツ丼」のように一食の価格を記した料理は、その品だけで大盛り分を含みます。「おかずのみ」にご飯は付きません。分量・提供時間・注文条件は各商品の説明と店舗の価格注記を確認してください。</p>
             <p>商品や価格の見直しは更新履歴でお知らせします。</p>
           </div></details>
@@ -82,7 +83,7 @@ export function ChangelogDialog({ open, onOpenChange }: GuideDialogProps) {
       <header className="guide-header">
         <p className="guide-eyebrow"><History size={16} /> WHAT’S NEW</p>
         <DialogTitle className="guide-title">更新履歴</DialogTitle>
-        <DialogDescription>メニュー帖に加わった機能と、収録内容の記録。</DialogDescription>
+        <DialogDescription>機能と収録内容の変更点を確認できます。</DialogDescription>
         <CloseGuide />
       </header>
       <div className="guide-content" tabIndex={0} role="region" aria-label="更新履歴の本文">

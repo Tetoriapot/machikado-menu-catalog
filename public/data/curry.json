@@ -80,19 +80,17 @@
               "id": "curry-1-item-6",
               "name": "ゆで卵",
               "price": 100,
-              "description": "カレーに添える追加の卵。",
+              "description": "カレー一皿にゆで卵を一個添える追加料金。カレー代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             },
             {
               "id": "curry-1-item-7",
               "name": "チーズ",
               "price": 180,
-              "description": "まろやかさを加えるトッピング。",
-              "recommended": true,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "description": "カレー一皿にチーズをのせる追加料金。カレー代は別。",
+              "recommended": false,
+              "kind": "addon"
             },
             {
               "id": "curry-1-item-8",
@@ -315,19 +313,17 @@
               "id": "curry-2-item-6",
               "name": "ゆで卵",
               "price": 110,
-              "description": "カレーに添える追加の卵。",
+              "description": "カレー一皿にゆで卵を一個添える追加料金。カレー代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             },
             {
               "id": "curry-2-item-7",
               "name": "チーズ",
               "price": 200,
-              "description": "まろやかさを加えるトッピング。",
-              "recommended": true,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "description": "カレー一皿にチーズをのせる追加料金。カレー代は別。",
+              "recommended": false,
+              "kind": "addon"
             },
             {
               "id": "curry-2-item-8",
@@ -595,10 +591,9 @@
               "id": "curry-3-staple-5",
               "name": "ゆで卵",
               "price": 100,
-              "description": "カレーに添える追加の卵。",
+              "description": "カレー一皿にゆで卵を一個添える追加料金。カレー代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             },
             {
               "id": "curry-3-staple-6",
@@ -612,10 +607,9 @@
               "id": "curry-3-staple-7",
               "name": "チーズ",
               "price": 180,
-              "description": "まろやかさを加えるトッピング。",
+              "description": "カレー一皿にチーズをのせる追加料金。カレー代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             },
             {
               "id": "curry-3-staple-8",

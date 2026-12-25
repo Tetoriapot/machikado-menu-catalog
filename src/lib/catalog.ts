@@ -4,11 +4,25 @@ export { money } from './currency.ts';
 export type Filters={query:string;category:string;price:string;location:string;era:string;scale:string;tag:string;maxItemPrice:string};
 export const defaultFilters:Filters={query:'',category:'all',price:'all',location:'all',era:'modern',scale:'all',tag:'all',maxItemPrice:''};
 export const normalize=(text:string)=>text.normalize('NFKC').toLocaleLowerCase('ja').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));
-const synonyms:Record<string,string>={'ファミリーレストラン':'ファミレス','珈琲':'コーヒー','からあげ':'唐揚げ','らーめん':'ラーメン','こんびに':'コンビニ'};
-export const searchWords=(query:string)=>query.trim().split(/\s+/).filter(Boolean).map(word=>normalize(synonyms[word]??word));
+const canonical=(value:string)=>value.replaceAll('珈琲','こーひー').replaceAll('からあげ','唐揚げ').replaceAll('ふぁみりーれすとらん','ふぁみれす');
+export const searchWords=(query:string)=>canonical(normalize(query)).trim().split(/\s+/).filter(Boolean);
+
+// Keep the original spelling searchable even for partial queries such as 「珈」.
+function searchable(text:string){
+ const original=normalize(text);
+ const variant=canonical(original);
+ return original===variant?original:original+' '+variant;
+}
 export function matchingItems(shop:ShopSummary,query:string,maxItemPrice=''):MenuItem[]{
  const words=searchWords(query);if(!words.length&&!maxItemPrice)return [];
- return shop.menuIndex.map(item=>({item,score:words.reduce((n,word)=>n+(normalize(item.name).includes(word)?3:normalize([item.description,...(item.tags??[])].join(' ')).includes(word)?1:0),0)})).filter(x=>(!words.length||x.score>0)&&(!maxItemPrice||(['food','drink','goods'].includes(x.item.kind)&&x.item.price<=Number(maxItemPrice)))).sort((a,b)=>b.score-a.score).map(x=>x.item);
+ const exact=normalize(query.trim());
+ return shop.menuIndex.map(item=>{
+   const name=searchable(item.name);
+   const description=searchable([item.description,...(item.tags??[])].join(' '));
+   const score=words.reduce((n,word)=>n+(name.includes(word)?3:description.includes(word)?1:0),0);
+   return {item,score,exact:normalize(item.name)===exact};
+ }).filter(x=>(!words.length||x.score>0)&&(!maxItemPrice||(['food','drink','goods'].includes(x.item.kind)&&x.item.price<=Number(maxItemPrice))))
+   .sort((a,b)=>Number(b.exact)-Number(a.exact)||b.score-a.score).map(x=>x.item);
 }
 export function matchesFilters(shop:ShopSummary,filters:Filters, extraText=''){
  if(filters.category!=='all'&&shop.category!==filters.category)return false;
@@ -23,7 +37,7 @@ export function matchesFilters(shop:ShopSummary,filters:Filters, extraText=''){
    const candidates=matches.length?matches:shop.menuIndex;
    if(!candidates.some(i=>['food','drink','goods'].includes(i.kind)&&i.price<=limit))return false;
  }
- const haystack=normalize([shop.name,shop.description,shop.searchText,...shop.menuIndex.flatMap(i=>[i.name,i.description,...(i.tags??[])]),...shop.tags,shop.openingHours,extraText].join(' '));
+ const haystack=searchable([shop.name,shop.description,shop.searchText,...shop.menuIndex.flatMap(i=>[i.name,i.description,...(i.tags??[])]),...shop.tags,shop.openingHours,extraText].join(' '));
  return searchWords(filters.query).every(word=>haystack.includes(word));
 }
 export function sample<T>(items:readonly T[],count:number,rng= Math.random):T[]{const pool=[...items];for(let i=pool.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}return pool.slice(0,Math.max(0,count));}

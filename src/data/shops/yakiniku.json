@@ -188,7 +188,7 @@
               "description": "柚子皮の香りが残るさっぱり味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "yakiniku-1-curated-3",
@@ -424,7 +424,7 @@
               "description": "柚子皮の香りが残るさっぱり味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "yakiniku-2-curated-9",
@@ -697,7 +697,7 @@
               "description": "柚子皮の香りが残るさっぱり味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             }
           ]
         }

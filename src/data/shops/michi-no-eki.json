@@ -91,7 +91,7 @@
               "description": "山菜をたっぷりのせた麺。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-1-item-7",
@@ -100,7 +100,7 @@
               "description": "歯ごたえのある太めの蕎麦。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-1-item-8",
@@ -109,7 +109,7 @@
               "description": "季節野菜の揚げたて天ぷら。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-1-item-9",
@@ -127,7 +127,7 @@
               "description": "地元風牛乳の甘みを楽しむソフト。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             }
           ]
         },
@@ -336,7 +336,7 @@
               "description": "山菜をたっぷりのせた麺。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-2-item-7",
@@ -345,7 +345,7 @@
               "description": "歯ごたえのある太めの蕎麦。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-2-item-8",
@@ -354,7 +354,7 @@
               "description": "季節野菜の揚げたて天ぷら。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-2-item-9",
@@ -372,7 +372,7 @@
               "description": "地元風牛乳の甘みを楽しむソフト。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             }
           ]
         },
@@ -619,7 +619,7 @@
               "description": "山菜をたっぷりのせた麺。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-3-staple-6",
@@ -628,7 +628,7 @@
               "description": "地元風牛乳の甘みを楽しむソフト。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "michi-no-eki-3-staple-7",
@@ -637,7 +637,7 @@
               "description": "歯ごたえのある太めの蕎麦。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "michi-no-eki-3-staple-8",

@@ -745,7 +745,7 @@
               "name": "小箱のチョコボンボン",
               "price": 15,
               "kind": "goods",
-              "description": "一口チョコを箱に。",
+              "description": "一口サイズのチョコレート六個入り。小箱一つの価格。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-1-signature-1",
               "recommended": true
@@ -763,7 +763,7 @@
               "name": "ペパーミント飴",
               "price": 5,
               "kind": "goods",
-              "description": "小袋入りのミント飴。",
+              "description": "ミント風味の飴。小袋一つに正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-1-item-2",
               "recommended": false
@@ -799,7 +799,7 @@
               "name": "バタークッキー",
               "price": 10,
               "kind": "goods",
-              "description": "小袋の焼き菓子。",
+              "description": "バターを使った焼き菓子。小袋一つに正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-1-item-6",
               "recommended": false
@@ -1000,7 +1000,7 @@
               "name": "ペパーミント飴",
               "price": 5,
               "kind": "goods",
-              "description": "小袋入りのミント飴。",
+              "description": "ミント風味の飴。小袋一つに正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-2-item-2",
               "recommended": false
@@ -1036,7 +1036,7 @@
               "name": "バタークッキー",
               "price": 10,
               "kind": "goods",
-              "description": "小袋の焼き菓子。",
+              "description": "バターを使った焼き菓子。小袋一つに正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-2-item-6",
               "recommended": false
@@ -1237,7 +1237,7 @@
               "name": "ペパーミント飴",
               "price": 5,
               "kind": "goods",
-              "description": "小袋入りのミント飴。",
+              "description": "ミント風味の飴。小袋一つに正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-3-item-2",
               "recommended": false
@@ -1273,7 +1273,7 @@
               "name": "バタークッキー",
               "price": 10,
               "kind": "goods",
-              "description": "小袋の焼き菓子。",
+              "description": "バターを使った焼き菓子。小袋一つに正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-3-item-6",
               "recommended": false

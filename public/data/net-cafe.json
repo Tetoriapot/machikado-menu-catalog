@@ -37,7 +37,7 @@
               "id": "net-cafe-1-item-2",
               "name": "延長十分",
               "price": 100,
-              "description": "基本料金への追加分。",
+              "description": "基本料金やパックに含まれる時間を過ぎると、一人につき10分ごとにかかる料金。",
               "recommended": false,
               "kind": "fee"
             },
@@ -86,7 +86,7 @@
               "description": "温かいご飯に定番のカレー。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-1-item-7",
@@ -95,7 +95,7 @@
               "description": "唐揚げと甘辛だれの丼。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-1-item-8",
@@ -104,7 +104,7 @@
               "description": "食べやすいミートパスタ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-1-item-9",
@@ -122,7 +122,7 @@
               "description": "ソーセージを挟んだ温かいパン。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-1-curated-2",
@@ -131,7 +131,7 @@
               "description": "夜食にも食べやすい出汁のご飯。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -299,6 +299,14 @@
               "description": "パソコン付き個室の短時間利用。",
               "recommended": false,
               "kind": "fee"
+            },
+            {
+              "id": "net-cafe-2-review-20261226-1",
+              "name": "延長十分",
+              "price": 110,
+              "kind": "fee",
+              "description": "選んだ席やパックの利用時間を過ぎると、一人につき10分ごとにかかる料金。",
+              "recommended": false
             }
           ]
         },
@@ -313,7 +321,7 @@
               "description": "温かいご飯に定番のカレー。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-2-curated-4",
@@ -322,7 +330,7 @@
               "description": "彩り野菜を添えたカレー。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-2-item-8",
@@ -331,7 +339,7 @@
               "description": "食べやすいミートパスタ。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-2-curated-5",
@@ -340,7 +348,7 @@
               "description": "机でも食べやすい温かいパン。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-2-item-10",
@@ -349,7 +357,7 @@
               "description": "ソーセージを挟んだ温かいパン。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-2-curated-6",
@@ -524,7 +532,7 @@
               "id": "net-cafe-3-staple-3",
               "name": "延長十分",
               "price": 100,
-              "description": "基本料金への追加分。",
+              "description": "基本料金やパックに含まれる時間を過ぎると、一人につき10分ごとにかかる料金。",
               "recommended": false,
               "kind": "fee"
             },
@@ -576,7 +584,7 @@
               "description": "温かいご飯に定番のカレー。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-3-staple-6",
@@ -594,7 +602,7 @@
               "description": "唐揚げと甘辛だれの丼。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "net-cafe-3-staple-8",
@@ -603,7 +611,7 @@
               "description": "ソーセージを挟んだ温かいパン。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -1170,7 +1178,7 @@
         "1998年",
         "印刷を頼めるネット喫茶"
       ],
-      "description": "1998年の日本の架空都市・若葉市を舞台にした印刷を頼めるネット喫茶。昼は作業中の人、夜は長距離移動の休憩客が来る。明け方には窓際の読書席が明るくなる。",
+      "description": "1998年の日本の架空都市・若葉市を舞台にした印刷を頼めるネット喫茶。昼は文書作業の人、夜は長距離移動の休憩客が来る。閉店時刻の22時までに作業を終えるよう案内する。",
       "openingHours": "10:00〜22:00（火曜休）",
       "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。 利用パックは入店時に選び、含まれる通常利用料は重ねて加算しません。超過は十五分ごとの延長料金。印刷・物販・操作案内は別料金です。",
       "scene": {

@@ -1,0 +1,5194 @@
+{
+  "date": "2026-12-26",
+  "baselineCommit": "e3ef08ccb8967a17b79bf3018589de1d543f9637",
+  "before": {
+    "shops": 315,
+    "items": 6664
+  },
+  "after": {
+    "shops": 315,
+    "items": 6669
+  },
+  "baselineItemIdsSha256": "278dbb361077cbfeec6e16f8c9ca133803097a327a7795fde3d73340c3a93083",
+  "baselineShopIdsSha256": "54343faff3deb2d1f92d18bb0871357e3be41216dac2fe4113e3e012e3c3939e",
+  "summary": {
+    "editedItems": 305,
+    "priceChanges": 2,
+    "addedItems": 5,
+    "editedShops": 92
+  },
+  "byEra": {
+    "modern": {
+      "shops": 195,
+      "items": 4122
+    },
+    "showa": {
+      "shops": 30,
+      "items": 636
+    },
+    "victorian": {
+      "shops": 30,
+      "items": 636
+    },
+    "america-1920s": {
+      "shops": 30,
+      "items": 639
+    },
+    "heisei": {
+      "shops": 30,
+      "items": 636
+    }
+  },
+  "sources": [
+    {
+      "id": "tokyo-1968-1998",
+      "title": "総務省統計局「主要品目の東京都区部小売価格」",
+      "url": "https://www.stat.go.jp/data/kouri/doukou/zuhyou/kubu_chouki.xls",
+      "catalogUrl": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "sha256": "94875f9c3bea88a2c43372d90c78894fc8034eaea1691e853c6c065a0faeb920",
+      "accessed": "2026-12-26",
+      "period": "1968 / 1998",
+      "region": "東京都区部",
+      "type": "official-statistics",
+      "observed": "1003-5181シートの30・60行と、品目名及び銘柄等の変遷の387・397〜398・407・409・413・415行を確認。1968年の二級清酒1,800ml瓶は598円。ビールは1968年が633ml瓶126円、1998年が350ml缶220円。両年のかけうどん並は63.8円と467円、中華そば一杯は76.9円と515円、カレーライス並一皿は123円と652円、喫茶店のコーヒー一杯は83円と412円。",
+      "limits": "各年の調査規格を使用。トースト等のサービスはコーヒー代に含まない。架空都市の特定店舗のメニューではない。"
+    },
+    {
+      "id": "kirin-bottles",
+      "title": "キリン歴史ミュージアム「ビールびんの容量統一」",
+      "url": "https://museum.kirinholdings.com/history/theme/b14_12d.html",
+      "accessed": "2026-12-26",
+      "region": "日本",
+      "type": "manufacturer-history",
+      "observed": "1944年に大瓶約633ml、小瓶約334mlに統一。中瓶500mlは1957年に登場。",
+      "limits": "瓶の容量の参考。ジョッキの量と飲食店の価格は独自設定。"
+    },
+    {
+      "id": "nihon-u-20251104",
+      "title": "日本大学工学部学生食堂 メニュー",
+      "url": "https://www.ce.nihon-u.ac.jp/student/pdf/R7_11gakusyoku_menu.pdf",
+      "accessed": "2026-12-26",
+      "period": "2025-11-04改定版",
+      "region": "日本大学工学部",
+      "type": "official-menu",
+      "observed": "めん類の欄でかけうどん280円、醤油ラーメン380円。",
+      "limits": "改定版の掲載例。現在の実売価格、分量、他大学との条件の一致は未確認。"
+    },
+    {
+      "id": "maff-20261207",
+      "title": "農林水産省「食品価格動向調査（食肉・鶏卵）」",
+      "url": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-73.pdf",
+      "accessed": "2026-12-26",
+      "period": "2026-12-07/2026-12-09",
+      "region": "日本全国470店舗",
+      "type": "official-statistics",
+      "observed": "1ページの全国平均。税込で特売等を除く。サイズ混合の鶏卵10個314円。100g当たり豚ロース291円、鶏もも156円。",
+      "limits": "肉は原則国産、輸入品しかない場合は輸入品を含む。6個入り卵や他の部位には適用しない。"
+    }
+  ],
+  "checks": [
+    {
+      "shopId": "chinese-showa-1",
+      "itemIds": [
+        "chinese-showa-1-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "itemIds": [
+        "chinese-showa-2-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "itemIds": [
+        "chinese-showa-3-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemIds": [
+        "izakaya-showa-1-item-13",
+        "izakaya-showa-1-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "633ml瓶のビールと1,800ml瓶の二級清酒は小売価格。店内で出す生ビールや並酒の価格は据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemIds": [
+        "izakaya-showa-2-item-13",
+        "izakaya-showa-2-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "633ml瓶のビールと1,800ml瓶の二級清酒は小売価格。店内で出す生ビールや並酒の価格は据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemIds": [
+        "izakaya-showa-3-item-13",
+        "izakaya-showa-3-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "633ml瓶のビールと1,800ml瓶の二級清酒は小売価格。店内で出す生ビールや並酒の価格は据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemIds": [
+        "kissaten-heisei-1-item-1",
+        "kissaten-heisei-1-item-9"
+      ],
+      "decision": "price-retained",
+      "reason": "喫茶店のコーヒー単品を比較。カレーの統計は並一皿で、牛肉の量や具材は一致を確認できず据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemIds": [
+        "kissaten-heisei-2-item-1",
+        "kissaten-heisei-2-item-9"
+      ],
+      "decision": "price-retained",
+      "reason": "喫茶店のコーヒー単品を比較。カレーの統計は並一皿で、牛肉の量や具材は一致を確認できず据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemIds": [
+        "kissaten-heisei-3-item-1",
+        "kissaten-heisei-3-item-9"
+      ],
+      "decision": "price-retained",
+      "reason": "喫茶店のコーヒー単品を比較。カレーの統計は並一皿で、牛肉の量や具材は一致を確認できず据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemIds": [
+        "kissaten-showa-1-item-1",
+        "kissaten-showa-1-item-9"
+      ],
+      "decision": "price-retained",
+      "reason": "喫茶店のコーヒー単品を比較。カレーの統計は並一皿で、牛肉の量や具材は一致を確認できず据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemIds": [
+        "kissaten-showa-2-item-1",
+        "kissaten-showa-2-item-9"
+      ],
+      "decision": "price-retained",
+      "reason": "喫茶店のコーヒー単品を比較。カレーの統計は並一皿で、牛肉の量や具材は一致を確認できず据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemIds": [
+        "kissaten-showa-3-item-1",
+        "kissaten-showa-3-item-9"
+      ],
+      "decision": "price-retained",
+      "reason": "喫茶店のコーヒー単品を比較。カレーの統計は並一皿で、牛肉の量や具材は一致を確認できず据え置き。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "itemIds": [
+        "ramen-heisei-1-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の中華そば一杯の年平均を参照。醤油味限定の統計ではないため、各店の価格を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "itemIds": [
+        "ramen-heisei-1-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "itemIds": [
+        "ramen-heisei-2-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の中華そば一杯の年平均を参照。醤油味限定の統計ではないため、各店の価格を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "itemIds": [
+        "ramen-heisei-2-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "itemIds": [
+        "ramen-heisei-3-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の中華そば一杯の年平均を参照。醤油味限定の統計ではないため、各店の価格を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "itemIds": [
+        "ramen-heisei-3-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "itemIds": [
+        "ramen-showa-1-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の中華そば一杯の年平均を参照。醤油味限定の統計ではないため、各店の価格を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "itemIds": [
+        "ramen-showa-1-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "itemIds": [
+        "ramen-showa-2-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の中華そば一杯の年平均を参照。醤油味限定の統計ではないため、各店の価格を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "itemIds": [
+        "ramen-showa-2-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "itemIds": [
+        "ramen-showa-3-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の中華そば一杯の年平均を参照。醤油味限定の統計ではないため、各店の価格を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "itemIds": [
+        "ramen-showa-3-item-16"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "itemIds": [
+        "student-cafeteria-1-item-6",
+        "student-cafeteria-1-item-7"
+      ],
+      "decision": "price-retained",
+      "reason": "日本大学工学部の2025年11月改定版ではうどん280円、醤油ラーメン380円。量と提供条件が同じとは限らず、各店の価格を維持。",
+      "sources": [
+        "nihon-u-20251104"
+      ]
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "itemIds": [
+        "student-cafeteria-2-item-6"
+      ],
+      "decision": "price-retained",
+      "reason": "日本大学工学部の2025年11月改定版ではうどん280円、醤油ラーメン380円。量と提供条件が同じとは限らず、各店の価格を維持。",
+      "sources": [
+        "nihon-u-20251104"
+      ]
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "itemIds": [
+        "student-cafeteria-3-staple-5",
+        "student-cafeteria-3-staple-7"
+      ],
+      "decision": "price-retained",
+      "reason": "日本大学工学部の2025年11月改定版ではうどん280円、醤油ラーメン380円。量と提供条件が同じとは限らず、各店の価格を維持。",
+      "sources": [
+        "nihon-u-20251104"
+      ]
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemIds": [
+        "supermarket-1-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "混合サイズ10個の全国平均314円を参考に、安価な店舗の298円を維持。",
+      "sources": [
+        "maff-20261207"
+      ]
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemIds": [
+        "supermarket-1-review-20261201-1"
+      ],
+      "decision": "price-retained",
+      "reason": "豚ロースの全国平均を200gに換算すると582円。国産品の一パック598円を維持。",
+      "sources": [
+        "maff-20261207"
+      ]
+    },
+    {
+      "shopId": "supermarket-2",
+      "itemIds": [
+        "supermarket-2-review-20261201-1"
+      ],
+      "decision": "price-retained",
+      "reason": "鶏もも肉の全国平均を300gに換算すると468円。国産品の一パック478円を維持。",
+      "sources": [
+        "maff-20261207"
+      ]
+    },
+    {
+      "shopId": "supermarket-3",
+      "itemIds": [
+        "supermarket-3-staple-1"
+      ],
+      "decision": "price-retained",
+      "reason": "混合サイズ10個の全国平均314円を参考に、安価な店舗の298円を維持。",
+      "sources": [
+        "maff-20261207"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemIds": [
+        "teishoku-showa-1-item-13"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemIds": [
+        "teishoku-showa-2-item-13"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemIds": [
+        "teishoku-showa-3-item-13"
+      ],
+      "decision": "price-retained",
+      "reason": "統計の小売価格は1968年が633ml瓶、1998年が350ml缶。店内で出す500ml瓶とは条件が違うため据え置き。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    },
+    {
+      "shopId": "udon-showa-1",
+      "itemIds": [
+        "udon-showa-1-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の並一杯63.8円を参考に60円を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "udon-showa-2",
+      "itemIds": [
+        "udon-showa-2-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の並一杯63.8円を参考に60円を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "udon-showa-3",
+      "itemIds": [
+        "udon-showa-3-item-1"
+      ],
+      "decision": "price-retained",
+      "reason": "東京都区部の並一杯63.8円を参考に60円を維持。",
+      "sources": [
+        "tokyo-1968-1998"
+      ]
+    },
+    {
+      "shopId": "unagi-showa-1",
+      "itemIds": [
+        "unagi-showa-1-signature-3"
+      ],
+      "decision": "price-retained",
+      "reason": "比較対象が大瓶の小売価格のため、店内の小瓶の価格は維持。",
+      "sources": [
+        "tokyo-1968-1998",
+        "kirin-bottles"
+      ]
+    }
+  ],
+  "sourceRegister": "docs/catalog-review.md",
+  "scope": "全件の構造と商品名検索を検査。おすすめの分類、追加料金、営業時間、英米の分量を点検。昭和と平成の飲食物、現代の学食とスーパーで一部の価格を資料と照合。料金の追加と改定は架空店舗内の比較による。",
+  "remainingCandidates": [],
+  "unverified": [
+    {
+      "groups": [
+        "showa",
+        "heisei"
+      ],
+      "reason": "飲食店のビール、定食の分量や個別店舗の当時のメニューは未照合。"
+    },
+    {
+      "groups": [
+        "victorian/confectionery",
+        "victorian/stationery",
+        "america-1920s/delicatessen",
+        "america-1920s/cinema"
+      ],
+      "reason": "設定年の小売価格は未照合。"
+    },
+    {
+      "groups": [
+        "modern/karaoke",
+        "modern/net-cafe",
+        "modern/student-cafeteria",
+        "modern/supermarket"
+      ],
+      "reason": "時間料金は架空設定。学食の現行価格、卵六個入りと肉の他部位の実売価格は未確認。"
+    }
+  ],
+  "nextTargets": [
+    "1890年の菓子と文具、1926年のデリと映画館の数量付き小売価格",
+    "昭和・平成の店内メニューと提供量",
+    "現代の米・牛乳・おにぎりと学食の改定情報"
+  ],
+  "changes": [
+    {
+      "shopId": "bento-heisei-1",
+      "itemId": "bento-heisei-1-item-13",
+      "before": {
+        "description": "弁当のご飯を増量。"
+      },
+      "after": {
+        "description": "弁当一個のご飯を炊飯後200gから300gに増やす追加料金。おかずの量は変わらない。"
+      },
+      "reason": "増量の対象と分量を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-1",
+      "itemId": "bento-heisei-1-item-14",
+      "before": {
+        "description": "容器一杯の炊きたてご飯。"
+      },
+      "after": {
+        "description": "炊きたての白ご飯を一食分（炊飯後200g）詰める。おかずは付かない。"
+      },
+      "reason": "弁当とは別に買うご飯の量を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-1",
+      "itemId": "bento-heisei-1-item-18",
+      "before": {
+        "description": "弁当の白飯をしらすと青菜のご飯に替える。"
+      },
+      "after": {
+        "description": "弁当一個の白飯をしらすと青菜の混ぜご飯に替える追加料金。大盛りにする場合は増量料金もかかる。"
+      },
+      "reason": "ご飯の変更と増量の料金を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-2",
+      "itemId": "bento-heisei-2-signature-3",
+      "before": {
+        "description": "弁当の白飯を小盛りに変更。追加料金なし、弁当本体の値引きはありません。"
+      },
+      "after": {
+        "description": "弁当の白飯を炊飯後200gから150gに減らす。追加料金はかからず、弁当の価格は変わらない。"
+      },
+      "reason": "少量の白飯を定義し、無料変更と本体の値引きなしを維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-2",
+      "itemId": "bento-heisei-2-item-13",
+      "before": {
+        "description": "弁当のご飯を増量。"
+      },
+      "after": {
+        "description": "弁当一個のご飯を炊飯後200gから300gに増やす追加料金。おかずの量は変わらない。"
+      },
+      "reason": "増量の対象と分量を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-2",
+      "itemId": "bento-heisei-2-item-14",
+      "before": {
+        "description": "容器一杯の炊きたてご飯。"
+      },
+      "after": {
+        "description": "炊きたての白ご飯を一食分（炊飯後200g）詰める。おかずは付かない。"
+      },
+      "reason": "弁当とは別に買うご飯の量を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-2",
+      "itemId": "bento-heisei-2-item-18",
+      "before": {
+        "description": "弁当の白飯をしらすと青菜のご飯に替える。"
+      },
+      "after": {
+        "description": "弁当一個の白飯をしらすと青菜の混ぜご飯に替える追加料金。大盛りにする場合は増量料金もかかる。"
+      },
+      "reason": "ご飯の変更と増量の料金を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-3",
+      "itemId": "bento-heisei-3-item-13",
+      "before": {
+        "description": "弁当のご飯を増量。"
+      },
+      "after": {
+        "description": "弁当一個のご飯を炊飯後200gから300gに増やす追加料金。おかずの量は変わらない。"
+      },
+      "reason": "増量の対象と分量を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-3",
+      "itemId": "bento-heisei-3-item-14",
+      "before": {
+        "description": "容器一杯の炊きたてご飯。"
+      },
+      "after": {
+        "description": "炊きたての白ご飯を一食分（炊飯後200g）詰める。おかずは付かない。"
+      },
+      "reason": "弁当とは別に買うご飯の量を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-3",
+      "itemId": "bento-heisei-3-item-18",
+      "before": {
+        "description": "弁当の白飯をしらすと青菜のご飯に替える。"
+      },
+      "after": {
+        "description": "弁当一個の白飯をしらすと青菜の混ぜご飯に替える追加料金。大盛りにする場合は増量料金もかかる。"
+      },
+      "reason": "ご飯の変更と増量の料金を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-5",
+      "before": {
+        "description": "柑橘の香りを楽しむポットティー。",
+        "kind": "food",
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "description": "柑橘の香りの紅茶。ポット一つ分の価格。",
+        "kind": "drink",
+        "recommendationGroup": "drink"
+      },
+      "reason": "飲み物を料理に分類していたため、商品種別とおすすめの分類を飲料に統一。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-14",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-item-15",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-1",
+      "itemId": "cafe-1-curated-3",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-item-5",
+      "before": {
+        "description": "柑橘の香りを楽しむポットティー。",
+        "kind": "food",
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "description": "柑橘の香りの紅茶。ポット一つ分の価格。",
+        "kind": "drink",
+        "recommendationGroup": "drink"
+      },
+      "reason": "飲み物を料理に分類していたため、商品種別とおすすめの分類を飲料に統一。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-curated-4",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-curated-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-curated-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-item-15",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-2",
+      "itemId": "cafe-2-curated-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-3",
+      "itemId": "cafe-3-staple-4",
+      "before": {
+        "description": "柑橘の香りを楽しむポットティー。",
+        "kind": "food",
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "description": "柑橘の香りの紅茶。ポット一つ分の価格。",
+        "kind": "drink",
+        "recommendationGroup": "drink"
+      },
+      "reason": "飲み物を料理に分類していたため、商品種別とおすすめの分類を飲料に統一。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-3",
+      "itemId": "cafe-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-3",
+      "itemId": "cafe-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-3",
+      "itemId": "cafe-3-staple-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "cafe-3",
+      "itemId": "cafe-3-staple-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "chinese-1",
+      "itemId": "chinese-1-item-13",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "chinese-2",
+      "itemId": "chinese-2-item-13",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "chinese-showa-1",
+      "itemId": "chinese-showa-1-item-16",
+      "before": {
+        "description": "中瓶。冷えたグラスと一緒に。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に冷えたグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "itemId": "chinese-showa-2-item-16",
+      "before": {
+        "description": "中瓶。冷えたグラスと一緒に。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に冷えたグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "itemId": "chinese-showa-3-item-16",
+      "before": {
+        "description": "中瓶。冷えたグラスと一緒に。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に冷えたグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "itemId": "cinema-america-1920s-1-signature-1",
+      "before": {
+        "description": "一口チョコを箱に。"
+      },
+      "after": {
+        "description": "一口サイズのチョコレート六個入り。小箱一つの価格。"
+      },
+      "reason": "箱単位での販売数を架空店の設定として明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "itemId": "cinema-america-1920s-1-item-2",
+      "before": {
+        "description": "小袋入りのミント飴。"
+      },
+      "after": {
+        "description": "ミント風味の飴。小袋一つに正味二オンス（約57g）入り。"
+      },
+      "reason": "説明だけに小袋とあったため、既存の小袋と同じ重さを設定。史料上の包装規格は未確認。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "itemId": "cinema-america-1920s-1-item-6",
+      "before": {
+        "description": "小袋の焼き菓子。"
+      },
+      "after": {
+        "description": "バターを使った焼き菓子。小袋一つに正味二オンス（約57g）入り。"
+      },
+      "reason": "説明だけに小袋とあったため、既存の小袋と同じ重さを設定。史料上の包装規格は未確認。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "itemId": "cinema-america-1920s-2-item-2",
+      "before": {
+        "description": "小袋入りのミント飴。"
+      },
+      "after": {
+        "description": "ミント風味の飴。小袋一つに正味二オンス（約57g）入り。"
+      },
+      "reason": "説明だけに小袋とあったため、既存の小袋と同じ重さを設定。史料上の包装規格は未確認。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "itemId": "cinema-america-1920s-2-item-6",
+      "before": {
+        "description": "小袋の焼き菓子。"
+      },
+      "after": {
+        "description": "バターを使った焼き菓子。小袋一つに正味二オンス（約57g）入り。"
+      },
+      "reason": "説明だけに小袋とあったため、既存の小袋と同じ重さを設定。史料上の包装規格は未確認。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "itemId": "cinema-america-1920s-3-item-2",
+      "before": {
+        "description": "小袋入りのミント飴。"
+      },
+      "after": {
+        "description": "ミント風味の飴。小袋一つに正味二オンス（約57g）入り。"
+      },
+      "reason": "説明だけに小袋とあったため、既存の小袋と同じ重さを設定。史料上の包装規格は未確認。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "itemId": "cinema-america-1920s-3-item-6",
+      "before": {
+        "description": "小袋の焼き菓子。"
+      },
+      "after": {
+        "description": "バターを使った焼き菓子。小袋一つに正味二オンス（約57g）入り。"
+      },
+      "reason": "説明だけに小袋とあったため、既存の小袋と同じ重さを設定。史料上の包装規格は未確認。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "curry-1",
+      "itemId": "curry-1-item-6",
+      "before": {
+        "description": "カレーに添える追加の卵。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "カレー一皿にゆで卵を一個添える追加料金。カレー代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "curry-1",
+      "itemId": "curry-1-item-7",
+      "before": {
+        "description": "まろやかさを加えるトッピング。",
+        "recommended": true,
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "カレー一皿にチーズをのせる追加料金。カレー代は別。",
+        "recommended": false,
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "curry-2",
+      "itemId": "curry-2-item-6",
+      "before": {
+        "description": "カレーに添える追加の卵。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "カレー一皿にゆで卵を一個添える追加料金。カレー代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "curry-2",
+      "itemId": "curry-2-item-7",
+      "before": {
+        "description": "まろやかさを加えるトッピング。",
+        "recommended": true,
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "カレー一皿にチーズをのせる追加料金。カレー代は別。",
+        "recommended": false,
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "curry-3",
+      "itemId": "curry-3-staple-5",
+      "before": {
+        "description": "カレーに添える追加の卵。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "カレー一皿にゆで卵を一個添える追加料金。カレー代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "curry-3",
+      "itemId": "curry-3-staple-7",
+      "before": {
+        "description": "まろやかさを加えるトッピング。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "カレー一皿にチーズをのせる追加料金。カレー代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "itemId": "delicatessen-america-1920s-1-item-12",
+      "before": {
+        "description": "食事用のパンを包む。 半ポンド（約227g）分を包む。"
+      },
+      "after": {
+        "description": "食事用のライ麦パンを半ポンド（約227g）ずつ包む。"
+      },
+      "reason": "重複する説明を整理。重さと販売単位は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "itemId": "delicatessen-america-1920s-2-item-12",
+      "before": {
+        "description": "食事用のパンを包む。 半ポンド（約227g）分を包む。"
+      },
+      "after": {
+        "description": "食事用のライ麦パンを半ポンド（約227g）ずつ包む。"
+      },
+      "reason": "重複する説明を整理。重さと販売単位は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "itemId": "delicatessen-america-1920s-3-item-12",
+      "before": {
+        "description": "食事用のパンを包む。 半ポンド（約227g）分を包む。"
+      },
+      "after": {
+        "description": "食事用のライ麦パンを半ポンド（約227g）ずつ包む。"
+      },
+      "reason": "重複する説明を整理。重さと販売単位は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "family-restaurant-1",
+      "itemId": "family-restaurant-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-1",
+      "itemId": "family-restaurant-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-1",
+      "itemId": "family-restaurant-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-1",
+      "itemId": "family-restaurant-1-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-2",
+      "itemId": "family-restaurant-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-2",
+      "itemId": "family-restaurant-2-curated-4",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-2",
+      "itemId": "family-restaurant-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-2",
+      "itemId": "family-restaurant-2-curated-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-2",
+      "itemId": "family-restaurant-2-curated-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-3",
+      "itemId": "family-restaurant-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-3",
+      "itemId": "family-restaurant-3-staple-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-3",
+      "itemId": "family-restaurant-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-3",
+      "itemId": "family-restaurant-3-staple-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "family-restaurant-3",
+      "itemId": "family-restaurant-3-staple-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "fish-and-chips-victorian-1",
+      "itemId": "fish-and-chips-victorian-1-item-7",
+      "before": {
+        "description": "揚げた芋の小包み。"
+      },
+      "after": {
+        "description": "揚げたじゃがいもを四オンス（約113g）包む。"
+      },
+      "reason": "大小の量を区別。揚げた後の重さは架空店の設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "fish-and-chips-victorian-1",
+      "itemId": "fish-and-chips-victorian-1-item-8",
+      "before": {
+        "description": "揚げた芋を多めに。"
+      },
+      "after": {
+        "description": "揚げたじゃがいもを六オンス（約170g）包む。"
+      },
+      "reason": "小の1.5倍の価格に合わせ、揚げた後の重さを小の1.5倍に設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "fish-and-chips-victorian-2",
+      "itemId": "fish-and-chips-victorian-2-item-7",
+      "before": {
+        "description": "揚げた芋の小包み。"
+      },
+      "after": {
+        "description": "揚げたじゃがいもを四オンス（約113g）包む。"
+      },
+      "reason": "大小の量を区別。揚げた後の重さは架空店の設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "fish-and-chips-victorian-2",
+      "itemId": "fish-and-chips-victorian-2-item-8",
+      "before": {
+        "description": "揚げた芋を多めに。"
+      },
+      "after": {
+        "description": "揚げたじゃがいもを六オンス（約170g）包む。"
+      },
+      "reason": "小の1.5倍の価格に合わせ、揚げた後の重さを小の1.5倍に設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "fish-and-chips-victorian-3",
+      "itemId": "fish-and-chips-victorian-3-item-7",
+      "before": {
+        "description": "揚げた芋の小包み。"
+      },
+      "after": {
+        "description": "揚げたじゃがいもを四オンス（約113g）包む。"
+      },
+      "reason": "大小の量を区別。揚げた後の重さは架空店の設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "fish-and-chips-victorian-3",
+      "itemId": "fish-and-chips-victorian-3-item-8",
+      "before": {
+        "description": "揚げた芋を多めに。"
+      },
+      "after": {
+        "description": "揚げたじゃがいもを六オンス（約170g）包む。"
+      },
+      "reason": "小の1.5倍の価格に合わせ、揚げた後の重さを小の1.5倍に設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "general-store-america-1920s-3",
+      "itemId": "general-store-america-1920s-3-review-20261103-2",
+      "before": {
+        "recommendationGroup": "service"
+      },
+      "after": {},
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "無料の挽き分けはサービス。抽選対象外のため、型にないおすすめ分類の値を解消。料金と利用条件は維持。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-2",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-4",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-5",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-curated-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-1",
+      "itemId": "izakaya-1-curated-2",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-item-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-curated-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-item-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-curated-2",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-item-5",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-curated-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-curated-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-2",
+      "itemId": "izakaya-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-3",
+      "itemId": "izakaya-3-staple-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-3",
+      "itemId": "izakaya-3-staple-2",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-3",
+      "itemId": "izakaya-3-staple-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-3",
+      "itemId": "izakaya-3-staple-4",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-3",
+      "itemId": "izakaya-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-3",
+      "itemId": "izakaya-3-staple-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-2",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-4",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-5",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-6",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemId": "izakaya-showa-1-item-13",
+      "before": {
+        "description": "よく冷えた中ジョッキ。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      },
+      "reason": "生ビールの量は架空店の設定。大瓶の小売統計からジョッキの量や料金は算出しない。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-2",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-4",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-5",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-6",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemId": "izakaya-showa-2-item-13",
+      "before": {
+        "description": "よく冷えた中ジョッキ。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      },
+      "reason": "生ビールの量は架空店の設定。大瓶の小売統計からジョッキの量や料金は算出しない。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-2",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-3",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-4",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-5",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-6",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "最初に頼む小鉢やつまみを主食から一品料理に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "小鉢と区別し、主菜や締めのご飯をおすすめの主な料理に分類。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemId": "izakaya-showa-3-item-13",
+      "before": {
+        "description": "よく冷えた中ジョッキ。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      },
+      "reason": "生ビールの量は架空店の設定。大瓶の小売統計からジョッキの量や料金は算出しない。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-3",
+      "itemId": "karaoke-3-original-1",
+      "before": {
+        "price": 1100,
+        "description": "平日11〜16時入店の一人分室料。飲料は別。"
+      },
+      "after": {
+        "price": 980,
+        "description": "平日11:00から16:00までに入店した場合の一人分の室料。18:00を過ぎても三時間分は定額。飲料は別料金。"
+      },
+      "reason": "平日昼の通常料金は180円の六回分で1,080円。昼だけの利用でも通常料金を上回らないようにし、夜にまたがる場合の条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-3",
+      "itemId": "karaoke-3-original-2",
+      "before": {
+        "price": 480,
+        "description": "全日11〜12時入店の一人分室料。飲料は別。"
+      },
+      "after": {
+        "price": 330,
+        "description": "曜日を問わず、11:00から12:00までに入店した場合の一人一時間分の室料。飲料は別料金。"
+      },
+      "reason": "平日昼の通常料金は180円の二回分で360円。付帯サービスのない一時間パックが平日に割高にならないように修正。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-heisei-1",
+      "itemId": "karaoke-heisei-1-signature-1",
+      "before": {
+        "description": "平日昼の一人分の室料。"
+      },
+      "after": {
+        "description": "平日12:00〜18:00の間に90分利用した場合の一人分の室料。"
+      },
+      "reason": "午後の利用範囲を昼料金の終了時刻に合わせて明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-heisei-2",
+      "itemId": "karaoke-heisei-2-signature-1",
+      "before": {
+        "description": "土曜昼の一人分の室料。"
+      },
+      "after": {
+        "description": "土曜11:00〜18:00の間に二時間利用した場合の一人分の室料。"
+      },
+      "reason": "土曜限定のパックと通常料金を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-heisei-3",
+      "itemId": "karaoke-heisei-3-signature-1",
+      "before": {
+        "description": "平日夜の一人分の室料。"
+      },
+      "after": {
+        "description": "平日18:00〜翌5:00の間に一時間利用した場合の一人分の室料。"
+      },
+      "reason": "夜の利用時間を店舗の閉店時刻に合わせて明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-1",
+      "itemId": "kissaten-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-1",
+      "itemId": "kissaten-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-1",
+      "itemId": "kissaten-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-1",
+      "itemId": "kissaten-1-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-1",
+      "itemId": "kissaten-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-1",
+      "itemId": "kissaten-1-curated-2",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-curated-4",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-curated-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-curated-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-2",
+      "itemId": "kissaten-2-curated-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-3",
+      "itemId": "kissaten-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-3",
+      "itemId": "kissaten-3-staple-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-3",
+      "itemId": "kissaten-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-3",
+      "itemId": "kissaten-3-staple-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-1",
+      "before": {
+        "description": "酸味を抑えた、香ばしい深煎りブレンド。"
+      },
+      "after": {
+        "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。"
+      },
+      "reason": "モーニングセットとコーヒー単品を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-9",
+      "before": {
+        "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。ルーだけの料金と区別。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-1",
+      "itemId": "kissaten-heisei-1-item-12",
+      "before": {
+        "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。営業時間と注文の締め切りを併記。セットに含む珈琲の単品料金は不要。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-1",
+      "before": {
+        "description": "酸味を抑えた、香ばしい深煎りブレンド。"
+      },
+      "after": {
+        "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。"
+      },
+      "reason": "モーニングセットとコーヒー単品を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-9",
+      "before": {
+        "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。ルーだけの料金と区別。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-2",
+      "itemId": "kissaten-heisei-2-item-12",
+      "before": {
+        "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。営業時間と注文の締め切りを併記。セットに含む珈琲の単品料金は不要。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-1",
+      "before": {
+        "description": "酸味を抑えた、香ばしい深煎りブレンド。"
+      },
+      "after": {
+        "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。"
+      },
+      "reason": "モーニングセットとコーヒー単品を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-9",
+      "before": {
+        "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。ルーだけの料金と区別。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-heisei-3",
+      "itemId": "kissaten-heisei-3-item-12",
+      "before": {
+        "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。営業時間と注文の締め切りを併記。セットに含む珈琲の単品料金は不要。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-1",
+      "before": {
+        "description": "酸味を抑えた、香ばしい深煎りブレンド。"
+      },
+      "after": {
+        "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。"
+      },
+      "reason": "モーニングセットとコーヒー単品を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-9",
+      "before": {
+        "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。ルーだけの料金と区別。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemId": "kissaten-showa-1-item-12",
+      "before": {
+        "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。営業時間と注文の締め切りを併記。セットに含む珈琲の単品料金は不要。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-1",
+      "before": {
+        "description": "酸味を抑えた、香ばしい深煎りブレンド。"
+      },
+      "after": {
+        "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。"
+      },
+      "reason": "モーニングセットとコーヒー単品を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-9",
+      "before": {
+        "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。ルーだけの料金と区別。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemId": "kissaten-showa-2-item-12",
+      "before": {
+        "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。営業時間と注文の締め切りを併記。セットに含む珈琲の単品料金は不要。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-1",
+      "before": {
+        "description": "酸味を抑えた、香ばしい深煎りブレンド。"
+      },
+      "after": {
+        "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。"
+      },
+      "reason": "モーニングセットとコーヒー単品を区別。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-9",
+      "before": {
+        "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。ルーだけの料金と区別。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemId": "kissaten-showa-3-item-12",
+      "before": {
+        "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。営業時間と注文の締め切りを併記。セットに含む珈琲の単品料金は不要。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "michi-no-eki-1",
+      "itemId": "michi-no-eki-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-1",
+      "itemId": "michi-no-eki-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-1",
+      "itemId": "michi-no-eki-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-1",
+      "itemId": "michi-no-eki-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-2",
+      "itemId": "michi-no-eki-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-2",
+      "itemId": "michi-no-eki-2-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-2",
+      "itemId": "michi-no-eki-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-2",
+      "itemId": "michi-no-eki-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-3",
+      "itemId": "michi-no-eki-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-3",
+      "itemId": "michi-no-eki-3-staple-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "michi-no-eki-3",
+      "itemId": "michi-no-eki-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemId": "net-cafe-1-item-2",
+      "before": {
+        "description": "基本料金への追加分。"
+      },
+      "after": {
+        "description": "基本料金やパックに含まれる時間を過ぎると、一人につき10分ごとにかかる料金。"
+      },
+      "reason": "基本料金への追加分という説明を、パック後の延長も別料金とする既存の注記に合わせた。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemId": "net-cafe-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemId": "net-cafe-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemId": "net-cafe-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemId": "net-cafe-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemId": "net-cafe-1-curated-2",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-2",
+      "itemId": "net-cafe-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-2",
+      "itemId": "net-cafe-2-curated-4",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-2",
+      "itemId": "net-cafe-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-2",
+      "itemId": "net-cafe-2-curated-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-2",
+      "itemId": "net-cafe-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-3",
+      "itemId": "net-cafe-3-staple-3",
+      "before": {
+        "description": "基本料金への追加分。"
+      },
+      "after": {
+        "description": "基本料金やパックに含まれる時間を過ぎると、一人につき10分ごとにかかる料金。"
+      },
+      "reason": "基本料金への追加分という説明を、パック後の延長も別料金とする既存の注記に合わせた。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "net-cafe-3",
+      "itemId": "net-cafe-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-3",
+      "itemId": "net-cafe-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "net-cafe-3",
+      "itemId": "net-cafe-3-staple-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-1",
+      "itemId": "pizza-1-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-1",
+      "itemId": "pizza-1-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-1",
+      "itemId": "pizza-1-item-15",
+      "before": {
+        "description": "小さなカップに凝縮した香り。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "小さなカップで出すエスプレッソ一杯。",
+        "kind": "drink",
+        "recommendationGroup": "drink"
+      },
+      "reason": "飲み物を料理に分類していたため、商品種別とおすすめの分類を飲料に統一。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-2",
+      "itemId": "pizza-2-item-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-2",
+      "itemId": "pizza-2-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-2",
+      "itemId": "pizza-2-item-15",
+      "before": {
+        "description": "小さなカップに凝縮した香り。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "小さなカップで出すエスプレッソ一杯。",
+        "kind": "drink",
+        "recommendationGroup": "drink"
+      },
+      "reason": "飲み物を料理に分類していたため、商品種別とおすすめの分類を飲料に統一。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-3",
+      "itemId": "pizza-3-staple-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-3",
+      "itemId": "pizza-3-staple-10",
+      "before": {
+        "description": "小さなカップに凝縮した香り。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "小さなカップで出すエスプレッソ一杯。",
+        "kind": "drink",
+        "recommendationGroup": "drink"
+      },
+      "reason": "飲み物を料理に分類していたため、商品種別とおすすめの分類を飲料に統一。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pizza-3",
+      "itemId": "pizza-3-staple-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "pub-victorian-1",
+      "itemId": "pub-victorian-1-signature-1",
+      "before": {
+        "description": "穏やかな樽酒の杯。"
+      },
+      "after": {
+        "description": "穏やかな味わいの樽生ビール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-1",
+      "itemId": "pub-victorian-1-item-1",
+      "before": {
+        "description": "樽のエールを小杯で。"
+      },
+      "after": {
+        "description": "樽から注ぐエール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-1",
+      "itemId": "pub-victorian-1-item-2",
+      "before": {
+        "description": "樽のエールを一杯。"
+      },
+      "after": {
+        "description": "樽から注ぐエール。一杯は一英パイント（約568ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-1",
+      "itemId": "pub-victorian-1-item-3",
+      "before": {
+        "description": "濃い色の酒を小杯で。"
+      },
+      "after": {
+        "description": "濃い色のビール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-1",
+      "itemId": "pub-victorian-1-item-4",
+      "before": {
+        "description": "りんごの酒を注ぐ。"
+      },
+      "after": {
+        "description": "りんごの酒。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-2",
+      "itemId": "pub-victorian-2-signature-1",
+      "before": {
+        "description": "濃い色の樽酒を注ぐ。"
+      },
+      "after": {
+        "description": "濃い色の樽生ビール。一杯は一英パイント（約568ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-2",
+      "itemId": "pub-victorian-2-item-1",
+      "before": {
+        "description": "樽のエールを小杯で。"
+      },
+      "after": {
+        "description": "樽から注ぐエール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-2",
+      "itemId": "pub-victorian-2-item-2",
+      "before": {
+        "description": "樽のエールを一杯。"
+      },
+      "after": {
+        "description": "樽から注ぐエール。一杯は一英パイント（約568ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-2",
+      "itemId": "pub-victorian-2-item-3",
+      "before": {
+        "description": "濃い色の酒を小杯で。"
+      },
+      "after": {
+        "description": "濃い色のビール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-2",
+      "itemId": "pub-victorian-2-item-4",
+      "before": {
+        "description": "りんごの酒を注ぐ。"
+      },
+      "after": {
+        "description": "りんごの酒。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-3",
+      "itemId": "pub-victorian-3-signature-1",
+      "before": {
+        "description": "りんごの酒を大きな杯で。"
+      },
+      "after": {
+        "description": "りんごの酒。一杯は一英パイント（約568ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-3",
+      "itemId": "pub-victorian-3-item-1",
+      "before": {
+        "description": "樽のエールを小杯で。"
+      },
+      "after": {
+        "description": "樽から注ぐエール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-3",
+      "itemId": "pub-victorian-3-item-2",
+      "before": {
+        "description": "樽のエールを一杯。"
+      },
+      "after": {
+        "description": "樽から注ぐエール。一杯は一英パイント（約568ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-3",
+      "itemId": "pub-victorian-3-item-3",
+      "before": {
+        "description": "濃い色の酒を小杯で。"
+      },
+      "after": {
+        "description": "濃い色のビール。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "pub-victorian-3",
+      "itemId": "pub-victorian-3-item-4",
+      "before": {
+        "description": "りんごの酒を注ぐ。"
+      },
+      "after": {
+        "description": "りんごの酒。一杯は半英パイント（約284ml）。"
+      },
+      "reason": "英パイントの容量を併記。米国の同名の単位と区別し、金額は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "itemId": "ramen-heisei-1-item-16",
+      "before": {
+        "description": "中瓶。小さなグラスを添えて。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に小さなグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "itemId": "ramen-heisei-2-item-16",
+      "before": {
+        "description": "中瓶。小さなグラスを添えて。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に小さなグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "itemId": "ramen-heisei-3-item-16",
+      "before": {
+        "description": "中瓶。小さなグラスを添えて。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に小さなグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "itemId": "ramen-showa-1-item-16",
+      "before": {
+        "description": "中瓶。小さなグラスを添えて。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に小さなグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "itemId": "ramen-showa-2-item-16",
+      "before": {
+        "description": "中瓶。小さなグラスを添えて。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に小さなグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "itemId": "ramen-showa-3-item-16",
+      "before": {
+        "description": "中瓶。小さなグラスを添えて。"
+      },
+      "after": {
+        "description": "中瓶一本（500ml）に小さなグラスを添える。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "soba-1",
+      "itemId": "soba-1-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-1",
+      "itemId": "soba-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-1",
+      "itemId": "soba-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-1",
+      "itemId": "soba-1-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-1",
+      "itemId": "soba-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-2",
+      "itemId": "soba-2-item-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-2",
+      "itemId": "soba-2-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-2",
+      "itemId": "soba-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-2",
+      "itemId": "soba-2-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-2",
+      "itemId": "soba-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-3",
+      "itemId": "soba-3-staple-5",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-3",
+      "itemId": "soba-3-staple-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-3",
+      "itemId": "soba-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "soba-3",
+      "itemId": "soba-3-staple-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "itemId": "student-cafeteria-1-item-6",
+      "before": {
+        "description": "温かい出汁のうどん。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "温かいだしのかけうどん一杯。小鉢は別料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。小鉢と同じ欄にあるため、一杯の料金と明記。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "itemId": "student-cafeteria-1-item-7",
+      "before": {
+        "description": "チャーシュー一枚入りの定番麺。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "チャーシュー一枚をのせた醤油ラーメン一杯。小鉢は別料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。麺と小鉢の料金を区別。チャーシューの枚数は維持。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "itemId": "student-cafeteria-1-item-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "itemId": "student-cafeteria-2-item-6",
+      "before": {
+        "description": "温かい出汁のうどん。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "温かいだしのかけうどん一杯。小鉢は別料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。小鉢と同じ欄にあるため、一杯の料金と明記。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "itemId": "student-cafeteria-2-curated-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "itemId": "student-cafeteria-3-staple-5",
+      "before": {
+        "description": "温かい出汁のうどん。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "温かいだしのかけうどん一杯。小鉢は別料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。小鉢と同じ欄にあるため、一杯の料金と明記。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "itemId": "student-cafeteria-3-staple-7",
+      "before": {
+        "description": "チャーシュー一枚入りの定番麺。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "チャーシュー一枚をのせた醤油ラーメン一杯。小鉢は別料金。",
+        "recommendationGroup": "main"
+      },
+      "reason": "一食分の麺やご飯、パンなどを副菜から主食に修正。麺と小鉢の料金を区別。チャーシューの枚数は維持。",
+      "sources": [],
+      "basis": "classification-correction+editorial-setting"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "itemId": "student-cafeteria-3-staple-11",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-1",
+      "itemId": "taiyaki-1-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-1",
+      "itemId": "taiyaki-1-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-1",
+      "itemId": "taiyaki-1-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-1",
+      "itemId": "taiyaki-1-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-2",
+      "itemId": "taiyaki-2-item-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-2",
+      "itemId": "taiyaki-2-item-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-2",
+      "itemId": "taiyaki-2-item-9",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-2",
+      "itemId": "taiyaki-2-item-10",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-3",
+      "itemId": "taiyaki-3-staple-6",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-3",
+      "itemId": "taiyaki-3-staple-7",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "taiyaki-3",
+      "itemId": "taiyaki-3-staple-8",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemId": "teishoku-showa-1-item-10",
+      "before": {
+        "description": "定食のご飯を増量。"
+      },
+      "after": {
+        "description": "定食一人前のご飯を、炊き上がりの重さで100g増やす追加料金。主菜と汁物の量は変わらない。"
+      },
+      "reason": "一回の増量分を定義。分量は架空店の設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemId": "teishoku-showa-1-item-13",
+      "before": {
+        "description": "食事に添える中瓶。"
+      },
+      "after": {
+        "description": "食事に添える中瓶一本（500ml）。食事代は別。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemId": "teishoku-showa-1-item-16",
+      "before": {
+        "description": "食事注文時の小さな一杯。"
+      },
+      "after": {
+        "description": "食事を注文した人向けの小さなコーヒー一杯。食事代は別。"
+      },
+      "reason": "単独では注文できない条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemId": "teishoku-showa-2-item-10",
+      "before": {
+        "description": "定食のご飯を増量。"
+      },
+      "after": {
+        "description": "定食一人前のご飯を、炊き上がりの重さで100g増やす追加料金。主菜と汁物の量は変わらない。"
+      },
+      "reason": "一回の増量分を定義。分量は架空店の設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemId": "teishoku-showa-2-review-20260914-1",
+      "before": {
+        "recommendationGroup": "main"
+      },
+      "after": {
+        "recommendationGroup": "side"
+      },
+      "reason": "持ち帰り用の煮豆を主食から副菜に修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemId": "teishoku-showa-2-item-13",
+      "before": {
+        "description": "食事に添える中瓶。"
+      },
+      "after": {
+        "description": "食事に添える中瓶一本（500ml）。食事代は別。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemId": "teishoku-showa-2-item-16",
+      "before": {
+        "description": "食事注文時の小さな一杯。"
+      },
+      "after": {
+        "description": "食事を注文した人向けの小さなコーヒー一杯。食事代は別。"
+      },
+      "reason": "単独では注文できない条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemId": "teishoku-showa-3-signature-1",
+      "before": {
+        "description": "焼き鮭と納豆の朝の膳。"
+      },
+      "after": {
+        "description": "焼き鮭と納豆、ご飯、味噌汁の朝定食。7:00から10:00まで。"
+      },
+      "reason": "営業時間欄にある朝定食の提供時間を商品説明にも明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemId": "teishoku-showa-3-item-10",
+      "before": {
+        "description": "定食のご飯を増量。"
+      },
+      "after": {
+        "description": "定食一人前のご飯を、炊き上がりの重さで100g増やす追加料金。主菜と汁物の量は変わらない。"
+      },
+      "reason": "一回の増量分を定義。分量は架空店の設定。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemId": "teishoku-showa-3-item-13",
+      "before": {
+        "description": "食事に添える中瓶。"
+      },
+      "after": {
+        "description": "食事に添える中瓶一本（500ml）。食事代は別。"
+      },
+      "reason": "中瓶一本の容量と提供方法を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemId": "teishoku-showa-3-item-16",
+      "before": {
+        "description": "食事注文時の小さな一杯。"
+      },
+      "after": {
+        "description": "食事を注文した人向けの小さなコーヒー一杯。食事代は別。"
+      },
+      "reason": "単独では注文できない条件を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "udon-1",
+      "itemId": "udon-1-item-15",
+      "before": {
+        "description": "うどんに追加できるとろりとした卵。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "うどん一杯に温泉卵一個を追加する料金。うどん代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "udon-2",
+      "itemId": "udon-2-item-15",
+      "before": {
+        "description": "うどんに追加できるとろりとした卵。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "うどん一杯に温泉卵一個を追加する料金。うどん代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "udon-3",
+      "itemId": "udon-3-staple-10",
+      "before": {
+        "description": "うどんに追加できるとろりとした卵。",
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "description": "うどん一杯に温泉卵一個を追加する料金。うどん代は別。",
+        "kind": "addon"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "udon-showa-1",
+      "itemId": "udon-showa-1-item-17",
+      "before": {
+        "kind": "food",
+        "description": "麺への追加用の卵一個。小皿で出す。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "kind": "addon",
+        "description": "うどん一杯に温泉卵一個を追加する料金。卵は小皿で出す。うどん代は別。"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "udon-showa-2",
+      "itemId": "udon-showa-2-item-17",
+      "before": {
+        "kind": "food",
+        "description": "麺への追加用の卵一個。小皿で出す。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "kind": "addon",
+        "description": "うどん一杯に温泉卵一個を追加する料金。卵は小皿で出す。うどん代は別。"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "udon-showa-3",
+      "itemId": "udon-showa-3-item-17",
+      "before": {
+        "kind": "food",
+        "description": "麺への追加用の卵一個。小皿で出す。",
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "kind": "addon",
+        "description": "うどん一杯に温泉卵一個を追加する料金。卵は小皿で出す。うどん代は別。"
+      },
+      "cleared": [
+        "recommendationGroup"
+      ],
+      "reason": "既存の説明で料理に追加する品。単品の予算検索とおすすめから外し、対象の料理と別料金であることを明記。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "unagi-showa-1",
+      "itemId": "unagi-showa-1-signature-3",
+      "before": {
+        "description": "ビールを小さな瓶で。"
+      },
+      "after": {
+        "description": "ビールの小瓶一本（約334ml）。"
+      },
+      "reason": "大瓶、中瓶と区別して小瓶一本の容量を明記。",
+      "sources": [
+        "kirin-bottles"
+      ],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "yakiniku-1",
+      "itemId": "yakiniku-1-item-15",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "yakiniku-2",
+      "itemId": "yakiniku-2-item-15",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "yakiniku-3",
+      "itemId": "yakiniku-3-staple-12",
+      "before": {
+        "recommendationGroup": "side"
+      },
+      "after": {
+        "recommendationGroup": "dessert"
+      },
+      "reason": "食後の甘味や菓子を副菜からデザートに修正。",
+      "sources": [],
+      "basis": "classification-correction"
+    }
+  ],
+  "shopChanges": [
+    {
+      "shopId": "bento-heisei-1",
+      "before": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。弁当には炊飯後200gのご飯が付きます。大盛りと混ぜご飯への変更は別料金です。"
+      },
+      "reason": "弁当一個のご飯の量と追加料金を定義。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-2",
+      "before": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。弁当には炊飯後200gのご飯が付きます。大盛りと混ぜご飯への変更は別料金です。"
+      },
+      "reason": "弁当一個のご飯の量と追加料金を定義。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "bento-heisei-3",
+      "before": {
+        "tags": [
+          "平成",
+          "1998年",
+          "朝の弁当の弁当屋"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした朝の弁当の弁当屋。朝は通勤客、夕方は近所の住民が集まる。雨の日には店先の軒下で受け取りを待つ。",
+        "openingHours": "10:00〜20:00",
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "tags": [
+          "平成",
+          "1998年",
+          "朝から営業する弁当屋"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした朝から営業する弁当屋。朝は通勤客、夕方は近所の住民が集まる。雨の日には店先の軒下で受け取りを待つ。",
+        "openingHours": "7:00〜20:00",
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。弁当には炊飯後200gのご飯が付きます。大盛りと混ぜご飯への変更は別料金です。"
+      },
+      "reason": "弁当一個のご飯の量と追加料金を定義。朝の通勤時に弁当を買えるように開店を早めた。店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。",
+      "sources": [],
+      "basis": "editorial-setting+copy-correction"
+    },
+    {
+      "shopId": "bookstore-heisei-1",
+      "before": {
+        "locationType": "local-city",
+        "tags": [
+          "平成",
+          "1998年",
+          "日用品の書店"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした日用品の書店。駅の帰り道に寄る会社員が多く、郷土資料の棚には商店街の古い写真を眺めに来る人もいる。"
+      },
+      "after": {
+        "locationType": "station",
+        "tags": [
+          "平成",
+          "1998年",
+          "郷土資料も扱う書店"
+        ],
+        "description": "1998年の若葉市にある郷土資料も扱う書店。駅の帰り道に寄る会社員が多く、郷土資料の棚には商店街の古い写真を眺めに来る人もいる。"
+      },
+      "reason": "店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。駅前店という店名と駅からの帰り道の描写に合わせて立地を駅前に訂正。",
+      "sources": [],
+      "basis": "copy-correction+classification-correction"
+    },
+    {
+      "shopId": "bookstore-heisei-2",
+      "before": {
+        "tags": [
+          "平成",
+          "1998年",
+          "日用品の書店"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした日用品の書店。住宅街の読書会が月ごとの本を選びに来る。近所の喫茶店には、店員が選んだ一冊が置かれている。"
+      },
+      "after": {
+        "tags": [
+          "平成",
+          "1998年",
+          "旅と暮らしの本を扱う書店"
+        ],
+        "description": "1998年の若葉市にある旅と暮らしの本を扱う書店。近所の読書会のメンバーが毎月、次に読む本を選びに来る。近所の喫茶店には、店員が選んだ一冊が置かれている。"
+      },
+      "reason": "店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。",
+      "sources": [],
+      "basis": "copy-correction"
+    },
+    {
+      "shopId": "bookstore-heisei-3",
+      "before": {
+        "tags": [
+          "平成",
+          "1998年",
+          "独立書店の書店"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした独立書店の書店。川沿いの散歩の途中に立ち寄る客が多い。月末の閉店前には短い読書会の椅子が並ぶ。",
+        "scene": {
+          "interior": "低い木の本棚が窓に向かって並び、入口に今月の小さな選書台がある。カウンターに手書きの予約帳が置かれている。",
+          "service": "本の探し物は用途や気分を聞いて棚を案内する。贈り物には落ち着いた色の紙で包む。",
+          "signature": "詩集『青い便箋』、図鑑『町の庭木』、鉛筆付き読書手帳",
+          "localFlavor": "川沿いの散歩の途中に立ち寄る客が多い。月末の閉店前には短い読書会の椅子が並ぶ。"
+        }
+      },
+      "after": {
+        "tags": [
+          "平成",
+          "1998年",
+          "独立書店"
+        ],
+        "description": "1998年の若葉市にある独立書店。川沿いの散歩の途中に立ち寄る客が多い。月末の閉店前には短い読書会の椅子が並ぶ。",
+        "scene": {
+          "interior": "低い木の本棚が窓に向かって並び、入口に今月の小さな選書台がある。カウンターに手書きの予約帳が置かれている。",
+          "service": "探している本の用途や好みを聞き、棚まで案内する。贈り物の本は落ち着いた色の紙で包む。",
+          "signature": "詩集『青い便箋』、図鑑『町の庭木』、鉛筆付き読書手帳",
+          "localFlavor": "川沿いの散歩の途中に立ち寄る客が多い。月末の閉店前には短い読書会の椅子が並ぶ。"
+        }
+      },
+      "reason": "店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。",
+      "sources": [],
+      "basis": "copy-correction"
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "before": {
+        "openingHours": "11:00〜14:30 / 17:00〜22:00"
+      },
+      "after": {
+        "openingHours": "7:00〜14:30 / 17:00〜22:00"
+      },
+      "reason": "港で働く人が早朝から来店する設定に合わせて開店を早めた。中休みと閉店時刻は維持。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-2",
+      "before": {
+        "locationType": "city"
+      },
+      "after": {
+        "locationType": "suburb"
+      },
+      "reason": "店舗説明と駐車場の描写が郊外で一致。絞り込みに使う立地を都心から郊外に訂正。",
+      "sources": [],
+      "basis": "classification-correction"
+    },
+    {
+      "shopId": "karaoke-heisei-1",
+      "before": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。室料は一人分です。時間制、パック、フリータイムのいずれか一つを選びます。土日祝は週末料金で、飲食代は別です。"
+      },
+      "reason": "時間制とパックを重複して数えないよう、人数と休日の区分、飲食代を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-heisei-2",
+      "before": {
+        "locationType": "city",
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "locationType": "suburb",
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。室料は一人分です。時間制、パック、フリータイムのいずれか一つを選びます。土日祝は週末料金で、飲食代は別です。"
+      },
+      "reason": "時間制とパックを重複して数えないよう、人数と休日の区分、飲食代を明記。郊外の駐車場と車で来る客の描写に合わせ、立地を都心から郊外に訂正。",
+      "sources": [],
+      "basis": "editorial-setting+classification-correction"
+    },
+    {
+      "shopId": "karaoke-heisei-3",
+      "before": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1998年を想定した円の架空価格。表示額で会計する卓用設定です。室料は一人分です。時間制、パック、フリータイムのいずれか一つを選びます。土日祝は週末料金で、飲食代は別です。"
+      },
+      "reason": "時間制とパックを重複して数えないよう、人数と休日の区分、飲食代を明記。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "music-store-heisei-3",
+      "before": {
+        "tags": [
+          "平成",
+          "1998年",
+          "中古楽器の楽器店"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした中古楽器の楽器店。町の音楽好きが掘り出し物を探す。使わなくなった楽器を相談に持つ人も来る。",
+        "scene": {
+          "interior": "棚に中古の楽器と札が並ぶ。古い演奏会の架空ポスターが壁に重なっている。カウンターに手書きの予約帳が置かれている。",
+          "service": "傷や付属品の有無を最初に示す。音を試すときは店員が楽器を取り出す。",
+          "signature": "中古アコースティックギター、木製ドラムスティック、楽器用肩掛けバッグ",
+          "localFlavor": "町の音楽好きが掘り出し物を探す。使わなくなった楽器を相談に持つ人も来る。"
+        }
+      },
+      "after": {
+        "tags": [
+          "平成",
+          "1998年",
+          "中古楽器を扱う店"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした中古楽器を扱う店。町の音楽好きが掘り出し物を探す。使わなくなった楽器を持ち込んで相談する人もいる。",
+        "scene": {
+          "interior": "棚に中古の楽器と札が並ぶ。古い演奏会の架空ポスターが壁に重なっている。カウンターに手書きの予約帳が置かれている。",
+          "service": "傷や付属品の有無を最初に示す。音を試すときは店員が楽器を取り出す。",
+          "signature": "中古アコースティックギター、木製ドラムスティック、楽器用肩掛けバッグ",
+          "localFlavor": "町の音楽好きが掘り出し物を探す。使わなくなった楽器を持ち込んで相談する人もいる。"
+        }
+      },
+      "reason": "店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。",
+      "sources": [],
+      "basis": "copy-correction"
+    },
+    {
+      "shopId": "net-cafe-heisei-3",
+      "before": {
+        "description": "1998年の日本の架空都市・若葉市を舞台にした印刷を頼めるネット喫茶。昼は作業中の人、夜は長距離移動の休憩客が来る。明け方には窓際の読書席が明るくなる。"
+      },
+      "after": {
+        "description": "1998年の日本の架空都市・若葉市を舞台にした印刷を頼めるネット喫茶。昼は文書作業の人、夜は長距離移動の休憩客が来る。閉店時刻の22時までに作業を終えるよう案内する。"
+      },
+      "reason": "10時開店・22時閉店の店の紹介文に残っていた明け方の記述を、修正済みの店内設定に合わせた。",
+      "sources": [],
+      "basis": "copy-correction"
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "before": {
+        "tags": [
+          "平成",
+          "1998年",
+          "塩ラーメンのラーメン屋"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした塩ラーメンのラーメン屋。近くの住宅の住民が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。",
+        "scene": {
+          "interior": "白いカウンターが九席。窓越しに川沿いの並木が見え、厨房には小さなスープ鍋が並ぶ。カウンターに手書きの予約帳が置かれている。",
+          "service": "初来店には塩そばを短く紹介する。香味油は途中で加えられるよう別添えにもする。",
+          "signature": "玉子とじ醤油そば、もやし炒めの小皿、冷たい麦茶",
+          "localFlavor": "近くの住宅の住民が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。"
+        }
+      },
+      "after": {
+        "tags": [
+          "平成",
+          "1998年",
+          "塩ラーメンが看板の店"
+        ],
+        "description": "1998年の日本の架空都市・若葉市を舞台にした塩ラーメンが看板の店。近所の人が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。",
+        "scene": {
+          "interior": "白いカウンターが九席。窓越しに川沿いの並木が見え、厨房には小さなスープ鍋が並ぶ。カウンターに手書きの予約帳が置かれている。",
+          "service": "初めての客には塩ラーメンを紹介する。香味油は途中で加えられるよう別添えにもする。",
+          "signature": "玉子とじ醤油そば、もやし炒めの小皿、冷たい麦茶",
+          "localFlavor": "近所の人が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。"
+        }
+      },
+      "reason": "店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。",
+      "sources": [],
+      "basis": "copy-correction"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "before": {
+        "tags": [
+          "昭和",
+          "1968年",
+          "塩ラーメンのラーメン屋"
+        ],
+        "description": "1968年の日本の架空都市・東町を舞台にした塩ラーメンのラーメン屋。近くの住宅の住民が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。",
+        "scene": {
+          "interior": "白いカウンターが九席。窓越しに川沿いの並木が見え、厨房には小さなスープ鍋が並ぶ。レジの横に黒電話と伝票の束を置く。",
+          "service": "初来店には塩そばを短く紹介する。香味油は途中で加えられるよう別添えにもする。",
+          "signature": "玉子とじ醤油そば、もやし炒めの小皿、冷たい麦茶",
+          "localFlavor": "近くの住宅の住民が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。"
+        }
+      },
+      "after": {
+        "tags": [
+          "昭和",
+          "1968年",
+          "塩ラーメンが看板の店"
+        ],
+        "description": "1968年の日本の架空都市・東町を舞台にした塩ラーメンが看板の店。近所の人が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。",
+        "scene": {
+          "interior": "白いカウンターが九席。窓越しに川沿いの並木が見え、厨房には小さなスープ鍋が並ぶ。レジの横に黒電話と伝票の束を置く。",
+          "service": "初めての客には塩ラーメンを紹介する。香味油は途中で加えられるよう別添えにもする。",
+          "signature": "玉子とじ醤油そば、もやし炒めの小皿、冷たい麦茶",
+          "localFlavor": "近所の人が昼食に通う。週末には川沿いを歩いた人が暖簾をくぐる。"
+        }
+      },
+      "reason": "店種の重複や品ぞろえに合わない紹介を、既存の接客や客層に沿って修正。",
+      "sources": [],
+      "basis": "copy-correction"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      },
+      "reason": "定食と追加料金の範囲を明記。選べる小鉢は既存の接客設定がある店に限る。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯の大盛りは別料金です。定食には、選べる小鉢二品も付きます。三品目からは単品料金です。"
+      },
+      "reason": "定食と追加料金の範囲を明記。選べる小鉢は既存の接客設定がある店に限る。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      },
+      "reason": "定食と追加料金の範囲を明記。選べる小鉢は既存の接客設定がある店に限る。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "udon-showa-3",
+      "before": {
+        "openingHours": "10:30〜20:00"
+      },
+      "after": {
+        "openingHours": "5:00〜20:00"
+      },
+      "reason": "始発を待つ客が集まる早朝営業の店に合わせて開店を早めた。",
+      "sources": [],
+      "basis": "editorial-setting"
+    },
+    {
+      "shopId": "karaoke-3",
+      "before": {
+        "priceNote": "税込価格。室料は1人あたりで、時間制またはパックから一つを選択。料理・飲料は別料金。パック終了後は該当時間帯の30分料金で延長します。"
+      },
+      "after": {
+        "priceNote": "税込価格。室料は1人あたりで、時間制、パック、フリータイムから一つを選択。料理・飲料は別料金。パック終了後は該当時間帯の30分料金で延長します。"
+      },
+      "reason": "料金表にあるフリータイムを室料の選択肢に明記。",
+      "sources": [],
+      "basis": "copy-correction"
+    }
+  ],
+  "additions": [
+    {
+      "shopId": "karaoke-2",
+      "sectionId": "karaoke-2-section-1",
+      "item": {
+        "id": "karaoke-2-review-20261226-1",
+        "name": "平日夜 三十分",
+        "price": 420,
+        "kind": "fee",
+        "description": "平日18:00から翌5:00までの一人分の室料。30分ごとにかかる。",
+        "recommended": false
+      },
+      "basis": "editorial-setting",
+      "reason": "翌5時まで営業する店の夜料金を補った。他店の平日夜380円と昼料金の差を参考にした架空料金。",
+      "sources": []
+    },
+    {
+      "shopId": "karaoke-2",
+      "sectionId": "karaoke-2-section-1",
+      "item": {
+        "id": "karaoke-2-review-20261226-2",
+        "name": "週末夜 三十分",
+        "price": 520,
+        "kind": "fee",
+        "description": "土日祝の18:00から翌5:00までの一人分の室料。30分ごとにかかる。",
+        "recommended": false
+      },
+      "basis": "editorial-setting",
+      "reason": "週末夜の料金を補った。他店の週末と平日の夜料金の差100円を参考にした架空料金。",
+      "sources": []
+    },
+    {
+      "shopId": "karaoke-3",
+      "sectionId": "karaoke-3-section-1",
+      "item": {
+        "id": "karaoke-3-review-20261226-1",
+        "name": "週末昼 三十分",
+        "price": 280,
+        "kind": "fee",
+        "description": "土日祝の11:00から18:00までの一人分の室料。パック終了後の延長にも適用。",
+        "recommended": false
+      },
+      "basis": "editorial-setting",
+      "reason": "週末の延長に使う通常料金を追加。平日昼料金が同じ架空店「カラオケ 歌うしおり」を参考にした。",
+      "sources": []
+    },
+    {
+      "shopId": "karaoke-3",
+      "sectionId": "karaoke-3-section-1",
+      "item": {
+        "id": "karaoke-3-review-20261226-2",
+        "name": "週末夜 三十分",
+        "price": 480,
+        "kind": "fee",
+        "description": "土日祝の18:00から翌3:00までの一人分の室料。パック終了後の延長にも適用。",
+        "recommended": false
+      },
+      "basis": "editorial-setting",
+      "reason": "日曜夜パック後の延長を計算できるよう、平日夜の料金が同じ「カラオケ 歌うしおり」の週末料金を参考にした。",
+      "sources": []
+    },
+    {
+      "shopId": "net-cafe-2",
+      "sectionId": "net-cafe-2-section-1",
+      "item": {
+        "id": "net-cafe-2-review-20261226-1",
+        "name": "延長十分",
+        "price": 110,
+        "kind": "fee",
+        "description": "選んだ席やパックの利用時間を過ぎると、一人につき10分ごとにかかる料金。",
+        "recommended": false
+      },
+      "basis": "editorial-setting",
+      "reason": "別料金とだけ書かれていた延長の単位と金額を追加。他の二店の同じ時間の料金100円と三時間パックの価格差を参考にした架空料金。",
+      "sources": []
+    }
+  ],
+  "validation": {
+    "tests": {
+      "passed": 43,
+      "failed": 0
+    },
+    "productionBuild": "passed (includes TypeScript, Vite chunk size warning)",
+    "beforeAuditWithNewRules": {
+      "errors": 1,
+      "candidates": 52,
+      "candidateCodes": {
+        "drink-section": 3,
+        "section-group": 23,
+        "morning-hours": 3,
+        "unspecified-quantity": 6,
+        "possible-addon": 12,
+        "missing-room-rate": 4,
+        "missing-extension": 1
+      }
+    },
+    "catalogAudit": {
+      "shops": 315,
+      "items": 6669,
+      "errors": 0,
+      "candidates": 0
+    },
+    "pagesPaths": [
+      "/",
+      "/machikado-menu-catalog/"
+    ],
+    "lint": {
+      "baseline": 82,
+      "current": 82,
+      "comparison": "same file, rule, message and counts"
+    },
+    "ui": "Edge headless, built static files, widths 1680 / 1280 / 820 / 390. Physical printing not tested.",
+    "regression": [
+      "replayed ledger against baseline",
+      "stable IDs and default era",
+      "all item names and prices in index",
+      "search and item links",
+      "empty collections and filters",
+      "recommendations and addon prices",
+      "currency totals",
+      "read-only menu and controls",
+      "help and changelog",
+      "selected JSON, CSV, SVG, PNG and HTML downloads",
+      "backup round trip and broken JSON handling"
+    ]
+  }
+}

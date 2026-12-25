@@ -167,10 +167,9 @@
               "id": "udon-1-item-15",
               "name": "温泉卵",
               "price": 110,
-              "description": "うどんに追加できるとろりとした卵。",
+              "description": "うどん一杯に温泉卵一個を追加する料金。うどん代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             }
           ]
         },
@@ -403,10 +402,9 @@
               "id": "udon-2-item-15",
               "name": "温泉卵",
               "price": 120,
-              "description": "うどんに追加できるとろりとした卵。",
+              "description": "うどん一杯に温泉卵一個を追加する料金。うどん代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             }
           ]
         },
@@ -676,10 +674,9 @@
               "id": "udon-3-staple-10",
               "name": "温泉卵",
               "price": 120,
-              "description": "うどんに追加できるとろりとした卵。",
+              "description": "うどん一杯に温泉卵一個を追加する料金。うどん代は別。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "side"
+              "kind": "addon"
             },
             {
               "id": "udon-3-staple-11",
@@ -927,9 +924,8 @@
             {
               "name": "温泉卵",
               "price": 20,
-              "kind": "food",
-              "description": "麺への追加用の卵一個。小皿で出す。",
-              "recommendationGroup": "side",
+              "kind": "addon",
+              "description": "うどん一杯に温泉卵一個を追加する料金。卵は小皿で出す。うどん代は別。",
               "id": "udon-showa-1-item-17",
               "recommended": false
             },
@@ -1164,9 +1160,8 @@
             {
               "name": "温泉卵",
               "price": 20,
-              "kind": "food",
-              "description": "麺への追加用の卵一個。小皿で出す。",
-              "recommendationGroup": "side",
+              "kind": "addon",
+              "description": "うどん一杯に温泉卵一個を追加する料金。卵は小皿で出す。うどん代は別。",
               "id": "udon-showa-2-item-17",
               "recommended": false
             },
@@ -1202,7 +1197,7 @@
         "早朝営業のうどん屋"
       ],
       "description": "1968年の日本の架空都市・東町を舞台にした早朝営業のうどん屋。始発を待つ客と運転手が朝に集まる。昼は近隣の店で働く人が短時間で食事を取る。",
-      "openingHours": "10:30〜20:00",
+      "openingHours": "5:00〜20:00",
       "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。",
       "scene": {
         "interior": "大きな時計と時刻表のある壁。釜の横から注文、受け取り、会計へ一列に進む。レジの横に黒電話と伝票の束を置く。",
@@ -1401,9 +1396,8 @@
             {
               "name": "温泉卵",
               "price": 20,
-              "kind": "food",
-              "description": "麺への追加用の卵一個。小皿で出す。",
-              "recommendationGroup": "side",
+              "kind": "addon",
+              "description": "うどん一杯に温泉卵一個を追加する料金。卵は小皿で出す。うどん代は別。",
               "id": "udon-showa-3-item-17",
               "recommended": false
             },

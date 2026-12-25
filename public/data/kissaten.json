@@ -92,7 +92,7 @@
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-1-item-7",
@@ -101,7 +101,7 @@
               "description": "卵、ハム、きゅうりをふんわりパンで。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-1-item-8",
@@ -110,7 +110,7 @@
               "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-1-item-9",
@@ -119,7 +119,7 @@
               "description": "外はさっくり、中はふんわりの厚切り。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-1-item-10",
@@ -128,7 +128,7 @@
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-1-curated-2",
@@ -137,7 +137,7 @@
               "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -328,7 +328,7 @@
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-2-curated-4",
@@ -337,7 +337,7 @@
               "description": "厚いだし巻きを海苔と一緒に挟んだサンド。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-2-item-8",
@@ -346,7 +346,7 @@
               "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-2-curated-5",
@@ -355,7 +355,7 @@
               "description": "しめじと舞茸をクリームで包んだ小さなドリア。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-2-item-10",
@@ -364,7 +364,7 @@
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-2-curated-6",
@@ -373,7 +373,7 @@
               "description": "耳まで香ばしく焼いた温かいサンド。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -415,7 +415,7 @@
               "description": "バターとシナモンを含ませた温かい甘味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "kissaten-2-item-15",
@@ -601,7 +601,7 @@
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-3-staple-6",
@@ -610,7 +610,7 @@
               "description": "耳まで香ばしく焼いた温かいサンド。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-3-staple-7",
@@ -619,7 +619,7 @@
               "description": "卵、ハム、きゅうりをふんわりパンで。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "kissaten-3-staple-8",
@@ -628,7 +628,7 @@
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -754,7 +754,7 @@
               "name": "ブレンドコーヒー",
               "price": 350,
               "kind": "drink",
-              "description": "酸味を抑えた、香ばしい深煎りブレンド。",
+              "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。",
               "recommendationGroup": "drink",
               "id": "kissaten-heisei-1-item-1",
               "recommended": false
@@ -824,7 +824,7 @@
               "price": 500,
               "kind": "food",
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-1-item-7",
               "recommended": false
             },
@@ -833,7 +833,7 @@
               "price": 550,
               "kind": "food",
               "description": "卵、ハム、きゅうりをふんわりパンで。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-1-item-8",
               "recommended": false
             },
@@ -841,8 +841,8 @@
               "name": "ビーフカレー",
               "price": 600,
               "kind": "food",
-              "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
-              "recommendationGroup": "side",
+              "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-1-item-9",
               "recommended": false
             },
@@ -851,7 +851,7 @@
               "price": 300,
               "kind": "food",
               "description": "外はさっくり、中はふんわりの厚切り。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-1-item-10",
               "recommended": false
             },
@@ -860,7 +860,7 @@
               "price": 450,
               "kind": "food",
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-1-item-11",
               "recommended": false
             },
@@ -868,8 +868,8 @@
               "name": "モーニングセット",
               "price": 480,
               "kind": "food",
-              "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
-              "recommendationGroup": "side",
+              "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-1-item-12",
               "recommended": false
             }
@@ -991,7 +991,7 @@
               "name": "ブレンドコーヒー",
               "price": 350,
               "kind": "drink",
-              "description": "酸味を抑えた、香ばしい深煎りブレンド。",
+              "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。",
               "recommendationGroup": "drink",
               "id": "kissaten-heisei-2-item-1",
               "recommended": false
@@ -1061,7 +1061,7 @@
               "price": 500,
               "kind": "food",
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-2-item-7",
               "recommended": false
             },
@@ -1070,7 +1070,7 @@
               "price": 550,
               "kind": "food",
               "description": "卵、ハム、きゅうりをふんわりパンで。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-2-item-8",
               "recommended": false
             },
@@ -1078,8 +1078,8 @@
               "name": "ビーフカレー",
               "price": 600,
               "kind": "food",
-              "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
-              "recommendationGroup": "side",
+              "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-2-item-9",
               "recommended": false
             },
@@ -1088,7 +1088,7 @@
               "price": 300,
               "kind": "food",
               "description": "外はさっくり、中はふんわりの厚切り。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-2-item-10",
               "recommended": false
             },
@@ -1097,7 +1097,7 @@
               "price": 450,
               "kind": "food",
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-2-item-11",
               "recommended": false
             },
@@ -1105,8 +1105,8 @@
               "name": "モーニングセット",
               "price": 480,
               "kind": "food",
-              "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
-              "recommendationGroup": "side",
+              "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-2-item-12",
               "recommended": false
             }
@@ -1228,7 +1228,7 @@
               "name": "ブレンドコーヒー",
               "price": 350,
               "kind": "drink",
-              "description": "酸味を抑えた、香ばしい深煎りブレンド。",
+              "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。",
               "recommendationGroup": "drink",
               "id": "kissaten-heisei-3-item-1",
               "recommended": false
@@ -1298,7 +1298,7 @@
               "price": 500,
               "kind": "food",
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-3-item-7",
               "recommended": false
             },
@@ -1307,7 +1307,7 @@
               "price": 550,
               "kind": "food",
               "description": "卵、ハム、きゅうりをふんわりパンで。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-3-item-8",
               "recommended": false
             },
@@ -1315,8 +1315,8 @@
               "name": "ビーフカレー",
               "price": 600,
               "kind": "food",
-              "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
-              "recommendationGroup": "side",
+              "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-3-item-9",
               "recommended": false
             },
@@ -1325,7 +1325,7 @@
               "price": 300,
               "kind": "food",
               "description": "外はさっくり、中はふんわりの厚切り。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-3-item-10",
               "recommended": false
             },
@@ -1334,7 +1334,7 @@
               "price": 450,
               "kind": "food",
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-3-item-11",
               "recommended": false
             },
@@ -1342,8 +1342,8 @@
               "name": "モーニングセット",
               "price": 480,
               "kind": "food",
-              "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
-              "recommendationGroup": "side",
+              "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+              "recommendationGroup": "main",
               "id": "kissaten-heisei-3-item-12",
               "recommended": false
             }
@@ -1465,7 +1465,7 @@
               "name": "ブレンドコーヒー",
               "price": 80,
               "kind": "drink",
-              "description": "酸味を抑えた、香ばしい深煎りブレンド。",
+              "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。",
               "recommendationGroup": "drink",
               "id": "kissaten-showa-1-item-1",
               "recommended": false
@@ -1535,7 +1535,7 @@
               "price": 150,
               "kind": "food",
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-1-item-7",
               "recommended": false
             },
@@ -1544,7 +1544,7 @@
               "price": 180,
               "kind": "food",
               "description": "卵、ハム、きゅうりをふんわりパンで。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-1-item-8",
               "recommended": false
             },
@@ -1552,8 +1552,8 @@
               "name": "ビーフカレー",
               "price": 200,
               "kind": "food",
-              "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
-              "recommendationGroup": "side",
+              "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-1-item-9",
               "recommended": false
             },
@@ -1562,7 +1562,7 @@
               "price": 60,
               "kind": "food",
               "description": "外はさっくり、中はふんわりの厚切り。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-1-item-10",
               "recommended": false
             },
@@ -1571,7 +1571,7 @@
               "price": 130,
               "kind": "food",
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-1-item-11",
               "recommended": false
             },
@@ -1579,8 +1579,8 @@
               "name": "モーニングセット",
               "price": 160,
               "kind": "food",
-              "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
-              "recommendationGroup": "side",
+              "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-1-item-12",
               "recommended": false
             }
@@ -1702,7 +1702,7 @@
               "name": "ブレンドコーヒー",
               "price": 80,
               "kind": "drink",
-              "description": "酸味を抑えた、香ばしい深煎りブレンド。",
+              "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。",
               "recommendationGroup": "drink",
               "id": "kissaten-showa-2-item-1",
               "recommended": false
@@ -1772,7 +1772,7 @@
               "price": 150,
               "kind": "food",
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-2-item-7",
               "recommended": false
             },
@@ -1781,7 +1781,7 @@
               "price": 180,
               "kind": "food",
               "description": "卵、ハム、きゅうりをふんわりパンで。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-2-item-8",
               "recommended": false
             },
@@ -1789,8 +1789,8 @@
               "name": "ビーフカレー",
               "price": 200,
               "kind": "food",
-              "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
-              "recommendationGroup": "side",
+              "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-2-item-9",
               "recommended": false
             },
@@ -1799,7 +1799,7 @@
               "price": 60,
               "kind": "food",
               "description": "外はさっくり、中はふんわりの厚切り。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-2-item-10",
               "recommended": false
             },
@@ -1808,7 +1808,7 @@
               "price": 130,
               "kind": "food",
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-2-item-11",
               "recommended": false
             },
@@ -1816,8 +1816,8 @@
               "name": "モーニングセット",
               "price": 160,
               "kind": "food",
-              "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
-              "recommendationGroup": "side",
+              "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-2-item-12",
               "recommended": false
             }
@@ -1939,7 +1939,7 @@
               "name": "ブレンドコーヒー",
               "price": 80,
               "kind": "drink",
-              "description": "酸味を抑えた、香ばしい深煎りブレンド。",
+              "description": "酸味を抑えた深煎りのブレンド一杯。トーストや卵は付かない。",
               "recommendationGroup": "drink",
               "id": "kissaten-showa-3-item-1",
               "recommended": false
@@ -2009,7 +2009,7 @@
               "price": 150,
               "kind": "food",
               "description": "太めの麺をケチャップで炒めた懐かしい味。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-3-item-7",
               "recommended": false
             },
@@ -2018,7 +2018,7 @@
               "price": 180,
               "kind": "food",
               "description": "卵、ハム、きゅうりをふんわりパンで。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-3-item-8",
               "recommended": false
             },
@@ -2026,8 +2026,8 @@
               "name": "ビーフカレー",
               "price": 200,
               "kind": "food",
-              "description": "玉ねぎをじっくり煮込んだまろやかなカレー。",
-              "recommendationGroup": "side",
+              "description": "玉ねぎを煮込んだまろやかなビーフカレー。ご飯を含む一皿の価格。",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-3-item-9",
               "recommended": false
             },
@@ -2036,7 +2036,7 @@
               "price": 60,
               "kind": "food",
               "description": "外はさっくり、中はふんわりの厚切り。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-3-item-10",
               "recommended": false
             },
@@ -2045,7 +2045,7 @@
               "price": 130,
               "kind": "food",
               "description": "ピーマンとハムに、とろけるチーズをたっぷり。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-3-item-11",
               "recommended": false
             },
@@ -2053,8 +2053,8 @@
               "name": "モーニングセット",
               "price": 160,
               "kind": "food",
-              "description": "11時まで。珈琲、トースト、ゆで卵のセット。",
-              "recommendationGroup": "side",
+              "description": "営業日の8:00から11:00まで。珈琲一杯、トースト、ゆで卵一個を含むセット料金。",
+              "recommendationGroup": "main",
               "id": "kissaten-showa-3-item-12",
               "recommended": false
             }

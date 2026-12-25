@@ -32,7 +32,7 @@
               "description": "ほどよい塩気の茹でたて枝豆。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-1-item-2",
@@ -41,7 +41,7 @@
               "description": "薬味をたっぷりのせた絹ごし豆腐。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-1-item-3",
@@ -50,7 +50,7 @@
               "description": "ごま油と塩だれで和えた歯切れのよい一品。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-1-item-4",
@@ -59,7 +59,7 @@
               "description": "粗くつぶしたじゃがいもに半熟卵をのせて。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-1-item-5",
@@ -68,7 +68,7 @@
               "description": "大根、きゅうり、白菜の三種盛り。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-1-curated-1",
@@ -77,7 +77,7 @@
               "description": "細切り軟骨を梅肉で和えた箸休め。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -92,7 +92,7 @@
               "description": "生姜醤油に漬けた鶏もも肉をからりと。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-1-item-7",
@@ -119,7 +119,7 @@
               "description": "醤油を塗って香ばしく焼いた締めの一皿。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-1-item-10",
@@ -128,7 +128,7 @@
               "description": "ふっくら焼いた大きめの干物。大根おろし付き。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-1-curated-2",
@@ -137,7 +137,7 @@
               "description": "甘辛い牛すじ出汁を含ませた豆腐。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -268,7 +268,7 @@
               "description": "厚揚げに自家製ねぎ味噌を塗って炙った一品。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-2-curated-1",
@@ -277,7 +277,7 @@
               "description": "揚げた小魚を玉ねぎ入りの甘酢に。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-2-item-3",
@@ -286,7 +286,7 @@
               "description": "ごま油と塩だれで和えた歯切れのよい一品。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-2-curated-2",
@@ -295,7 +295,7 @@
               "description": "表面を炙り、香りを立てたしめ鯖。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-2-item-5",
@@ -304,7 +304,7 @@
               "description": "大根、きゅうり、白菜の三種盛り。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-2-curated-3",
@@ -313,7 +313,7 @@
               "description": "絹豆腐に海苔としらすをたっぷり。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -328,7 +328,7 @@
               "description": "生姜醤油に漬けた鶏もも肉をからりと。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-2-curated-4",
@@ -355,7 +355,7 @@
               "description": "焼いた鯛のほぐし身に熱い出汁を注いで。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-2-item-10",
@@ -364,7 +364,7 @@
               "description": "ふっくら焼いた大きめの干物。大根おろし付き。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-2-curated-6",
@@ -532,7 +532,7 @@
               "description": "ほどよい塩気の茹でたて枝豆。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-3-staple-2",
@@ -541,7 +541,7 @@
               "description": "絹豆腐に海苔としらすをたっぷり。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-3-staple-3",
@@ -550,7 +550,7 @@
               "description": "薬味をたっぷりのせた絹ごし豆腐。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             },
             {
               "id": "izakaya-3-staple-4",
@@ -559,7 +559,7 @@
               "description": "大根、きゅうり、白菜の三種盛り。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "main"
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -601,7 +601,7 @@
               "description": "生姜醤油に漬けた鶏もも肉をからりと。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "izakaya-3-staple-6",
@@ -628,7 +628,7 @@
               "description": "ふっくら焼いた大きめの干物。大根おろし付き。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             }
           ]
         },
@@ -755,7 +755,7 @@
               "price": 60,
               "kind": "food",
               "description": "ほどよい塩気の茹でたて枝豆。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-1-item-1",
               "recommended": false
             },
@@ -764,7 +764,7 @@
               "price": 40,
               "kind": "food",
               "description": "豆腐約100gに葱と生姜を添える小皿。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-1-item-2",
               "recommended": false
             },
@@ -773,7 +773,7 @@
               "price": 40,
               "kind": "food",
               "description": "きゅうり半本を塩とごま油で和える小皿。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-1-item-3",
               "recommended": false
             },
@@ -782,7 +782,7 @@
               "price": 50,
               "kind": "food",
               "description": "じゃがいも約100gの小鉢。ゆで卵を刻んで混ぜる。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-1-item-4",
               "recommended": false
             },
@@ -791,7 +791,7 @@
               "price": 50,
               "kind": "food",
               "description": "大根、きゅうり、白菜を合わせて約80g盛る。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-1-item-5",
               "recommended": false
             },
@@ -800,7 +800,7 @@
               "price": 40,
               "kind": "food",
               "description": "甘辛く煮た切り干し大根約60gの小鉢。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-1-item-6",
               "recommended": false
             }
@@ -824,7 +824,7 @@
               "price": 100,
               "kind": "food",
               "description": "生姜醤油に漬けた鶏もも肉の唐揚げ四個。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-1-item-7",
               "recommended": false
             },
@@ -851,7 +851,7 @@
               "price": 100,
               "kind": "food",
               "description": "醤油を塗って香ばしく焼いた締めの一皿。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-1-item-10",
               "recommended": false
             },
@@ -860,7 +860,7 @@
               "price": 120,
               "kind": "food",
               "description": "ふっくら焼いた大きめの干物。大根おろし付き。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-1-item-11",
               "recommended": false
             },
@@ -869,7 +869,7 @@
               "price": 150,
               "kind": "food",
               "description": "甘辛い牛すじ出汁を含ませた豆腐。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-1-item-12",
               "recommended": false
             }
@@ -892,7 +892,7 @@
               "name": "生ビール",
               "price": 80,
               "kind": "drink",
-              "description": "よく冷えた中ジョッキ。",
+              "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。",
               "recommendationGroup": "drink",
               "id": "izakaya-showa-1-item-13",
               "recommended": false
@@ -992,7 +992,7 @@
               "price": 60,
               "kind": "food",
               "description": "ほどよい塩気の茹でたて枝豆。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-2-item-1",
               "recommended": false
             },
@@ -1001,7 +1001,7 @@
               "price": 40,
               "kind": "food",
               "description": "豆腐約100gに葱と生姜を添える小皿。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-2-item-2",
               "recommended": false
             },
@@ -1010,7 +1010,7 @@
               "price": 40,
               "kind": "food",
               "description": "きゅうり半本を塩とごま油で和える小皿。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-2-item-3",
               "recommended": false
             },
@@ -1019,7 +1019,7 @@
               "price": 50,
               "kind": "food",
               "description": "じゃがいも約100gの小鉢。ゆで卵を刻んで混ぜる。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-2-item-4",
               "recommended": false
             },
@@ -1028,7 +1028,7 @@
               "price": 50,
               "kind": "food",
               "description": "大根、きゅうり、白菜を合わせて約80g盛る。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-2-item-5",
               "recommended": false
             },
@@ -1037,7 +1037,7 @@
               "price": 40,
               "kind": "food",
               "description": "甘辛く煮た切り干し大根約60gの小鉢。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-2-item-6",
               "recommended": false
             }
@@ -1061,7 +1061,7 @@
               "price": 100,
               "kind": "food",
               "description": "生姜醤油に漬けた鶏もも肉の唐揚げ四個。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-2-item-7",
               "recommended": false
             },
@@ -1088,7 +1088,7 @@
               "price": 100,
               "kind": "food",
               "description": "醤油を塗って香ばしく焼いた締めの一皿。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-2-item-10",
               "recommended": false
             },
@@ -1097,7 +1097,7 @@
               "price": 120,
               "kind": "food",
               "description": "ふっくら焼いた大きめの干物。大根おろし付き。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-2-item-11",
               "recommended": false
             },
@@ -1106,7 +1106,7 @@
               "price": 150,
               "kind": "food",
               "description": "甘辛い牛すじ出汁を含ませた豆腐。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-2-item-12",
               "recommended": false
             }
@@ -1129,7 +1129,7 @@
               "name": "生ビール",
               "price": 80,
               "kind": "drink",
-              "description": "よく冷えた中ジョッキ。",
+              "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。",
               "recommendationGroup": "drink",
               "id": "izakaya-showa-2-item-13",
               "recommended": false
@@ -1229,7 +1229,7 @@
               "price": 60,
               "kind": "food",
               "description": "ほどよい塩気の茹でたて枝豆。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-3-item-1",
               "recommended": false
             },
@@ -1238,7 +1238,7 @@
               "price": 40,
               "kind": "food",
               "description": "豆腐約100gに葱と生姜を添える小皿。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-3-item-2",
               "recommended": false
             },
@@ -1247,7 +1247,7 @@
               "price": 40,
               "kind": "food",
               "description": "きゅうり半本を塩とごま油で和える小皿。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-3-item-3",
               "recommended": false
             },
@@ -1256,7 +1256,7 @@
               "price": 50,
               "kind": "food",
               "description": "じゃがいも約100gの小鉢。ゆで卵を刻んで混ぜる。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-3-item-4",
               "recommended": false
             },
@@ -1265,7 +1265,7 @@
               "price": 50,
               "kind": "food",
               "description": "大根、きゅうり、白菜を合わせて約80g盛る。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-3-item-5",
               "recommended": false
             },
@@ -1274,7 +1274,7 @@
               "price": 40,
               "kind": "food",
               "description": "甘辛く煮た切り干し大根約60gの小鉢。",
-              "recommendationGroup": "main",
+              "recommendationGroup": "side",
               "id": "izakaya-showa-3-item-6",
               "recommended": false
             }
@@ -1298,7 +1298,7 @@
               "price": 100,
               "kind": "food",
               "description": "生姜醤油に漬けた鶏もも肉の唐揚げ四個。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-3-item-7",
               "recommended": false
             },
@@ -1325,7 +1325,7 @@
               "price": 100,
               "kind": "food",
               "description": "醤油を塗って香ばしく焼いた締めの一皿。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-3-item-10",
               "recommended": false
             },
@@ -1334,7 +1334,7 @@
               "price": 120,
               "kind": "food",
               "description": "ふっくら焼いた大きめの干物。大根おろし付き。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-3-item-11",
               "recommended": false
             },
@@ -1343,7 +1343,7 @@
               "price": 150,
               "kind": "food",
               "description": "甘辛い牛すじ出汁を含ませた豆腐。",
-              "recommendationGroup": "side",
+              "recommendationGroup": "main",
               "id": "izakaya-showa-3-item-12",
               "recommended": false
             }
@@ -1366,7 +1366,7 @@
               "name": "生ビール",
               "price": 80,
               "kind": "drink",
-              "description": "よく冷えた中ジョッキ。",
+              "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。",
               "recommendationGroup": "drink",
               "id": "izakaya-showa-3-item-13",
               "recommended": false

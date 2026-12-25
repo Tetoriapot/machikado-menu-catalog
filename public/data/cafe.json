@@ -65,10 +65,10 @@
               "id": "cafe-1-item-5",
               "name": "アールグレイ",
               "price": 560,
-              "description": "柑橘の香りを楽しむポットティー。",
+              "description": "柑橘の香りの紅茶。ポット一つ分の価格。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "main"
+              "kind": "drink",
+              "recommendationGroup": "drink"
             },
             {
               "id": "cafe-1-curated-1",
@@ -92,7 +92,7 @@
               "description": "ほうれん草のキッシュにサラダを添えて。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-1-item-7",
@@ -101,7 +101,7 @@
               "description": "全粒粉パンにアボカドと蒸し鶏。",
               "recommended": true,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-1-item-8",
@@ -110,7 +110,7 @@
               "description": "野菜のスープとパンの軽い昼食。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-1-item-9",
@@ -119,7 +119,7 @@
               "description": "米にきのこの旨みを含ませた一皿。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-1-item-10",
@@ -179,7 +179,7 @@
               "description": "クロテッド風クリームとジャム付き。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "cafe-1-item-15",
@@ -188,7 +188,7 @@
               "description": "珈琲に合う小袋入り焼き菓子。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "cafe-1-curated-3",
@@ -197,7 +197,7 @@
               "description": "ハーブの香りと塩気のある二個セット。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             }
           ]
         },
@@ -301,10 +301,10 @@
               "id": "cafe-2-item-5",
               "name": "アールグレイ",
               "price": 620,
-              "description": "柑橘の香りを楽しむポットティー。",
+              "description": "柑橘の香りの紅茶。ポット一つ分の価格。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "main"
+              "kind": "drink",
+              "recommendationGroup": "drink"
             },
             {
               "id": "cafe-2-curated-3",
@@ -328,7 +328,7 @@
               "description": "ほうれん草のキッシュにサラダを添えて。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-2-curated-4",
@@ -337,7 +337,7 @@
               "description": "魚のフライにディル入りタルタル。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-2-item-8",
@@ -346,7 +346,7 @@
               "description": "野菜のスープとパンの軽い昼食。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-2-curated-5",
@@ -355,7 +355,7 @@
               "description": "厚切りパンにしらすと刻みトマト。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-2-item-10",
@@ -415,7 +415,7 @@
               "description": "ほんのり塩をきかせたミルクの甘味。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "cafe-2-item-15",
@@ -424,7 +424,7 @@
               "description": "珈琲に合う小袋入り焼き菓子。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "cafe-2-curated-9",
@@ -433,7 +433,7 @@
               "description": "レモンクリームをクッキーで挟んだ一個。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             }
           ]
         },
@@ -556,10 +556,10 @@
               "id": "cafe-3-staple-4",
               "name": "アールグレイ",
               "price": 620,
-              "description": "柑橘の香りを楽しむポットティー。",
+              "description": "柑橘の香りの紅茶。ポット一つ分の価格。",
               "recommended": false,
-              "kind": "food",
-              "recommendationGroup": "main"
+              "kind": "drink",
+              "recommendationGroup": "drink"
             }
           ]
         },
@@ -601,7 +601,7 @@
               "description": "ほうれん草のキッシュにサラダを添えて。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-3-staple-6",
@@ -619,7 +619,7 @@
               "description": "全粒粉パンにアボカドと蒸し鶏。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "main"
             },
             {
               "id": "cafe-3-staple-8",
@@ -679,7 +679,7 @@
               "description": "レモンクリームをクッキーで挟んだ一個。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             },
             {
               "id": "cafe-3-staple-11",
@@ -697,7 +697,7 @@
               "description": "珈琲に合う小袋入り焼き菓子。",
               "recommended": false,
               "kind": "food",
-              "recommendationGroup": "side"
+              "recommendationGroup": "dessert"
             }
           ]
         }

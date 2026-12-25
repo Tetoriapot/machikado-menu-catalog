@@ -4,6 +4,10 @@ import type { Shop,ItemKind,MenuItem } from '../src/data/types.ts';
 const retailCategories=['supermarket','drugstore','convenience-store','hundred-yen','bookstore','used-books','stationery','florist','general-store','hardware','toy-store'];
 export function kindOf(shop:Shop,sectionIndex:number,item:MenuItem):ItemKind{
  const name=item.name;
+ if(shop.category==='curry'&&['ゆで卵','チーズ'].includes(name))return 'addon';
+ if(shop.category==='udon'&&name==='温泉卵')return 'addon';
+ if((shop.category==='cafe'&&name==='アールグレイ')||(shop.category==='pizza'&&name==='エスプレッソ'))return 'drink';
+ if(shop.category==='general-store'&&name.endsWith('珈琲豆の挽き分け'))return 'service';
  if(/席料|ドリンク券|クローク/.test(name))return 'fee';
  if((shop.category==='karaoke'||shop.category==='net-cafe')&&sectionIndex===0)return 'fee';
  if(/^(?:ご飯|ごはん|ライス|麺)?大盛り?(?:料金)?$|追加|増量|変更/.test(name))return 'addon';
