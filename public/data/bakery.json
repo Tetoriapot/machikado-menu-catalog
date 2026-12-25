@@ -820,18 +820,18 @@
           "items": [
             {
               "name": "ポテトコロッケのコッペ",
-              "price": 40,
+              "price": 25,
               "kind": "food",
-              "description": "コロッケをコッペパンに挟む。",
+              "description": "ポテトコロッケをコッペパンに挟む。コロッケを含めて一個約105g。",
               "recommendationGroup": "main",
               "id": "bakery-showa-1-signature-2",
               "recommended": true
             },
             {
               "name": "カレーパン",
-              "price": 25,
+              "price": 20,
               "kind": "food",
-              "description": "自家製カレーを包んで揚げたパン。",
+              "description": "自家製カレーを包んで揚げたパン。具を含めて一個約95g。",
               "recommendationGroup": "side",
               "id": "bakery-showa-1-item-7",
               "recommended": false
@@ -898,9 +898,9 @@
             },
             {
               "name": "あんぱん",
-              "price": 20,
+              "price": 15,
               "kind": "food",
-              "description": "粒あん入りのふんわり生地。",
+              "description": "粒あん入りの柔らかなパン。あんを含めて一個約90g。",
               "recommendationGroup": "side",
               "id": "bakery-showa-1-item-13",
               "recommended": false
@@ -943,7 +943,7 @@
             },
             {
               "name": "ジャムパン",
-              "price": 25,
+              "price": 15,
               "kind": "food",
               "description": "いちごジャムを包んだ約80gのパン一個。",
               "recommendationGroup": "dessert",
@@ -1066,9 +1066,9 @@
             },
             {
               "name": "カレーパン",
-              "price": 25,
+              "price": 20,
               "kind": "food",
-              "description": "自家製カレーを包んで揚げたパン。",
+              "description": "自家製カレーを包んで揚げたパン。具を含めて一個約95g。",
               "recommendationGroup": "side",
               "id": "bakery-showa-2-item-7",
               "recommended": false
@@ -1134,7 +1134,7 @@
           "items": [
             {
               "name": "白あんの丸パン",
-              "price": 25,
+              "price": 15,
               "kind": "food",
               "description": "白あんを包んだ約80gのパン一個。",
               "recommendationGroup": "dessert",
@@ -1143,9 +1143,9 @@
             },
             {
               "name": "あんぱん",
-              "price": 20,
+              "price": 15,
               "kind": "food",
-              "description": "粒あん入りのふんわり生地。",
+              "description": "粒あん入りの柔らかなパン。あんを含めて一個約90g。",
               "recommendationGroup": "side",
               "id": "bakery-showa-2-item-13",
               "recommended": false
@@ -1188,7 +1188,7 @@
             },
             {
               "name": "ジャムパン",
-              "price": 25,
+              "price": 15,
               "kind": "food",
               "description": "いちごジャムを包んだ約80gのパン一個。",
               "recommendationGroup": "dessert",
@@ -1302,18 +1302,18 @@
           "items": [
             {
               "name": "ソース焼きそばコッペ",
-              "price": 60,
+              "price": 20,
               "kind": "food",
-              "description": "ソース麺をパンに挟む。",
+              "description": "ソース焼きそばをコッペパンに挟む。麺を含めて一個約100g。",
               "recommendationGroup": "main",
               "id": "bakery-showa-3-signature-2",
               "recommended": true
             },
             {
               "name": "カレーパン",
-              "price": 25,
+              "price": 20,
               "kind": "food",
-              "description": "自家製カレーを包んで揚げたパン。",
+              "description": "自家製カレーを包んで揚げたパン。具を含めて一個約95g。",
               "recommendationGroup": "side",
               "id": "bakery-showa-3-item-7",
               "recommended": false
@@ -1380,9 +1380,9 @@
             },
             {
               "name": "あんぱん",
-              "price": 20,
+              "price": 15,
               "kind": "food",
-              "description": "粒あん入りのふんわり生地。",
+              "description": "粒あん入りの柔らかなパン。あんを含めて一個約90g。",
               "recommendationGroup": "side",
               "id": "bakery-showa-3-item-13",
               "recommended": false
@@ -1425,7 +1425,7 @@
             },
             {
               "name": "ジャムパン",
-              "price": 25,
+              "price": 15,
               "kind": "food",
               "description": "いちごジャムを包んだ約80gのパン一個。",
               "recommendationGroup": "dessert",

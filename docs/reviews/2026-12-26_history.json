@@ -1,0 +1,1485 @@
+{
+  "date": "2026-12-26",
+  "baselineCommit": "e6959513bacda6c3e532b31f8dff44e9eeead7a8",
+  "before": {
+    "shops": 315,
+    "items": 6669
+  },
+  "after": {
+    "shops": 315,
+    "items": 6669
+  },
+  "baselineItemIdsSha256": "b2e4fa945032bf39fb2a0e62405a76a3c11cbda6213812e23477e7e091cb6fd7",
+  "baselineShopIdsSha256": "54343faff3deb2d1f92d18bb0871357e3be41216dac2fe4113e3e012e3c3939e",
+  "summary": {
+    "editedItems": 18,
+    "priceChanges": 15,
+    "addedItems": 0,
+    "editedShops": 9,
+    "checkedItems": 79,
+    "checkedShops": 12,
+    "byBasis": {
+      "same-year": 12,
+      "context": 6,
+      "reference": 28,
+      "portion": 33
+    }
+  },
+  "byEra": {
+    "modern": {
+      "shops": 195,
+      "items": 4122
+    },
+    "showa": {
+      "shops": 30,
+      "items": 636
+    },
+    "victorian": {
+      "shops": 30,
+      "items": 636
+    },
+    "america-1920s": {
+      "shops": 30,
+      "items": 639
+    },
+    "heisei": {
+      "shops": 30,
+      "items": 636
+    }
+  },
+  "scope": "1926年の米国映画館売店と1968年の日本の定食を中心に、同時代の業界紙、広告、食堂とパンの購入調査を再確認。商品ID単位で集計し、資料が示す範囲を区別した。",
+  "basisDefinitions": {
+    "same-year": "設定年に同種の品を購入した記録。架空店の分量は材料の重さも参考にして設定。",
+    "reference": "異なる売り方や時期を含む価格の参考例。",
+    "portion": "分量を比較。売価の一致は未確認。",
+    "context": "販売方法や売上の記録。個別の売価と量は不明。"
+  },
+  "sources": [
+    {
+      "id": "mpw-matinee",
+      "name": "Moving Picture World 1926年3月6日号 p.52「Matinee a Winner」",
+      "url": "https://archive.org/details/movingpicturewor79mara/page/n66/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1926-03-06",
+      "area": "米国コロラド州グリーリー",
+      "observed": "Sterling Theatreが子ども向け上映で配った試供品は、通常5セントの棒状菓子と同じサイズ。",
+      "limits": "無料配布の記事。菓子の正味量と、その館での販売価格は分からない。",
+      "sha256": "c8669809ebd87d47d536df966fdfbc69378d6b546a1da2cfc572faf1f439d797"
+    },
+    {
+      "id": "mpw-booths",
+      "name": "Moving Picture World 1926年4月10日号 p.441「Sold Kisses」",
+      "url": "https://archive.org/details/movingpicturewor79mara/page/n481/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1926-04-10",
+      "area": "米国ジョージア州オーガスタ",
+      "observed": "Modjeska Theatreでの上映に合わせて婦人団体が5か所で菓子を販売。最初の売上で追加分を仕入れた。",
+      "limits": "販売の記録はあるが、一個の値段や内容量、銘柄は不明。",
+      "sha256": "c8669809ebd87d47d536df966fdfbc69378d6b546a1da2cfc572faf1f439d797"
+    },
+    {
+      "id": "herald-sales",
+      "name": "Exhibitors Herald 1926年7月10日号 p.83 アルバニー通信",
+      "url": "https://archive.org/details/exhibitorsherald26unse/page/n349/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1926-07-10",
+      "area": "米国ニューヨーク州アルバニー",
+      "observed": "Pine Hillsの経営者が報告した併設菓子売店の週の売上は75〜100ドル。",
+      "limits": "販売数が分からないため商品単価は算出できない。",
+      "sha256": "8dd8ddefaf6b2dae4fd3632e6f1b05d8eed0ee798355a1af57744927d845aa47"
+    },
+    {
+      "id": "herald-bag",
+      "name": "Exhibitors Herald 1926年7月17日号 p.55 Best Theatreの支配人による報告",
+      "url": "https://archive.org/details/exhibitorsherald26unse/page/n479/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1926-07-17",
+      "area": "米国カンザス州パーソンズ",
+      "observed": "菓子100ポンドと紙袋1,000枚を計12.50ドルで仕入れ、約700袋に小分けして子どもに配布。全量を均等に分けると一袋約64.8g。",
+      "limits": "無料上映の配布品。仕入額には未使用の紙袋も含む。小売価格や一袋ごとの実測値は不明。",
+      "sha256": "8dd8ddefaf6b2dae4fd3632e6f1b05d8eed0ee798355a1af57744927d845aa47"
+    },
+    {
+      "id": "variety-bar",
+      "name": "Variety 1926年3月24日号 Red Grangeのロイヤルティーに関する記事",
+      "url": "https://archive.org/details/variety82-1926-03/page/n188/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1926-03-24",
+      "area": "米国",
+      "observed": "選手の名前と肖像を使った棒状菓子の価格は5セント。",
+      "limits": "映画館の売価ではない。チョコレートの配合や重量は未確認。",
+      "sha256": "4f40cfcc4e46c6b3bba694d5c3dc0ccce73341fd274ecf2135d74ac8b8c7f6f0"
+    },
+    {
+      "id": "daily",
+      "name": "The Film Daily 1926年12月19日号 p.15「Equipment Tips」",
+      "url": "https://archive.org/details/filmdaily3738newy/page/n1535/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1926-12-19",
+      "area": "米国",
+      "observed": "映画館向けの設備紹介にミント菓子、菓子、ピーナツの販売機が登場する。",
+      "limits": "記事中の1セントと5セントは射的機に使う硬貨。食品の販売単価ではない。",
+      "sha256": "17b87b43e8c3dcfeb33cf9a28cdd43beb6a7b5d2d7fd89d79a0ba549d9cd7610"
+    },
+    {
+      "id": "publix",
+      "name": "Variety 1930年3月26日号 p.3 Publixの菓子販売記事",
+      "url": "https://archive.org/details/variety98-1930-03/page/n222/mode/1up",
+      "checkedAt": "2026-12-26",
+      "period": "1930-03-26",
+      "area": "米国",
+      "observed": "映画館の自動販売機で菓子を購入したときの平均支払額は7セント。",
+      "limits": "1926年より4年後。一取引あたりの平均を商品の値札とは区別した。",
+      "sha256": "54aae89cd9a31b5d198bdb9a220bce33f721a7a5715b290a0e56da48ff90fc74"
+    },
+    {
+      "id": "hulls",
+      "name": "Lucy Grace Hulls, The Second Box Office, pp.71–76, 100–102",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10129868/1/Lucy%20Hulls%20Edited%20Version.pdf#page=100",
+      "checkedAt": "2026-12-26",
+      "period": "1920年代から1931年頃までの事例を扱う研究",
+      "area": "米国",
+      "observed": "1931年までには板チョコを5セントで販売するDoehler-Hersheyの機械があった。映画館での販売形態と業界紙の出典を確認。",
+      "limits": "後年の機種に関する二次資料。販売機での菓子の値段と有人売店での値段は区別する。",
+      "sha256": "5f344f1861d10d27b779ea909904d174c6774aadac8b1e2340e61142c59fbcd9"
+    },
+    {
+      "id": "bcr",
+      "name": "Berrien County Record 1926年10月8日号 3面 A&Pの広告",
+      "url": "https://www.buchananlibrary.org/files/839585c2a/1926-10-08_BCR.pdf#page=3",
+      "checkedAt": "2026-12-26",
+      "period": "1926-10-08",
+      "area": "米国ミシガン州ブキャナン",
+      "observed": "食料品店の板チョコは3枚で10セント。",
+      "limits": "まとめ売り。1枚の重量は不明。",
+      "sha256": "e2af5fd888feb74cd394ffbfd1e2c1af7a593570ee7d6bd4612a395c94db3808"
+    },
+    {
+      "id": "perry",
+      "name": "Oregon Daily Emerald 1926年1月15日号 4面 Perry’sの広告",
+      "url": "https://oregonnews.uoregon.edu/lccn/2004260239/1926-01-15/ed-1/seq-4.pdf",
+      "checkedAt": "2026-12-26",
+      "period": "1926-01-15",
+      "area": "米国オレゴン州ユージーン",
+      "observed": "コーヒーと瓶牛乳は各5セント、チョコレート飲料は10セント。普通のハム、ローストビーフ、チーズのサンドイッチは各10セント、チキンは35セント。別にローストビーフなどを挟む三段サンドは30セント。",
+      "limits": "飲食店の広告。最低注文額は10セント。飲料や具材の分量は不明で、映画館とデリの値札には直接適用しない。",
+      "sha256": "f0cac893dfc4b8cdb0f61080705ab70884e2a55a75a6a38c9ffc7f9980c179e7"
+    },
+    {
+      "id": "meal69",
+      "name": "平山昌子「外食に関する研究（第2報）」栄養学雑誌 30巻5号（1972年）pp.226–231、表1・表3",
+      "url": "https://www.jstage.jst.go.jp/article/eiyogakuzashi1941/30/5/30_5_226/_pdf#page=5",
+      "checkedAt": "2026-12-26",
+      "period": "1969-05-24〜1969-07-11の定食6例",
+      "area": "東京都渋谷区",
+      "observed": "購入価格と一食の米飯量。天ぷら定食300円・353g、ランチ定食180円・250g、中華ランチ定食180円・336g、酢豚定食350円・450g、ハンバーグ定食150円・336g、薄切牛肉とやさい炒め定食350円・378g。",
+      "limits": "設定年の翌年に一地区で購入した6例。1968年の平均ではない。定食の主菜や付け合わせも異なる。",
+      "sha256": "655362fda990f8b7f91f6785c35f36b8a55573ea14b017a0c857da4705b716d2"
+    },
+    {
+      "id": "meshi",
+      "name": "足利千枝「ある地区の『めしや』の栄養実態」生活衛生 8巻3号（1964年）p.107",
+      "url": "https://www.jstage.jst.go.jp/article/seikatsueisei1957/8/3/8_3_106/_pdf/-char/en#page=2",
+      "checkedAt": "2026-12-26",
+      "period": "1963年5〜6月",
+      "area": "大阪市内の食堂4店",
+      "observed": "C食堂は白飯360gで25円。ほかの3店は原料の米157〜192gで記録。味噌汁は15〜20円。",
+      "limits": "白飯単品と定食を分け、原料米の重量は炊飯後の量の集計から外した。",
+      "sha256": "dec4a52c816df9df4c1dd03bd9dc4a637f2aa2aaa2c3e9da41dd6e98c1741b34"
+    },
+    {
+      "id": "bread68",
+      "name": "平山昌子「外食に関する研究（第3報）」栄養学雑誌 31巻3号（1973年）pp.113–121、表1・表3",
+      "url": "https://www.jstage.jst.go.jp/article/eiyogakuzashi1941/31/3/31_3_113/_pdf#page=2",
+      "checkedAt": "2026-12-26",
+      "period": "1968年6〜7月の購入分",
+      "area": "東京・横浜・川崎",
+      "observed": "黒あんパン5例、白あんパン4例、ジャムパン4例は各15円。揚げカレーパン5例は15〜20円。焼そばパン2例は15円と20円、コロッケパンは同年の3例で20〜25円。",
+      "limits": "表3でパンと具の重量を分けて確認。1969年7月のコロッケパンは除外。重量と売価は調査事例であり全国平均ではない。",
+      "sha256": "07d960e1d5af1575b94b577dbeb8b40a9d81e126b2da87def1ec686d65ba5c52"
+    }
+  ],
+  "checks": [
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "1968年7月に購入したコロッケパン3例は20〜25円。パン49gとコロッケ55gの例を参考に、約105gの一個を25円に設定。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-1-signature-2"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "揚げカレーパンは15円が4例、20円が1例。パンと具の合計は75〜105g。具を含む一個の量を約95gに設定し、価格は範囲内の20円に調整。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-1-item-7"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "黒あんパン5例は15円。パンとあんの合計は80〜106gで、90gはその範囲内。既存の粒あんという設定を維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-1-item-13"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンとジャムの合計は73〜85gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-1-item-18"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "揚げカレーパンは15円が4例、20円が1例。パンと具の合計は75〜105g。具を含む一個の量を約95gに設定し、価格は範囲内の20円に調整。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-2-item-7"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンと白あんの合計は80〜90gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-2-signature-3"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "黒あんパン5例は15円。パンとあんの合計は80〜106gで、90gはその範囲内。既存の粒あんという設定を維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-2-item-13"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンとジャムの合計は73〜85gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-2-item-18"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "焼そばパン2例は15円と20円。パンと麺などの合計は93gと103g。従来の60円を見直し、一個約100gで20円に設定。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-3-signature-2"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "揚げカレーパンは15円が4例、20円が1例。パンと具の合計は75〜105g。具を含む一個の量を約95gに設定し、価格は範囲内の20円に調整。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-3-item-7"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "黒あんパン5例は15円。パンとあんの合計は80〜106gで、90gはその範囲内。既存の粒あんという設定を維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-3-item-13"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンとジャムの合計は73〜85gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemIds": [
+        "bakery-showa-3-item-18"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "context",
+      "reason": "1926年に映画館で菓子を販売した記録と、後年の一取引あたりの平均額を確認。箱や一個の値札は不明のため据え置き。",
+      "sources": [
+        "mpw-booths",
+        "herald-sales",
+        "publix"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-signature-1"
+      ],
+      "decision": "no-unit-price"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "同年の映画館で配った棒状菓子の通常価格と別の菓子の価格はともに5セント。後年の板チョコの販売機にも5セントの例がある。一枚の重さは変えず、架空店の価格を10セントから5セントに変更。実際の映画館での単品売価は未確認。",
+      "sources": [
+        "mpw-matinee",
+        "variety-bar",
+        "bcr",
+        "hulls"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-1"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "portion",
+      "reason": "配布用の一袋は均等に分けて約65g。内訳は不明だが、売店の小袋二オンス（約57g）と同程度のため分量を維持。",
+      "sources": [
+        "herald-bag",
+        "daily"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-2",
+        "cinema-america-1920s-1-item-3",
+        "cinema-america-1920s-1-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "context",
+      "reason": "ピーナツの販売機の紹介と売店の週の売上では、袋の価格も重量も確定できないため据え置き。",
+      "sources": [
+        "daily",
+        "herald-sales"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-5"
+      ],
+      "decision": "no-unit-price"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "同年の飲食店ではコーヒーと瓶牛乳が各5セント、チョコレート飲料が10セント。会場、調理法や最低注文額が異なり、同じ量とも限らないため維持。",
+      "sources": [
+        "perry"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-10",
+        "cinema-america-1920s-1-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "context",
+      "reason": "ピーナツの販売機の紹介と売店の週の売上では、袋の価格も重量も確定できないため据え置き。",
+      "sources": [
+        "daily",
+        "herald-sales"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-signature-1",
+        "cinema-america-1920s-2-item-5"
+      ],
+      "decision": "no-unit-price"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "同年の映画館で配った棒状菓子の通常価格と別の菓子の価格はともに5セント。後年の板チョコの販売機にも5セントの例がある。一枚の重さは変えず、架空店の価格を10セントから5セントに変更。実際の映画館での単品売価は未確認。",
+      "sources": [
+        "mpw-matinee",
+        "variety-bar",
+        "bcr",
+        "hulls"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-1"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "portion",
+      "reason": "配布用の一袋は均等に分けて約65g。内訳は不明だが、売店の小袋二オンス（約57g）と同程度のため分量を維持。",
+      "sources": [
+        "herald-bag",
+        "daily"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-2",
+        "cinema-america-1920s-2-item-3",
+        "cinema-america-1920s-2-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "同年の飲食店ではコーヒーと瓶牛乳が各5セント、チョコレート飲料が10セント。会場、調理法や最低注文額が異なり、同じ量とも限らないため維持。",
+      "sources": [
+        "perry"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-10",
+        "cinema-america-1920s-2-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "context",
+      "reason": "1926年に映画館で菓子を販売した記録と、後年の一取引あたりの平均額を確認。箱や一個の値札は不明のため据え置き。",
+      "sources": [
+        "mpw-booths",
+        "herald-sales",
+        "publix"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-signature-1"
+      ],
+      "decision": "no-unit-price"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "同年の映画館で配った棒状菓子の通常価格と別の菓子の価格はともに5セント。後年の板チョコの販売機にも5セントの例がある。一枚の重さは変えず、架空店の価格を10セントから5セントに変更。実際の映画館での単品売価は未確認。",
+      "sources": [
+        "mpw-matinee",
+        "variety-bar",
+        "bcr",
+        "hulls"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-1"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "portion",
+      "reason": "配布用の一袋は均等に分けて約65g。内訳は不明だが、売店の小袋二オンス（約57g）と同程度のため分量を維持。",
+      "sources": [
+        "herald-bag",
+        "daily"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-2",
+        "cinema-america-1920s-3-item-3",
+        "cinema-america-1920s-3-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "context",
+      "reason": "ピーナツの販売機の紹介と売店の週の売上では、袋の価格も重量も確定できないため据え置き。",
+      "sources": [
+        "daily",
+        "herald-sales"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-5"
+      ],
+      "decision": "no-unit-price"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "同年の飲食店ではコーヒーと瓶牛乳が各5セント、チョコレート飲料が10セント。会場、調理法や最低注文額が異なり、同じ量とも限らないため維持。",
+      "sources": [
+        "perry"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-signature-2",
+        "cinema-america-1920s-3-item-10",
+        "cinema-america-1920s-3-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "同年の飲食店での単品例。サンドはパンの枚数と具材で価格差があり、肉やチーズの重量は不明。コーヒーは同額でも最低注文額が異なる。架空店の設定を維持。",
+      "sources": [
+        "perry"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-2",
+        "delicatessen-america-1920s-1-item-3",
+        "delicatessen-america-1920s-1-item-4",
+        "delicatessen-america-1920s-1-item-6",
+        "delicatessen-america-1920s-1-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "同年の飲食店での単品例。サンドはパンの枚数と具材で価格差があり、肉やチーズの重量は不明。コーヒーは同額でも最低注文額が異なる。架空店の設定を維持。",
+      "sources": [
+        "perry"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-2",
+        "delicatessen-america-1920s-2-item-3",
+        "delicatessen-america-1920s-2-item-4",
+        "delicatessen-america-1920s-2-item-6",
+        "delicatessen-america-1920s-2-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "同年の飲食店での単品例。サンドはパンの枚数と具材で価格差があり、肉やチーズの重量は不明。コーヒーは同額でも最低注文額が異なる。架空店の設定を維持。",
+      "sources": [
+        "perry"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-2",
+        "delicatessen-america-1920s-3-item-3",
+        "delicatessen-america-1920s-3-item-4",
+        "delicatessen-america-1920s-3-item-6",
+        "delicatessen-america-1920s-3-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "portion",
+      "reason": "同じ地区の定食6例は米飯250〜450g。全店共通の価格注記で、現代と同じ180gだった普通盛りを250gに変更。主菜の内容や提供条件が異なるため、一食の価格は変更しない。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-signature-1",
+        "teishoku-showa-1-item-1",
+        "teishoku-showa-1-item-2",
+        "teishoku-showa-1-item-3",
+        "teishoku-showa-1-item-4",
+        "teishoku-showa-1-item-5",
+        "teishoku-showa-1-item-6"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "portion",
+      "reason": "普通盛りの変更に合わせた。大盛りは従来どおりご飯を100g増やす。定食一食分の価格とは分けて扱う。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-item-10"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "reference",
+      "reason": "別の年の味噌汁単品に15〜20円の例がある。店ごとに具の種類や量が異なるため20円を維持。",
+      "sources": [
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "portion",
+      "reason": "同じ地区の定食6例は米飯250〜450g。全店共通の価格注記で、現代と同じ180gだった普通盛りを250gに変更。主菜の内容や提供条件が異なるため、一食の価格は変更しない。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-signature-1",
+        "teishoku-showa-2-item-1",
+        "teishoku-showa-2-item-2",
+        "teishoku-showa-2-item-3",
+        "teishoku-showa-2-item-4",
+        "teishoku-showa-2-item-5",
+        "teishoku-showa-2-item-6"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "portion",
+      "reason": "普通盛りの変更に合わせた。大盛りは従来どおりご飯を100g増やす。定食一食分の価格とは分けて扱う。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-item-10"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "reference",
+      "reason": "別の年の味噌汁単品に15〜20円の例がある。店ごとに具の種類や量が異なるため20円を維持。",
+      "sources": [
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "portion",
+      "reason": "同じ地区の定食6例は米飯250〜450g。全店共通の価格注記で、現代と同じ180gだった普通盛りを250gに変更。主菜の内容や提供条件が異なるため、一食の価格は変更しない。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-signature-1",
+        "teishoku-showa-3-item-1",
+        "teishoku-showa-3-item-2",
+        "teishoku-showa-3-item-3",
+        "teishoku-showa-3-item-4",
+        "teishoku-showa-3-item-5",
+        "teishoku-showa-3-item-6"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "portion",
+      "reason": "普通盛りの変更に合わせた。大盛りは従来どおりご飯を100g増やす。定食一食分の価格とは分けて扱う。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-item-10"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "reference",
+      "reason": "別の年の味噌汁単品に15〜20円の例がある。店ごとに具の種類や量が異なるため20円を維持。",
+      "sources": [
+        "meshi"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-item-11"
+      ],
+      "decision": "price-retained"
+    }
+  ],
+  "measurements": {
+    "restaurantRiceGrams": [
+      353,
+      250,
+      336,
+      450,
+      336,
+      378
+    ],
+    "restaurantYear": 1969,
+    "breadYear": 1968,
+    "breadComponentsGrams": {
+      "黒あんパン": [
+        [
+          52,
+          41
+        ],
+        [
+          52,
+          29
+        ],
+        [
+          64,
+          42
+        ],
+        [
+          58,
+          30
+        ],
+        [
+          50,
+          30
+        ]
+      ],
+      "白あんパン": [
+        [
+          50,
+          40
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          48,
+          36
+        ],
+        [
+          54,
+          30
+        ]
+      ],
+      "ジャムパン": [
+        [
+          51,
+          22
+        ],
+        [
+          48,
+          32
+        ],
+        [
+          58,
+          22
+        ],
+        [
+          58,
+          27
+        ]
+      ],
+      "揚げカレーパン": [
+        [
+          67,
+          20
+        ],
+        [
+          56,
+          19
+        ],
+        [
+          72,
+          30
+        ],
+        [
+          83,
+          22
+        ],
+        [
+          69,
+          25
+        ]
+      ],
+      "焼そばパン": [
+        [
+          47,
+          46
+        ],
+        [
+          53,
+          40,
+          10
+        ]
+      ]
+    },
+    "giveaway": {
+      "pounds": 100,
+      "approximateBags": 700,
+      "gramsPerPound": 453.59237
+    }
+  },
+  "sourceNotes": "ハッシュ値は参照したPDFまたは当該号を収めた合本のテキストに対するもの。記事のURLは該当ページを示す。食堂とパンの重量は元の表を目視で確認した。",
+  "unverified": [
+    {
+      "groups": [
+        "america-1920s/cinema"
+      ],
+      "reason": "1926年の映画館で個々の品に客が支払った実額とその正味量は未確認。週の売上や配布用の仕入額は売価に使わない。"
+    },
+    {
+      "groups": [
+        "showa/teishoku"
+      ],
+      "reason": "1968年の定食の実測値は未確認。1969年の購入例から架空店の分量を設定。料理ごとの主菜、汁物は同一の構成ではない。"
+    },
+    {
+      "groups": [
+        "america-1920s/delicatessen"
+      ],
+      "reason": "当時のサンドイッチの具の重量は未確認。ライ麦パン一本の重量と重量売りのポテトサラダは同年の確かな記録を特定できなかった。"
+    }
+  ],
+  "notCheckedInTargetCategories": [
+    {
+      "shopId": "bakery-showa-1",
+      "itemIds": [
+        "bakery-showa-1-signature-1",
+        "bakery-showa-1-item-1",
+        "bakery-showa-1-item-2",
+        "bakery-showa-1-item-3",
+        "bakery-showa-1-item-4",
+        "bakery-showa-1-item-5",
+        "bakery-showa-1-item-6",
+        "bakery-showa-1-review-20261001-1",
+        "bakery-showa-1-item-8",
+        "bakery-showa-1-item-9",
+        "bakery-showa-1-item-10",
+        "bakery-showa-1-item-11",
+        "bakery-showa-1-item-12",
+        "bakery-showa-1-signature-3",
+        "bakery-showa-1-item-14",
+        "bakery-showa-1-item-15",
+        "bakery-showa-1-item-16",
+        "bakery-showa-1-item-17"
+      ]
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "itemIds": [
+        "bakery-showa-2-signature-1",
+        "bakery-showa-2-item-1",
+        "bakery-showa-2-item-2",
+        "bakery-showa-2-item-3",
+        "bakery-showa-2-item-4",
+        "bakery-showa-2-item-5",
+        "bakery-showa-2-item-6",
+        "bakery-showa-2-signature-2",
+        "bakery-showa-2-item-8",
+        "bakery-showa-2-item-9",
+        "bakery-showa-2-item-10",
+        "bakery-showa-2-item-11",
+        "bakery-showa-2-item-12",
+        "bakery-showa-2-review-20261001-1",
+        "bakery-showa-2-item-14",
+        "bakery-showa-2-item-15",
+        "bakery-showa-2-item-16",
+        "bakery-showa-2-item-17"
+      ]
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "itemIds": [
+        "bakery-showa-3-signature-1",
+        "bakery-showa-3-item-1",
+        "bakery-showa-3-item-2",
+        "bakery-showa-3-item-3",
+        "bakery-showa-3-item-4",
+        "bakery-showa-3-item-5",
+        "bakery-showa-3-item-6",
+        "bakery-showa-3-item-8",
+        "bakery-showa-3-item-9",
+        "bakery-showa-3-item-10",
+        "bakery-showa-3-item-11",
+        "bakery-showa-3-item-12",
+        "bakery-showa-3-signature-3",
+        "bakery-showa-3-item-14",
+        "bakery-showa-3-item-15",
+        "bakery-showa-3-item-16",
+        "bakery-showa-3-item-17",
+        "bakery-showa-3-review-20261001-1"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "itemIds": [
+        "cinema-america-1920s-1-item-6",
+        "cinema-america-1920s-1-signature-2",
+        "cinema-america-1920s-1-item-7",
+        "cinema-america-1920s-1-item-8",
+        "cinema-america-1920s-1-item-9",
+        "cinema-america-1920s-1-item-12",
+        "cinema-america-1920s-1-signature-3",
+        "cinema-america-1920s-1-item-13",
+        "cinema-america-1920s-1-item-14",
+        "cinema-america-1920s-1-item-15",
+        "cinema-america-1920s-1-item-16",
+        "cinema-america-1920s-1-item-17",
+        "cinema-america-1920s-1-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "itemIds": [
+        "cinema-america-1920s-2-item-6",
+        "cinema-america-1920s-2-signature-2",
+        "cinema-america-1920s-2-item-7",
+        "cinema-america-1920s-2-item-8",
+        "cinema-america-1920s-2-item-9",
+        "cinema-america-1920s-2-item-12",
+        "cinema-america-1920s-2-signature-3",
+        "cinema-america-1920s-2-item-13",
+        "cinema-america-1920s-2-item-14",
+        "cinema-america-1920s-2-item-15",
+        "cinema-america-1920s-2-item-16",
+        "cinema-america-1920s-2-item-17",
+        "cinema-america-1920s-2-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "itemIds": [
+        "cinema-america-1920s-3-item-6",
+        "cinema-america-1920s-3-item-7",
+        "cinema-america-1920s-3-item-8",
+        "cinema-america-1920s-3-item-9",
+        "cinema-america-1920s-3-item-12",
+        "cinema-america-1920s-3-signature-3",
+        "cinema-america-1920s-3-item-13",
+        "cinema-america-1920s-3-item-14",
+        "cinema-america-1920s-3-item-15",
+        "cinema-america-1920s-3-item-16",
+        "cinema-america-1920s-3-item-17",
+        "cinema-america-1920s-3-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "itemIds": [
+        "delicatessen-america-1920s-1-signature-1",
+        "delicatessen-america-1920s-1-item-1",
+        "delicatessen-america-1920s-1-item-5",
+        "delicatessen-america-1920s-1-signature-2",
+        "delicatessen-america-1920s-1-item-7",
+        "delicatessen-america-1920s-1-item-8",
+        "delicatessen-america-1920s-1-item-9",
+        "delicatessen-america-1920s-1-item-10",
+        "delicatessen-america-1920s-1-item-11",
+        "delicatessen-america-1920s-1-item-12",
+        "delicatessen-america-1920s-1-signature-3",
+        "delicatessen-america-1920s-1-item-13",
+        "delicatessen-america-1920s-1-item-14",
+        "delicatessen-america-1920s-1-item-15",
+        "delicatessen-america-1920s-1-item-17",
+        "delicatessen-america-1920s-1-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "itemIds": [
+        "delicatessen-america-1920s-2-signature-1",
+        "delicatessen-america-1920s-2-item-1",
+        "delicatessen-america-1920s-2-item-5",
+        "delicatessen-america-1920s-2-signature-2",
+        "delicatessen-america-1920s-2-item-7",
+        "delicatessen-america-1920s-2-item-8",
+        "delicatessen-america-1920s-2-item-9",
+        "delicatessen-america-1920s-2-item-10",
+        "delicatessen-america-1920s-2-item-11",
+        "delicatessen-america-1920s-2-item-12",
+        "delicatessen-america-1920s-2-signature-3",
+        "delicatessen-america-1920s-2-item-13",
+        "delicatessen-america-1920s-2-item-14",
+        "delicatessen-america-1920s-2-item-15",
+        "delicatessen-america-1920s-2-item-17",
+        "delicatessen-america-1920s-2-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "itemIds": [
+        "delicatessen-america-1920s-3-signature-1",
+        "delicatessen-america-1920s-3-item-1",
+        "delicatessen-america-1920s-3-item-5",
+        "delicatessen-america-1920s-3-signature-2",
+        "delicatessen-america-1920s-3-item-7",
+        "delicatessen-america-1920s-3-item-8",
+        "delicatessen-america-1920s-3-item-9",
+        "delicatessen-america-1920s-3-item-10",
+        "delicatessen-america-1920s-3-item-11",
+        "delicatessen-america-1920s-3-item-12",
+        "delicatessen-america-1920s-3-signature-3",
+        "delicatessen-america-1920s-3-item-13",
+        "delicatessen-america-1920s-3-item-14",
+        "delicatessen-america-1920s-3-item-15",
+        "delicatessen-america-1920s-3-item-17",
+        "delicatessen-america-1920s-3-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemIds": [
+        "teishoku-showa-1-review-20260914-1",
+        "teishoku-showa-1-signature-2",
+        "teishoku-showa-1-item-7",
+        "teishoku-showa-1-item-8",
+        "teishoku-showa-1-item-9",
+        "teishoku-showa-1-item-12",
+        "teishoku-showa-1-signature-3",
+        "teishoku-showa-1-item-13",
+        "teishoku-showa-1-item-14",
+        "teishoku-showa-1-item-15",
+        "teishoku-showa-1-item-16",
+        "teishoku-showa-1-item-17",
+        "teishoku-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemIds": [
+        "teishoku-showa-2-signature-2",
+        "teishoku-showa-2-item-7",
+        "teishoku-showa-2-item-8",
+        "teishoku-showa-2-item-9",
+        "teishoku-showa-2-item-12",
+        "teishoku-showa-2-review-20260914-1",
+        "teishoku-showa-2-signature-3",
+        "teishoku-showa-2-item-13",
+        "teishoku-showa-2-item-14",
+        "teishoku-showa-2-item-15",
+        "teishoku-showa-2-item-16",
+        "teishoku-showa-2-item-17",
+        "teishoku-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemIds": [
+        "teishoku-showa-3-review-20260914-1",
+        "teishoku-showa-3-signature-2",
+        "teishoku-showa-3-item-7",
+        "teishoku-showa-3-item-8",
+        "teishoku-showa-3-item-9",
+        "teishoku-showa-3-item-12",
+        "teishoku-showa-3-signature-3",
+        "teishoku-showa-3-item-13",
+        "teishoku-showa-3-item-14",
+        "teishoku-showa-3-item-15",
+        "teishoku-showa-3-item-16",
+        "teishoku-showa-3-item-17",
+        "teishoku-showa-3-item-18"
+      ]
+    }
+  ],
+  "previousReview": "2026-12-26_followup.json",
+  "nextTargets": [
+    "1926年の米国映画館で単価と分量を併記した売店のメニューや伝票",
+    "1968年の定食について米飯の量と価格が分かる記録",
+    "前回台帳に記した日本の店内ビール、平成の定食と餃子、英国の菓子と文具、米国のデリ、現代の小袋商品と学食の麺量"
+  ],
+  "changes": [
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "1968年7月に購入したコロッケパン3例は20〜25円。パン49gとコロッケ55gの例を参考に、約105gの一個を25円に設定。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-1-signature-2",
+      "before": {
+        "price": 40,
+        "description": "コロッケをコッペパンに挟む。"
+      },
+      "after": {
+        "price": 25,
+        "description": "ポテトコロッケをコッペパンに挟む。コロッケを含めて一個約105g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "揚げカレーパンは15円が4例、20円が1例。パンと具の合計は75〜105g。具を含む一個の量を約95gに設定し、価格は範囲内の20円に調整。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-1-item-7",
+      "before": {
+        "price": 25,
+        "description": "自家製カレーを包んで揚げたパン。"
+      },
+      "after": {
+        "price": 20,
+        "description": "自家製カレーを包んで揚げたパン。具を含めて一個約95g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "黒あんパン5例は15円。パンとあんの合計は80〜106gで、90gはその範囲内。既存の粒あんという設定を維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-1-item-13",
+      "before": {
+        "price": 20,
+        "description": "粒あん入りのふんわり生地。"
+      },
+      "after": {
+        "price": 15,
+        "description": "粒あん入りの柔らかなパン。あんを含めて一個約90g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-1",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンとジャムの合計は73〜85gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-1-item-18",
+      "before": {
+        "price": 25
+      },
+      "after": {
+        "price": 15
+      }
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "揚げカレーパンは15円が4例、20円が1例。パンと具の合計は75〜105g。具を含む一個の量を約95gに設定し、価格は範囲内の20円に調整。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-2-item-7",
+      "before": {
+        "price": 25,
+        "description": "自家製カレーを包んで揚げたパン。"
+      },
+      "after": {
+        "price": 20,
+        "description": "自家製カレーを包んで揚げたパン。具を含めて一個約95g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンと白あんの合計は80〜90gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-2-signature-3",
+      "before": {
+        "price": 25
+      },
+      "after": {
+        "price": 15
+      }
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "黒あんパン5例は15円。パンとあんの合計は80〜106gで、90gはその範囲内。既存の粒あんという設定を維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-2-item-13",
+      "before": {
+        "price": 20,
+        "description": "粒あん入りのふんわり生地。"
+      },
+      "after": {
+        "price": 15,
+        "description": "粒あん入りの柔らかなパン。あんを含めて一個約90g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-2",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンとジャムの合計は73〜85gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-2-item-18",
+      "before": {
+        "price": 25
+      },
+      "after": {
+        "price": 15
+      }
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "焼そばパン2例は15円と20円。パンと麺などの合計は93gと103g。従来の60円を見直し、一個約100gで20円に設定。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-3-signature-2",
+      "before": {
+        "price": 60,
+        "description": "ソース麺をパンに挟む。"
+      },
+      "after": {
+        "price": 20,
+        "description": "ソース焼きそばをコッペパンに挟む。麺を含めて一個約100g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "揚げカレーパンは15円が4例、20円が1例。パンと具の合計は75〜105g。具を含む一個の量を約95gに設定し、価格は範囲内の20円に調整。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-3-item-7",
+      "before": {
+        "price": 25,
+        "description": "自家製カレーを包んで揚げたパン。"
+      },
+      "after": {
+        "price": 20,
+        "description": "自家製カレーを包んで揚げたパン。具を含めて一個約95g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "黒あんパン5例は15円。パンとあんの合計は80〜106gで、90gはその範囲内。既存の粒あんという設定を維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-3-item-13",
+      "before": {
+        "price": 20,
+        "description": "粒あん入りのふんわり生地。"
+      },
+      "after": {
+        "price": 15,
+        "description": "粒あん入りの柔らかなパン。あんを含めて一個約90g。"
+      }
+    },
+    {
+      "shopId": "bakery-showa-3",
+      "basis": "same-year",
+      "reason": "4例とも15円。パンとジャムの合計は73〜85gなので、既存の約80gを維持。",
+      "sources": [
+        "bread68"
+      ],
+      "itemId": "bakery-showa-3-item-18",
+      "before": {
+        "price": 25
+      },
+      "after": {
+        "price": 15
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "同年の映画館で配った棒状菓子の通常価格と別の菓子の価格はともに5セント。後年の板チョコの販売機にも5セントの例がある。一枚の重さは変えず、架空店の価格を10セントから5セントに変更。実際の映画館での単品売価は未確認。",
+      "sources": [
+        "mpw-matinee",
+        "variety-bar",
+        "bcr",
+        "hulls"
+      ],
+      "itemId": "cinema-america-1920s-1-item-1",
+      "before": {
+        "price": 10
+      },
+      "after": {
+        "price": 5
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "同年の映画館で配った棒状菓子の通常価格と別の菓子の価格はともに5セント。後年の板チョコの販売機にも5セントの例がある。一枚の重さは変えず、架空店の価格を10セントから5セントに変更。実際の映画館での単品売価は未確認。",
+      "sources": [
+        "mpw-matinee",
+        "variety-bar",
+        "bcr",
+        "hulls"
+      ],
+      "itemId": "cinema-america-1920s-2-item-1",
+      "before": {
+        "price": 10
+      },
+      "after": {
+        "price": 5
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "同年の映画館で配った棒状菓子の通常価格と別の菓子の価格はともに5セント。後年の板チョコの販売機にも5セントの例がある。一枚の重さは変えず、架空店の価格を10セントから5セントに変更。実際の映画館での単品売価は未確認。",
+      "sources": [
+        "mpw-matinee",
+        "variety-bar",
+        "bcr",
+        "hulls"
+      ],
+      "itemId": "cinema-america-1920s-3-item-1",
+      "before": {
+        "price": 10
+      },
+      "after": {
+        "price": 5
+      }
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "portion",
+      "reason": "普通盛りの変更に合わせた。大盛りは従来どおりご飯を100g増やす。定食一食分の価格とは分けて扱う。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemId": "teishoku-showa-1-item-10",
+      "before": {
+        "description": "定食のご飯を炊き上がり180gから280gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      },
+      "after": {
+        "description": "定食のご飯を炊き上がり250gから350gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "portion",
+      "reason": "普通盛りの変更に合わせた。大盛りは従来どおりご飯を100g増やす。定食一食分の価格とは分けて扱う。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemId": "teishoku-showa-2-item-10",
+      "before": {
+        "description": "定食のご飯を炊き上がり180gから280gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      },
+      "after": {
+        "description": "定食のご飯を炊き上がり250gから350gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "portion",
+      "reason": "普通盛りの変更に合わせた。大盛りは従来どおりご飯を100g増やす。定食一食分の価格とは分けて扱う。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "itemId": "teishoku-showa-3-item-10",
+      "before": {
+        "description": "定食のご飯を炊き上がり180gから280gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      },
+      "after": {
+        "description": "定食のご飯を炊き上がり250gから350gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      }
+    }
+  ],
+  "shopChanges": [
+    {
+      "shopId": "teishoku-showa-1",
+      "reason": "1969年の定食6例のうち少量のランチ定食を普通盛りの参考にした。従来の100g増量と20円の料金を維持。少なめに対応していた福のれんでは180gも残す。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、炊き上がり180gのご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯は炊き上がりで普通盛り250g、大盛り350gです。大盛りは20円加算します。少なめは180gです。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "reason": "1969年の定食6例のうち少量のランチ定食を普通盛りの参考にした。従来の100g増量と20円の料金を維持。少なめに対応していた福のれんでは180gも残す。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、炊き上がり180gのご飯、汁物が付きます。ご飯の大盛りは別料金です。定食には、選べる小鉢二品も付きます。三品目からは単品料金です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯は炊き上がりで普通盛り250g、大盛り350gです。大盛りは20円加算します。定食には、選べる小鉢二品も付きます。三品目からは単品料金です。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "reason": "1969年の定食6例のうち少量のランチ定食を普通盛りの参考にした。従来の100g増量と20円の料金を維持。少なめに対応していた福のれんでは180gも残す。",
+      "sources": [
+        "meal69",
+        "meshi"
+      ],
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、炊き上がり180gのご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯は炊き上がりで普通盛り250g、大盛り350gです。大盛りは20円加算します。"
+      }
+    }
+  ],
+  "additions": [],
+  "validation": {
+    "tests": {
+      "passed": 47,
+      "failed": 0
+    },
+    "productionBuild": "passed (TypeScript, Vite chunk size warning)",
+    "catalogAudit": {
+      "shops": 315,
+      "items": 6669,
+      "errors": 0,
+      "candidates": 0
+    },
+    "pagesPaths": [
+      "/",
+      "/machikado-menu-catalog/"
+    ],
+    "lint": {
+      "baseline": 82,
+      "current": 82,
+      "comparison": "same files, rules and messages"
+    },
+    "edgeWidths": [
+      390,
+      820,
+      1280,
+      1680
+    ],
+    "exports": [
+      "JSON",
+      "CSV",
+      "HTML",
+      "SVG",
+      "PNG"
+    ],
+    "backupRestore": "passed"
+  }
+}

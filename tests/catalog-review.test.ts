@@ -297,11 +297,47 @@ void test('店別の税込価格、定食の増量と英米の分量をメニュ
   selected('convenience-store-1', ['鮭おにぎり', 'ツナマヨおにぎり'], 326);
   assert.match(selected('convenience-store-3', ['鮭おにぎり', 'ツナマヨおにぎり'], 356), /一個あたり約100g/);
   assert.match(selected('student-cafeteria-3', ['唐揚げ定食'], 520), /四個.*ご飯200g/);
-  assert.match(selected('teishoku-showa-2', ['豚の生姜焼き定食', 'ご飯大盛り'], 170), /180gから280g.*100g/);
+  assert.match(selected('teishoku-showa-2', ['豚の生姜焼き定食', 'ご飯大盛り'], 170), /250gから350g.*100g/);
   assert.match(selected('ramen-heisei-1', ['焼餃子 五個', '瓶ビール'], 900), /500ml/);
   selected('stationery-victorian-2', ['封蝋 一本', '封筒 十二枚'], 5);
   assert.match(selected('confectionery-victorian-3', ['生姜ビスケット'], 2), /四枚/);
   const lunch = selected('delicatessen-america-1920s-1', ['ローストビーフサンド', '瓶ソーダ水'], 35);
   assert.match(lunch, /二オンス（約57g）/);
   assert.match(lunch, /6\.5米液量オンス（約192ml）/);
+});
+
+void test('昭和の定食は普通盛りと増量の記載が一致し、少なめ・小鉢・お粥の条件も保つ', () => {
+  for (const number of [1, 2, 3]) {
+    const s = shops.find(shop => shop.id === `teishoku-showa-${number}`)!;
+    const meal = items(s).find(i => i.name === '煮込みハンバーグ定食')!;
+    const extra = items(s).find(i => i.name === 'ご飯大盛り')!;
+    assert.match(s.priceNote!, /普通盛り250g、大盛り350g.*20円/);
+    if (number === 1) {
+      assert.match(s.priceNote!, /少なめは180g/);
+      assert.match(items(s).find(i => i.name === '梅粥と卵焼きの小さな膳')!.description, /追加のご飯と汁は別/);
+    }
+    if (number === 2) assert.match(s.priceNote!, /選べる小鉢二品.*三品目からは単品料金/);
+    assert.equal(extra.kind, 'addon');
+    const doc = toMenuDocument(s, { itemIds: [meal.id, extra.id] });
+    assert.equal(menuTotal(doc), meal.price + 20);
+    assert.match(menuPlainText(doc), /250gから350g.*100g/);
+  }
+  assert.match(shops.find(s => s.id === 'teishoku-1')!.priceNote!, /180g/);
+});
+
+void test('映画館の板チョコは一枚の価格で合計し、昭和のパンは具を含む重さで出力する', () => {
+  for (const number of [1, 2, 3]) {
+    const cinema = shops.find(s => s.id === `cinema-america-1920s-${number}`)!;
+    const bar = items(cinema).find(i => i.name === '板チョコレート')!;
+    const mint = items(cinema).find(i => i.name === 'ペパーミント飴')!;
+    assert.equal(bar.price, 5);
+    const snacks = toMenuDocument(cinema, { itemIds: [bar.id, mint.id] });
+    assert.equal(menuTotal(snacks), 10);
+    assert.match(menuPlainText(snacks), /一オンス（約28g）/);
+    const bakery = shops.find(s => s.id === `bakery-showa-${number}`)!;
+    const itemIds = ['あんぱん', 'ジャムパン', 'カレーパン'].map(name => items(bakery).find(i => i.name === name)!.id);
+    const bread = toMenuDocument(bakery, { itemIds });
+    assert.equal(menuTotal(bread), 50);
+    for (const weight of ['約90g', '約80g', '約95g']) assert.ok(menuPlainText(bread).includes(weight));
+  }
 });
