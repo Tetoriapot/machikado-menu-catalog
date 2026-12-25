@@ -1,0 +1,5314 @@
+{
+  "date": "2026-12-26",
+  "baselineCommit": "8e33a1775340dce8cc52b40e16e8c2721f67e8e8",
+  "before": {
+    "shops": 315,
+    "items": 6669
+  },
+  "after": {
+    "shops": 315,
+    "items": 6669
+  },
+  "baselineItemIdsSha256": "b2e4fa945032bf39fb2a0e62405a76a3c11cbda6213812e23477e7e091cb6fd7",
+  "baselineShopIdsSha256": "54343faff3deb2d1f92d18bb0871357e3be41216dac2fe4113e3e012e3c3939e",
+  "summary": {
+    "editedItems": 105,
+    "priceChanges": 13,
+    "addedItems": 0,
+    "editedShops": 32,
+    "checkedItems": 265,
+    "checkedShops": 55,
+    "byBasis": {
+      "reference": 229,
+      "comparable": 21,
+      "portion": 15
+    }
+  },
+  "byEra": {
+    "modern": {
+      "shops": 195,
+      "items": 4122
+    },
+    "showa": {
+      "shops": 30,
+      "items": 636
+    },
+    "victorian": {
+      "shops": 30,
+      "items": 636
+    },
+    "america-1920s": {
+      "shops": 30,
+      "items": 639
+    },
+    "heisei": {
+      "shops": 30,
+      "items": 636
+    }
+  },
+  "scope": "前回の未確認分と次回対象から選んだ品を比較。数は店舗別の商品ID単位。価格と分量は創作用の設定で、全品の実売価格を確定したものではない。",
+  "basisDefinitions": {
+    "comparable": "同種の品を同じ販売単位で比較。銘柄や店舗は異なる。",
+    "reference": "年、分量、商品、販路など条件が違う参考例と比較。",
+    "portion": "分量の目安または単位換算のみ確認。価格は未照合。"
+  },
+  "sources": [
+    {
+      "id": "pos",
+      "name": "農林水産省 スーパーでの販売数量・価格の推移（KSP-POS）2ページ",
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/ksppos.pdf#page=2",
+      "checkedAt": "2026-12-26",
+      "period": "2026-12-14〜2026-12-20",
+      "area": "全国のスーパー",
+      "observed": "税込5kg換算。全体2,727円、銘柄米2,783円、ブレンド米等2,476円。",
+      "limits": "同じURLで更新。ブレンド米等には複数の規格を含む。",
+      "sha256": "08dcc2a1fc309d9e787c53bd1abea7dff8ea1e79d91df246df6c2ba9dbaa436a"
+    },
+    {
+      "id": "small-rice",
+      "name": "西友ネットスーパー お米（5kg未満）",
+      "url": "https://netsuper.rakuten.co.jp/seiyu/search/100562/",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "西友の掲載例",
+      "observed": "福井県産いちほまれ2kgは税込1,564円、無洗米の秋田県産あきたこまち2kgは税込1,608円。",
+      "limits": "銘柄が異なる。小分けの費用は不明。"
+    },
+    {
+      "id": "eggs",
+      "name": "大阪屋ショップネットスーパー たまご",
+      "url": "https://netsuper.rakuten.co.jp/ohsakaya/search/1901/",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "大阪屋ショップの掲載例",
+      "observed": "タカムラ 大玉ミックス 白卵6個は税抜198円、税込213円。",
+      "limits": "大玉の指定がある。"
+    },
+    {
+      "id": "maff-eggs",
+      "name": "農林水産省 食品価格動向調査",
+      "url": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-73.pdf",
+      "checkedAt": "2026-12-26",
+      "period": "2026-12-07〜2026-12-09",
+      "area": "全国470店",
+      "observed": "混合サイズの鶏卵10個は税込314円。鶏もも肉は100gあたり税込156円。",
+      "limits": "特売を除く。6個パックの調査ではない。"
+    },
+    {
+      "id": "pork",
+      "name": "西友ネットスーパー 豚こま切れ",
+      "url": "https://netsuper.rakuten.co.jp/seiyu/search/210029/",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "西友の掲載例",
+      "observed": "カナダ産200gで税込300円。100gあたり税抜139円。",
+      "limits": "小容量の150gや他の産地とは条件が異なる。"
+    },
+    {
+      "id": "mince",
+      "name": "西友ネットスーパー 豚ひき肉",
+      "url": "https://netsuper.rakuten.co.jp/seiyu/search/320269/",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "西友の掲載例",
+      "observed": "国産解凍180gで税込289円。100gあたり税抜149円。",
+      "limits": "100gパックの販売価格は不明。"
+    },
+    {
+      "id": "thigh",
+      "name": "西友ネットスーパー 鶏もも肉",
+      "url": "https://netsuper.rakuten.co.jp/seiyu/search/320273/?page=1",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "西友の掲載例",
+      "observed": "2枚入り。ブラジル産解凍480gは税込564円、国産660gは税込1,061円。",
+      "limits": "産地や解凍の有無、重量で価格が違う。"
+    },
+    {
+      "id": "milk",
+      "name": "トップバリュ 成分無調整牛乳 JAN 4549414708639",
+      "url": "https://www.topvalu.net/items/detail/4549414708639/",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "イオングループ",
+      "observed": "生乳100%、1,000mlの標準小売価格は税込257.04円。",
+      "limits": "店舗価格は異なる場合がある。"
+    },
+    {
+      "id": "carton",
+      "name": "セブン‐イレブン 明治 おいしい牛乳 200ML",
+      "url": "https://www.sej.co.jp/products/a/item/210365/",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "国内の取扱地域",
+      "observed": "200mlで税込143.64円。",
+      "limits": "学食とコンビニでは販売条件が違う。銘柄も異なる。"
+    },
+    {
+      "id": "musubi",
+      "name": "ローソン おにぎり",
+      "url": "https://www.lawson.co.jp/recommend/original/rice/index.html",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "国内の取扱地域",
+      "observed": "手巻おにぎり1包装の税込価格。シーチキンマヨネーズ171円、炙り熟成紅鮭211円、日高昆布184円。胡麻さけは171円、枝豆と塩昆布は192円。",
+      "limits": "店舗、地域によって取扱いが違う。具や製法に差があり、ご飯の重さは非掲載。"
+    },
+    {
+      "id": "keiwa",
+      "name": "敬和学園大学 学生食堂",
+      "url": "https://www.keiwa-c.ac.jp/regional/facilityuse/cafeteria/",
+      "checkedAt": "2026-12-26",
+      "period": "2026-07-21から",
+      "area": "新潟県新発田市",
+      "observed": "日替わり定食560円、カレーライス490円、しょうゆラーメン460円、かけうどん390円。",
+      "limits": "同一大学の掲載例。麺の重量は不明。"
+    },
+    {
+      "id": "nichidai",
+      "name": "日本大学工学部 学生食堂 改定版",
+      "url": "https://www.ce.nihon-u.ac.jp/student/pdf/R7_11gakusyoku_menu.pdf",
+      "checkedAt": "2026-12-26",
+      "period": "2025-11-04改定",
+      "area": "福島県郡山市",
+      "observed": "唐揚げ定食は4個で学生440円、一般510円。カレーライス390円、かけうどん280円、醤油ラーメン380円。",
+      "limits": "改定当時のメニュー。現在も同額とは限らない。"
+    },
+    {
+      "id": "aut",
+      "name": "愛知工科大学 学食メニュー",
+      "url": "https://www.aut.ac.jp/cms/wp-content/uploads/2026/03/menu_202604.pdf#page=4",
+      "checkedAt": "2026-12-26",
+      "period": "2026-04",
+      "area": "愛知県蒲郡市",
+      "observed": "鶏の唐揚げ定食を掲載。欄外のご飯の栄養価は普通盛200g。",
+      "limits": "米の分量の比較に限る。",
+      "sha256": "1b4639d1aa03876b772988f4e8e12faf99437c0d359b73268151433f34e6fe4b"
+    },
+    {
+      "id": "karaoke",
+      "name": "ビッグエコー守谷店 料金表",
+      "url": "https://big-echo.jp/shop_info/%E3%83%93%E3%83%83%E3%82%B0%E3%82%A8%E3%82%B3%E3%83%BC%E5%AE%88%E8%B0%B7%E5%BA%97",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "茨城県守谷市",
+      "observed": "会員の30分料金。18時まで平日170円、土日祝250円。18時以降430円。一人利用は50円加算。",
+      "limits": "ドリンクの注文条件や会員区分、時間帯が架空店と異なる。"
+    },
+    {
+      "id": "booth",
+      "name": "マンボー ネットルーム錦糸町店 料金表",
+      "url": "https://www.manboo.co.jp/stores/nr_kinshicho.php",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "東京都墨田区",
+      "observed": "平日の会員1名のネットルームは税込30分300円、延長10分150円、3時間1,380円、6時間2,180円。",
+      "limits": "自動でパックに切り替わる店舗。席種と精算方式は店ごとに異なる。"
+    },
+    {
+      "id": "farm",
+      "name": "森ファーム スプリングライス こしひかり（無洗米）1kg",
+      "url": "https://morifarm.shop-pro.jp/?pid=122808405",
+      "checkedAt": "2026-12-26",
+      "period": "参照日の掲載例",
+      "area": "茨城県の生産者直販",
+      "observed": "令和8年産、無洗米1kg一袋で659円（税49円を含む）。",
+      "limits": "お試し用の直販品。送料は含めない。玄米を精米する前の重量を価格の基準とする商品は除いた。"
+    },
+    {
+      "id": "portions",
+      "name": "農林水産省 食事バランスガイドの料理例 5ページ",
+      "url": "https://www.maff.go.jp/j/balance_guide/b_report/attach/pdf/index-8.pdf#page=5",
+      "checkedAt": "2026-12-26",
+      "period": "現代の目安",
+      "area": "日本",
+      "observed": "おにぎり1個100g、ご飯中盛り150g、大盛り200g。ハンバーグの肉は100g程度。",
+      "limits": "食事量を数えるための例。特定商品の実測値や歴史資料とは区別する。",
+      "sha256": "b26a6f11701ea8c099cc8e84b02e7a8101378c48f6103feaaee6a965bc46d9f0"
+    },
+    {
+      "id": "sendai",
+      "name": "仙台市統計書 表104 印刷ページ210",
+      "url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h11-01/documents/h11_10.pdf#page=6",
+      "checkedAt": "2026-12-26",
+      "period": "1998年平均",
+      "area": "仙台市",
+      "observed": "外食のビール中瓶500mlは543円、中華そば1杯508円。",
+      "limits": "市内の平均で特定店の値段ではない。",
+      "sha256": "1b20596fbfa17798ff2074ed0a7e4b6704859ba90fff1bc6e35909698634cda0"
+    },
+    {
+      "id": "omuta",
+      "name": "大牟田市統計年鑑 平成10年版 表155",
+      "url": "https://www.city.omuta.lg.jp/kiji0033991/5_3991_164_archive_TOKEI_H10.pdf#page=148",
+      "checkedAt": "2026-12-26",
+      "period": "1998年平均",
+      "area": "大牟田市",
+      "observed": "外食のビール中瓶500mlは590円。",
+      "limits": "生ビールや小売用の缶とは条件が違う。",
+      "sha256": "a5d9a23c15da46deb539c97da904b988fa8499938b7cc670d8d34235eb5e5543"
+    },
+    {
+      "id": "kiden",
+      "name": "幸楽苑 喜伝の出店資料",
+      "url": "https://hd.kourakuen.co.jp/storage/ir/attachment/kiden.pdf#page=2",
+      "checkedAt": "2026-12-26",
+      "period": "1998-05",
+      "area": "日本",
+      "observed": "らーめん480円、チャーシューめん680円、ギョーザ180円。",
+      "limits": "低価格を打ち出した店舗の計画。餃子の個数や麺量は不明。"
+    },
+    {
+      "id": "niigata",
+      "name": "新潟県統計年鑑 16-2 年平均小売価格",
+      "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/3840.pdf#page=13",
+      "checkedAt": "2026-12-26",
+      "period": "1995年・2000年",
+      "area": "新潟市",
+      "observed": "外食の焼きぎょうざ1人前は1995年411円、2000年406円。",
+      "limits": "1998年の値と個数は不明。5〜6個という指定は後年の別の行にある。"
+    },
+    {
+      "id": "shinjuku",
+      "name": "全国生活衛生営業指導センター 大衆食堂の動向",
+      "url": "https://www.seiei.or.jp/advice/doukou1998/014.html",
+      "checkedAt": "2026-12-26",
+      "period": "1998年度の資料",
+      "area": "新宿",
+      "observed": "6品のうち3品を選び、ご飯と味噌汁、コーヒー付きで税込700円。",
+      "limits": "盛り付けの重量は記載なし。選択制の食堂とファミリーレストランは業態が違う。"
+    },
+    {
+      "id": "tokyo",
+      "name": "総務省統計局 東京都区部の小売価格",
+      "url": "https://www.stat.go.jp/data/kouri/doukou/zuhyou/kubu_chouki.xls",
+      "checkedAt": "2026-12-26",
+      "period": "1968年平均",
+      "area": "東京都区部",
+      "observed": "中華そば76.9円、コーヒー83円、カレーライス123円。ビールの小売は633mlで126円。",
+      "limits": "店内の中瓶やジョッキの価格には直接換算しない。",
+      "sha256": "94875f9c3bea88a2c43372d90c78894fc8034eaea1691e853c6c065a0faeb920"
+    },
+    {
+      "id": "egota",
+      "name": "武蔵学園百年史 昭和43～47年頃の江古田の風景",
+      "url": "https://100nenshi.musashi.jp/CentennialHistory/Index/d32751e8-9729-4be4-b74e-9cd79a234fb2",
+      "checkedAt": "2026-12-26",
+      "period": "1968〜1972年頃",
+      "area": "東京・江古田",
+      "observed": "回想にある外食の例はラーメンとコーヒーが各100円、蕎麦60円。",
+      "limits": "複数年の回想。具材や一杯の量は不明。"
+    },
+    {
+      "id": "waseda",
+      "name": "早稲田ウィークリー 60年前の早稲田へタイムスリップ！",
+      "url": "https://www.waseda.jp/inst/weekly/feature/2026/10/19/147352/",
+      "checkedAt": "2026-12-26",
+      "period": "1960年代半ばの回顧",
+      "area": "東京・早稲田",
+      "observed": "学生街の食堂での食事は100円程度。味噌汁付きの定食などを紹介。",
+      "limits": "1968年の個別定食の価格やご飯の量は不明。"
+    },
+    {
+      "id": "kirin",
+      "name": "キリン歴史ミュージアム 瓶の容量",
+      "url": "https://museum.kirinholdings.com/history/theme/b14_12d.html",
+      "checkedAt": "2026-12-26",
+      "period": "瓶の規格",
+      "area": "日本",
+      "observed": "中瓶500ml、小瓶約334ml。",
+      "limits": "生ビールの実量は対象外。"
+    },
+    {
+      "id": "trade",
+      "name": "The Stationery Trade Review 1887年1月号 本文3ページ",
+      "url": "https://www.blt19.co.uk/wp-content/uploads/2016/05/STR-Jan_1887.pdf#page=8",
+      "checkedAt": "2026-12-26",
+      "period": "1887-01",
+      "area": "英国・エディンバラ",
+      "observed": "封蝋1本は1d・2d・3d。箱売りは6d・1s・2s。文鎮は別素材で12個12sから。",
+      "limits": "1890年の特定店の値札ではない。",
+      "sha256": "ed648de074e84f7ced9665213c7e000cd2e032067466bf6fb783a00414f41ee0"
+    },
+    {
+      "id": "mayhew",
+      "name": "Henry Mayhew, London Labour and the London Poor 文具の街頭販売",
+      "url": "https://dl.tufts.edu/teiviewer/parent/73666f96f/chapter/c14s67",
+      "checkedAt": "2026-12-26",
+      "period": "19世紀中頃",
+      "area": "英国・ロンドン",
+      "observed": "鉛筆1本1d、インク1瓶1d、封筒12枚1½d、ペン12本3d、封蝋1本½d。",
+      "limits": "年代と販路が異なる。瓶の容量やペンの仕様は不明。"
+    },
+    {
+      "id": "baker",
+      "name": "The Bread and Biscuit Baker’s and Sugar-Boiler’s Assistant 第79項",
+      "url": "https://foodsofengland.info/book1890breadassistant.html",
+      "checkedAt": "2026-12-26",
+      "period": "表題は1890年。掲載元は1896年の可能性も記す",
+      "area": "英国",
+      "observed": "エディンバラビスケットは生地1ポンドを12枚に分け、1枚½dで販売。",
+      "limits": "焼成後の重さではない。風味や大きさの違う品は枚数の目安に限る。"
+    },
+    {
+      "id": "petworth",
+      "name": "The Petworth Society Magazine No.52 特売広告の再録",
+      "url": "https://atom.petworthsociety.co.uk/uploads/magazines/June_1988_No_052.pdf#page=13",
+      "checkedAt": "2026-12-26",
+      "period": "1894年の広告を1988年に再録",
+      "area": "英国・ペットワース",
+      "observed": "混合の煮飴は1ポンド4d。",
+      "limits": "1890年の単一風味の小袋とは量・年代・売り方が異なる。",
+      "sha256": "dd298401509fc088eb11b8f29300d505ebb2a1b25581425d5de6fbd9606e0a46"
+    },
+    {
+      "id": "bromley",
+      "name": "The Bromley Record 1890年末の広告",
+      "url": "https://irp.cdn-website.com/c3844fd3/files/uploaded/1890-91%20indexed.pdf#page=187",
+      "checkedAt": "2026-12-26",
+      "period": "1890年",
+      "area": "英国・ブロムリー",
+      "observed": "砂糖漬けの果実の箱売りに6d、1s、2s、3sの表示。",
+      "limits": "重量と種類の対応は不明。読みにくい端数は採用しない。",
+      "sha256": "13d98726ddc47d9f0d2954662a362da1e56cc7d096d8ce469b1304ff9cd3c917"
+    },
+    {
+      "id": "eugene",
+      "name": "Morning Register 3面 Central Market の広告",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088115/1926-03-25/ed-1/seq-3.pdf",
+      "checkedAt": "2026-12-26",
+      "period": "1926-03-25",
+      "area": "米国・オレゴン州ユージーン",
+      "observed": "ローストビーフ1ポンド55セント、ポテトサラダ1米液量パイント25セント。",
+      "limits": "肉だけの値段。サラダの密度は不明。",
+      "sha256": "8ebd45b6fa90920e2dfb3d8ea282cb283011c8866bb2b12898ad9f77b34e7842"
+    },
+    {
+      "id": "bls",
+      "name": "米国労働統計局 Bulletin 445 1926年の食品小売価格",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0445_1927.pdf",
+      "checkedAt": "2026-12-26",
+      "period": "1926年平均",
+      "area": "米国の調査都市",
+      "observed": "燻製ハム1ポンド57.4セント、全乳チーズ1ポンド36.6セント、配達牛乳1クォート14セント。ベイクドビーンズは2号缶11.9セント。",
+      "limits": "主に薄切りの燻製ハム。調理済み惣菜とは異なる。パンの系列はライ麦パンを含まない。",
+      "sha256": "4e27503b0e6528024558921f3e0d1f27f2085416ddf70e1cd48ba8fd785b0376"
+    },
+    {
+      "id": "rye",
+      "name": "The Indianapolis Times 10面 食料品広告",
+      "url": "https://tile.loc.gov/storage-services/service/ndnp/in/batch_in_ellis_ver01/data/sn82015313/00383348924/1926070901/0578.pdf",
+      "checkedAt": "2026-12-26",
+      "period": "1926-07-09",
+      "area": "米国・インディアナ州",
+      "observed": "ライ麦パン1本8セント。",
+      "limits": "検索結果の広告抜粋で確認。原紙と1本の重量は未確認。半ポンドの単価には換算しない。"
+    },
+    {
+      "id": "bcr",
+      "name": "Berrien County Record 3面 A&Pの広告",
+      "url": "https://www.buchananlibrary.org/files/839585c2a/1926-10-08_BCR.pdf#page=3",
+      "checkedAt": "2026-12-26",
+      "period": "1926-10-08",
+      "area": "米国・ミシガン州ブキャナン",
+      "observed": "板チョコレート3枚10セント。",
+      "limits": "食料品店のまとめ売り。1枚の重量と映画館の売価は不明。",
+      "sha256": "e2af5fd888feb74cd394ffbfd1e2c1af7a593570ee7d6bd4612a395c94db3808"
+    },
+    {
+      "id": "bottle",
+      "name": "The Coca-Cola Company 瓶の沿革",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle",
+      "checkedAt": "2026-12-26",
+      "period": "20世紀初頭",
+      "area": "米国",
+      "observed": "当時の瓶に入る飲料は6.5米液量オンス。",
+      "limits": "特定銘柄の瓶。ほかの炭酸飲料の規格を保証しない。"
+    },
+    {
+      "id": "nickel",
+      "name": "アトランタ連銀 ワーキングペーパー 2019-2b",
+      "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research/publication/working-paper/2019/02b-how-currency-denomination-and-atm-affect-way-we-pay.pdf#page=3",
+      "checkedAt": "2026-12-26",
+      "period": "1886〜1959年の事例",
+      "area": "米国",
+      "observed": "瓶入りコカ・コーラ1本5セントの事例。",
+      "limits": "映画館やデリの全銘柄に共通する価格ではない。"
+    },
+    {
+      "id": "units",
+      "name": "NIST Handbook 133 単位換算表",
+      "url": "https://nvlpubs.nist.gov/nistpubs/hb/2023/NIST.HB.133-2023.pdf#page=271",
+      "checkedAt": "2026-12-26",
+      "period": "2023年版",
+      "area": "米国",
+      "observed": "1ポンド約453.592g。1米液量オンス約29.5735ml。",
+      "limits": "重量と液量は別々に換算する。"
+    }
+  ],
+  "checks": [
+    {
+      "shopId": "convenience-store-1",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemIds": [
+        "convenience-store-1-item-1",
+        "convenience-store-1-item-2",
+        "convenience-store-1-curated-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "convenience-store-1",
+      "basis": "reference",
+      "reason": "同容量の銘柄品より割安な紙パックとして維持。",
+      "sources": [
+        "carton"
+      ],
+      "itemIds": [
+        "convenience-store-1-curated-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "convenience-store-2",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemIds": [
+        "convenience-store-2-curated-3",
+        "convenience-store-2-review-20261001-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "convenience-store-3",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemIds": [
+        "convenience-store-3-original-1",
+        "convenience-store-3-staple-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "convenience-store-3",
+      "basis": "reference",
+      "reason": "駅前店の通常価格を見直した。鮭は胡麻さけと熟成紅鮭の間で、野沢菜入り198円より安く設定。ツナマヨは171円に近づけた。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemIds": [
+        "convenience-store-3-staple-1",
+        "convenience-store-3-staple-3"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "karaoke-1",
+      "basis": "reference",
+      "reason": "昼夜の会員室料と比較。時間制は30分単位に換算し、パックは店内の通常料金や利用時間も確認。小学生料金や時間制限、飲料の注文条件が異なるため維持。",
+      "sources": [
+        "karaoke"
+      ],
+      "itemIds": [
+        "karaoke-1-item-1",
+        "karaoke-1-item-2",
+        "karaoke-1-item-3",
+        "karaoke-1-item-4",
+        "karaoke-1-item-5",
+        "karaoke-1-curated-1",
+        "karaoke-1-editorial-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "karaoke-2",
+      "basis": "reference",
+      "reason": "昼夜の会員室料と比較。時間制は30分単位に換算し、パックは店内の通常料金や利用時間も確認。小学生料金や時間制限、飲料の注文条件が異なるため維持。",
+      "sources": [
+        "karaoke"
+      ],
+      "itemIds": [
+        "karaoke-2-item-1",
+        "karaoke-2-curated-1",
+        "karaoke-2-item-3",
+        "karaoke-2-curated-2",
+        "karaoke-2-item-5",
+        "karaoke-2-curated-3",
+        "karaoke-2-review-20261226-1",
+        "karaoke-2-review-20261226-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "karaoke-3",
+      "basis": "reference",
+      "reason": "昼夜の会員室料と比較。時間制は30分単位に換算し、パックは店内の通常料金や利用時間も確認。小学生料金や時間制限、飲料の注文条件が異なるため維持。",
+      "sources": [
+        "karaoke"
+      ],
+      "itemIds": [
+        "karaoke-3-original-1",
+        "karaoke-3-original-2",
+        "karaoke-3-original-3",
+        "karaoke-3-staple-1",
+        "karaoke-3-staple-2",
+        "karaoke-3-staple-3",
+        "karaoke-3-staple-4",
+        "karaoke-3-review-20261226-1",
+        "karaoke-3-review-20261226-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "net-cafe-1",
+      "basis": "reference",
+      "reason": "基本30分、延長10分、3時間と6時間の会員料金を基準に比較。席種、入店時刻、精算方法が異なる。対応時間のないパックは同じ店の延長料金とも比較し、料金を維持。",
+      "sources": [
+        "booth"
+      ],
+      "itemIds": [
+        "net-cafe-1-item-1",
+        "net-cafe-1-item-2",
+        "net-cafe-1-item-3",
+        "net-cafe-1-item-4",
+        "net-cafe-1-item-5",
+        "net-cafe-1-curated-1",
+        "net-cafe-1-editorial-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "net-cafe-2",
+      "basis": "reference",
+      "reason": "基本30分、延長10分、3時間と6時間の会員料金を基準に比較。席種、入店時刻、精算方法が異なる。対応時間のないパックは同じ店の延長料金とも比較し、料金を維持。",
+      "sources": [
+        "booth"
+      ],
+      "itemIds": [
+        "net-cafe-2-item-1",
+        "net-cafe-2-curated-1",
+        "net-cafe-2-item-3",
+        "net-cafe-2-curated-2",
+        "net-cafe-2-item-5",
+        "net-cafe-2-curated-3",
+        "net-cafe-2-review-20261226-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "net-cafe-3",
+      "basis": "reference",
+      "reason": "基本30分、延長10分、3時間と6時間の会員料金を基準に比較。席種、入店時刻、精算方法が異なる。対応時間のないパックは同じ店の延長料金とも比較し、料金を維持。",
+      "sources": [
+        "booth"
+      ],
+      "itemIds": [
+        "net-cafe-3-original-1",
+        "net-cafe-3-original-2",
+        "net-cafe-3-original-3",
+        "net-cafe-3-staple-1",
+        "net-cafe-3-staple-2",
+        "net-cafe-3-staple-3",
+        "net-cafe-3-staple-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "reference",
+      "reason": "560円などの例と比較し、低価格の学食として480円を維持。ご飯は普通盛の提供例を参考に設定。",
+      "sources": [
+        "keiwa",
+        "nichidai",
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-1-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "reference",
+      "reason": "4個の提供例と普通盛200gの例は別の大学。両方を参考に架空店の一食分を明記。価格は大学ごとの違いを考慮して維持。",
+      "sources": [
+        "nichidai",
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-1-item-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "comparable",
+      "reason": "二大学の同名・同種の一食と比較。大学によって価格差があり、低価格の学食として維持。麺やルーの量は比較できない。",
+      "sources": [
+        "nichidai",
+        "keiwa"
+      ],
+      "itemIds": [
+        "student-cafeteria-1-item-3",
+        "student-cafeteria-1-item-6",
+        "student-cafeteria-1-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "reference",
+      "reason": "200mlの銘柄品より低いが、学食の紙パックで購入条件も異なるため維持。",
+      "sources": [
+        "carton"
+      ],
+      "itemIds": [
+        "student-cafeteria-1-item-15"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-1-editorial-2"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-2-item-1",
+        "student-cafeteria-2-curated-1"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "basis": "comparable",
+      "reason": "二大学の同名・同種の一食と比較。大学によって価格差があり、低価格の学食として維持。麺やルーの量は比較できない。",
+      "sources": [
+        "nichidai",
+        "keiwa"
+      ],
+      "itemIds": [
+        "student-cafeteria-2-item-3",
+        "student-cafeteria-2-item-6"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "basis": "reference",
+      "reason": "200mlの銘柄品より低いが、学食の紙パックで購入条件も異なるため維持。",
+      "sources": [
+        "carton"
+      ],
+      "itemIds": [
+        "student-cafeteria-2-item-15"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-3-original-2",
+        "student-cafeteria-3-original-3"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "reference",
+      "reason": "560円などの例と比較し、低価格の学食として480円を維持。ご飯は普通盛の提供例を参考に設定。",
+      "sources": [
+        "keiwa",
+        "nichidai",
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-3-staple-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "reference",
+      "reason": "4個の提供例と普通盛200gの例は別の大学。両方を参考に架空店の一食分を明記。価格は大学ごとの違いを考慮して維持。",
+      "sources": [
+        "nichidai",
+        "aut"
+      ],
+      "itemIds": [
+        "student-cafeteria-3-staple-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "comparable",
+      "reason": "二大学の同名・同種の一食と比較。大学によって価格差があり、低価格の学食として維持。麺やルーの量は比較できない。",
+      "sources": [
+        "nichidai",
+        "keiwa"
+      ],
+      "itemIds": [
+        "student-cafeteria-3-staple-5",
+        "student-cafeteria-3-staple-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "reference",
+      "reason": "200mlの銘柄品より低いが、学食の紙パックで購入条件も異なるため維持。",
+      "sources": [
+        "carton"
+      ],
+      "itemIds": [
+        "student-cafeteria-3-staple-12"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-1",
+      "basis": "comparable",
+      "reason": "成分無調整1L。税込標準価格との差が1円未満なので258円を維持。",
+      "sources": [
+        "milk"
+      ],
+      "itemIds": [
+        "supermarket-1-item-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-1",
+      "basis": "comparable",
+      "reason": "例は税込100gあたり150円。200g入りは同水準。150g入りは少量パックで産地も未指定のため、同じ単価にはそろえない。",
+      "sources": [
+        "pork"
+      ],
+      "itemIds": [
+        "supermarket-1-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-1",
+      "basis": "reference",
+      "reason": "税込100gあたりの例は輸入品117.5円、国産約161円。産地が変わる600g入りは約116円、国産300g入りは約159円のため維持。",
+      "sources": [
+        "thigh",
+        "maff-eggs"
+      ],
+      "itemIds": [
+        "supermarket-1-curated-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-1",
+      "basis": "comparable",
+      "reason": "同じ5kg換算で2,880円はブレンド米等の平均を404円上回り、銘柄米の平均より高い。普段使いの割安な商品として平均に近い2,480円に変更。",
+      "sources": [
+        "pos"
+      ],
+      "itemIds": [
+        "supermarket-1-review-20261001-1"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "supermarket-2",
+      "basis": "reference",
+      "reason": "180gの税込価格から100gあたり約161円。小分けの豚挽肉が同店群の大容量の豚こま肉よりも安かったため、税込158円に調整。産地や解凍の有無は固定しない。",
+      "sources": [
+        "mince"
+      ],
+      "itemIds": [
+        "supermarket-2-curated-2"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "supermarket-2",
+      "basis": "comparable",
+      "reason": "同じ2kgで1,564円の銘柄米と比較。地元の米で品種を固定しないため1,480円を維持。",
+      "sources": [
+        "small-rice"
+      ],
+      "itemIds": [
+        "supermarket-2-review-20261001-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-2",
+      "basis": "reference",
+      "reason": "税込100gあたりの例は輸入品117.5円、国産約161円。産地が変わる600g入りは約116円、国産300g入りは約159円のため維持。",
+      "sources": [
+        "thigh",
+        "maff-eggs"
+      ],
+      "itemIds": [
+        "supermarket-2-review-20261201-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-3",
+      "basis": "reference",
+      "reason": "例は税込100gあたり150円。200g入りは同水準。150g入りは少量パックで産地も未指定のため、同じ単価にはそろえない。",
+      "sources": [
+        "pork"
+      ],
+      "itemIds": [
+        "supermarket-3-original-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-3",
+      "basis": "comparable",
+      "reason": "成分無調整1L。税込標準価格との差が1円未満なので258円を維持。",
+      "sources": [
+        "milk"
+      ],
+      "itemIds": [
+        "supermarket-3-staple-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-3",
+      "basis": "reference",
+      "reason": "大玉6個の213円より安く、通常の混合サイズ10個314円の6個換算188.4円に近い。サイズ指定のない6個188円を維持。",
+      "sources": [
+        "eggs",
+        "maff-eggs"
+      ],
+      "itemIds": [
+        "supermarket-3-review-20261201-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "supermarket-3",
+      "basis": "reference",
+      "reason": "無洗米1kgの直販例は659円、スーパーの無洗米2kgは1kgあたり804円。銘柄と販路に違いがあるため、両者の間の780円を維持。",
+      "sources": [
+        "farm",
+        "small-rice"
+      ],
+      "itemIds": [
+        "supermarket-3-review-20261001-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "chinese-showa-1",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "chinese-showa-1-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "chinese-showa-2-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "chinese-showa-3-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "板チョコとは材料や形、包装が異なるため、価格を維持。",
+      "sources": [
+        "bcr"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-signature-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "食料品店の3枚10セントは売店の個別販売と条件が違う。価格は維持し、小板の重量は売店の菓子の小袋の半量に設定。",
+      "sources": [
+        "bcr",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-3",
+        "cinema-america-1920s-1-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-signature-1",
+        "cinema-america-1920s-2-item-3",
+        "cinema-america-1920s-2-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "食料品店の3枚10セントは売店の個別販売と条件が違う。価格は維持し、小板の重量は売店の菓子の小袋の半量に設定。",
+      "sources": [
+        "bcr",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "板チョコとは材料や形、包装が異なるため、価格を維持。",
+      "sources": [
+        "bcr"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-signature-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "食料品店の3枚10セントは売店の個別販売と条件が違う。価格は維持し、小板の重量は売店の菓子の小袋の半量に設定。",
+      "sources": [
+        "bcr",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-3",
+        "cinema-america-1920s-3-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "配達牛乳の単価では4分の1クォートが3.5セント。温めて売る一杯は別料金のため価格を維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-signature-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemIds": [
+        "confectionery-victorian-1-signature-1",
+        "confectionery-victorian-1-item-1",
+        "confectionery-victorian-1-item-2",
+        "confectionery-victorian-1-item-3",
+        "confectionery-victorian-1-item-4",
+        "confectionery-victorian-1-item-13",
+        "confectionery-victorian-1-item-17"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemIds": [
+        "confectionery-victorian-1-item-8",
+        "confectionery-victorian-1-item-9",
+        "confectionery-victorian-1-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemIds": [
+        "confectionery-victorian-1-item-10",
+        "confectionery-victorian-1-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemIds": [
+        "confectionery-victorian-2-signature-1",
+        "confectionery-victorian-2-item-1",
+        "confectionery-victorian-2-item-2",
+        "confectionery-victorian-2-item-3",
+        "confectionery-victorian-2-item-4",
+        "confectionery-victorian-2-item-13",
+        "confectionery-victorian-2-item-17"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemIds": [
+        "confectionery-victorian-2-signature-2",
+        "confectionery-victorian-2-item-8",
+        "confectionery-victorian-2-item-9",
+        "confectionery-victorian-2-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemIds": [
+        "confectionery-victorian-2-item-10",
+        "confectionery-victorian-2-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemIds": [
+        "confectionery-victorian-3-signature-1",
+        "confectionery-victorian-3-item-10",
+        "confectionery-victorian-3-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemIds": [
+        "confectionery-victorian-3-item-1",
+        "confectionery-victorian-3-item-2",
+        "confectionery-victorian-3-item-3",
+        "confectionery-victorian-3-item-4",
+        "confectionery-victorian-3-item-13",
+        "confectionery-victorian-3-item-17"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemIds": [
+        "confectionery-victorian-3-signature-2",
+        "confectionery-victorian-3-item-8",
+        "confectionery-victorian-3-item-9",
+        "confectionery-victorian-3-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "燻製ハムなら2オンスで約7.2セント。パンの重さと加工条件が違うため一食の価格は維持。",
+      "sources": [
+        "bls",
+        "rye",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "ローストビーフだけで2オンスあたり約6.9セント。パンや調理を含む一食30セントを維持。肉量は架空店の設定。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "全乳チーズ1オンス換算で約2.3セント。具材の一部だけの比較なので価格は維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "新聞の1米液量パイントは約473ml。密度が不明なので正味113gへの換算を避け、重さと価格を維持。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "2号缶の小売と煮汁込み6オンスの惣菜で調理や容器が違うため維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-10"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "燻製ハムの4分の1ポンドは約14.4セント。調理や包装の違いから20セントを維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "広告の1本の重さは不明。労働統計局のパンはライ麦を含まないため、半ポンド10セントを維持。",
+      "sources": [
+        "rye",
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-12"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-signature-3",
+        "delicatessen-america-1920s-1-item-13",
+        "delicatessen-america-1920s-1-item-14"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "燻製ハムなら2オンスで約7.2セント。パンの重さと加工条件が違うため一食の価格は維持。",
+      "sources": [
+        "bls",
+        "rye",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "ローストビーフだけで2オンスあたり約6.9セント。パンや調理を含む一食30セントを維持。肉量は架空店の設定。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "全乳チーズ1オンス換算で約2.3セント。具材の一部だけの比較なので価格は維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "新聞の1米液量パイントは約473ml。密度が不明なので正味113gへの換算を避け、重さと価格を維持。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "2号缶の小売と煮汁込み6オンスの惣菜で調理や容器が違うため維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-10"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "燻製ハムの4分の1ポンドは約14.4セント。調理や包装の違いから20セントを維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "広告の1本の重さは不明。労働統計局のパンはライ麦を含まないため、半ポンド10セントを維持。",
+      "sources": [
+        "rye",
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-12"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-13",
+        "delicatessen-america-1920s-2-item-14"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "燻製ハムなら2オンスで約7.2セント。パンの重さと加工条件が違うため一食の価格は維持。",
+      "sources": [
+        "bls",
+        "rye",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "ローストビーフだけで2オンスあたり約6.9セント。パンや調理を含む一食30セントを維持。肉量は架空店の設定。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "全乳チーズ1オンス換算で約2.3セント。具材の一部だけの比較なので価格は維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "新聞の1米液量パイントは約473ml。密度が不明なので正味113gへの換算を避け、重さと価格を維持。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "2号缶の小売と煮汁込み6オンスの惣菜で調理や容器が違うため維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-10"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "燻製ハムの4分の1ポンドは約14.4セント。調理や包装の違いから20セントを維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-11"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "広告の1本の重さは不明。労働統計局のパンはライ麦を含まないため、半ポンド10セントを維持。",
+      "sources": [
+        "rye",
+        "bls",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-12"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-13",
+        "delicatessen-america-1920s-3-item-14"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "family-restaurant-heisei-1",
+      "basis": "reference",
+      "reason": "当時の別業態の昼食700円と比較し、厚切りカツの定食780円を維持。ご飯の量は架空店の設定。",
+      "sources": [
+        "shinjuku",
+        "portions"
+      ],
+      "itemIds": [
+        "family-restaurant-heisei-1-item-5"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "family-restaurant-heisei-1",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "family-restaurant-heisei-1-item-17"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "family-restaurant-heisei-2",
+      "basis": "reference",
+      "reason": "当時の別業態の昼食700円と比較し、厚切りカツの定食780円を維持。ご飯の量は架空店の設定。",
+      "sources": [
+        "shinjuku",
+        "portions"
+      ],
+      "itemIds": [
+        "family-restaurant-heisei-2-item-5"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "family-restaurant-heisei-2",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "family-restaurant-heisei-2-item-17"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "family-restaurant-heisei-3",
+      "basis": "reference",
+      "reason": "当時の別業態の昼食700円と比較し、厚切りカツの定食780円を維持。ご飯の量は架空店の設定。",
+      "sources": [
+        "shinjuku",
+        "portions"
+      ],
+      "itemIds": [
+        "family-restaurant-heisei-3-item-5"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "family-restaurant-heisei-3",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "family-restaurant-heisei-3-item-17"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "izakaya-showa-1-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "izakaya-showa-2-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "izakaya-showa-3-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "karaoke-heisei-1",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "karaoke-heisei-1-item-14"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "karaoke-heisei-2",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "karaoke-heisei-2-item-14"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "karaoke-heisei-3",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "karaoke-heisei-3-item-14"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "kissaten-showa-1-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "kissaten-showa-2-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "kissaten-showa-3-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "basis": "comparable",
+      "reason": "同年のらーめん480円と中華そば508円、チャーシューめん680円と比較。具や店による差を考慮し維持。",
+      "sources": [
+        "kiden",
+        "sendai"
+      ],
+      "itemIds": [
+        "ramen-heisei-1-item-1",
+        "ramen-heisei-1-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "basis": "reference",
+      "reason": "同年の低価格店180円、前後の年の新潟市で1人前406〜411円。個数は不明。五個で醤油ラーメンの9割に当たる450円を見直し、350円とした。",
+      "sources": [
+        "kiden",
+        "niigata"
+      ],
+      "itemIds": [
+        "ramen-heisei-1-item-7"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "basis": "comparable",
+      "reason": "同年の外食用中瓶500mlは仙台市543円、大牟田市590円。両市の例を下回る450円を見直し、一般的な価格帯の店として550円に変更。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "ramen-heisei-1-item-16"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "basis": "comparable",
+      "reason": "同年のらーめん480円と中華そば508円、チャーシューめん680円と比較。具や店による差を考慮し維持。",
+      "sources": [
+        "kiden",
+        "sendai"
+      ],
+      "itemIds": [
+        "ramen-heisei-2-item-1",
+        "ramen-heisei-2-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "basis": "reference",
+      "reason": "同年の低価格店180円、前後の年の新潟市で1人前406〜411円。個数は不明。五個で醤油ラーメンの9割に当たる450円を見直し、350円とした。",
+      "sources": [
+        "kiden",
+        "niigata"
+      ],
+      "itemIds": [
+        "ramen-heisei-2-item-7"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "basis": "comparable",
+      "reason": "同年の外食用中瓶500mlは仙台市543円、大牟田市590円。両市の例を下回る450円を見直し、一般的な価格帯の店として550円に変更。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "ramen-heisei-2-item-16"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "basis": "comparable",
+      "reason": "同年のらーめん480円と中華そば508円、チャーシューめん680円と比較。具や店による差を考慮し維持。",
+      "sources": [
+        "kiden",
+        "sendai"
+      ],
+      "itemIds": [
+        "ramen-heisei-3-item-1",
+        "ramen-heisei-3-item-4"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "basis": "reference",
+      "reason": "同年の低価格店180円、前後の年の新潟市で1人前406〜411円。個数は不明。五個で醤油ラーメンの9割に当たる450円を見直し、350円とした。",
+      "sources": [
+        "kiden",
+        "niigata"
+      ],
+      "itemIds": [
+        "ramen-heisei-3-item-7"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "basis": "comparable",
+      "reason": "同年の外食用中瓶500mlは仙台市543円、大牟田市590円。両市の例を下回る450円を見直し、一般的な価格帯の店として550円に変更。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemIds": [
+        "ramen-heisei-3-item-16"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "ramen-showa-1-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "ramen-showa-1-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "ramen-showa-2-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "ramen-showa-2-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "ramen-showa-3-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "ramen-showa-3-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "soba-showa-1-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "soba-showa-2-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "reference",
+      "reason": "江古田の回想と都区部の年平均を参照。地域や店、年によって差があるため一杯の価格は維持。",
+      "sources": [
+        "egota",
+        "tokyo"
+      ],
+      "itemIds": [
+        "soba-showa-3-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-1",
+      "basis": "reference",
+      "reason": "鉛筆、インク、ペン、便箋の街頭販売例と比較。年代、容量、色、ペン先の別売りなど条件が違うため維持。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-1-item-1",
+        "stationery-victorian-1-item-2",
+        "stationery-victorian-1-item-3",
+        "stationery-victorian-1-item-4",
+        "stationery-victorian-1-item-5",
+        "stationery-victorian-1-item-6",
+        "stationery-victorian-1-signature-2",
+        "stationery-victorian-1-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-1",
+      "basis": "reference",
+      "reason": "街頭販売の12枚1½dと比較。年代と販路の違いから店売りの価格を維持し、切手代を含まないことを明記。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-1-item-8"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-1",
+      "basis": "reference",
+      "reason": "1887年の業界誌で棒状の封蝋は1〜3d。箱入りとの混同を避け、標準品1本を中間の2dに設定。",
+      "sources": [
+        "trade",
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-1-item-13"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "stationery-victorian-2",
+      "basis": "reference",
+      "reason": "鉛筆、インク、ペン、便箋の街頭販売例と比較。年代、容量、色、ペン先の別売りなど条件が違うため維持。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-2-signature-1",
+        "stationery-victorian-2-item-1",
+        "stationery-victorian-2-item-2",
+        "stationery-victorian-2-item-3",
+        "stationery-victorian-2-item-4",
+        "stationery-victorian-2-item-5",
+        "stationery-victorian-2-item-6",
+        "stationery-victorian-2-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-2",
+      "basis": "reference",
+      "reason": "街頭販売の12枚1½dと比較。年代と販路の違いから店売りの価格を維持し、切手代を含まないことを明記。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-2-item-8"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-2",
+      "basis": "reference",
+      "reason": "1887年の業界誌で棒状の封蝋は1〜3d。箱入りとの混同を避け、標準品1本を中間の2dに設定。",
+      "sources": [
+        "trade",
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-2-item-13"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "basis": "reference",
+      "reason": "鉛筆、インク、ペン、便箋の街頭販売例と比較。年代、容量、色、ペン先の別売りなど条件が違うため維持。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-3-signature-1",
+        "stationery-victorian-3-item-1",
+        "stationery-victorian-3-item-2",
+        "stationery-victorian-3-item-3",
+        "stationery-victorian-3-item-4",
+        "stationery-victorian-3-item-5",
+        "stationery-victorian-3-item-6",
+        "stationery-victorian-3-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "basis": "reference",
+      "reason": "街頭販売の12枚1½dと比較。年代と販路の違いから店売りの価格を維持し、切手代を含まないことを明記。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-3-item-8"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "basis": "reference",
+      "reason": "文鎮12個12sからは1個12dからに相当。素材と売り方が違うため目安に限り、価格は維持。",
+      "sources": [
+        "trade"
+      ],
+      "itemIds": [
+        "stationery-victorian-3-signature-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "basis": "reference",
+      "reason": "1887年の業界誌で棒状の封蝋は1〜3d。箱入りとの混同を避け、標準品1本を中間の2dに設定。",
+      "sources": [
+        "trade",
+        "mayhew"
+      ],
+      "itemIds": [
+        "stationery-victorian-3-item-13"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "reference",
+      "reason": "学生街の食事やカレー1皿の例と比べ、主菜と汁物を含む定食の価格を維持。ご飯は架空店の設定で、当時の実測値は不明。",
+      "sources": [
+        "waseda",
+        "tokyo",
+        "portions"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-signature-1",
+        "teishoku-showa-1-item-1",
+        "teishoku-showa-1-item-2",
+        "teishoku-showa-1-item-3",
+        "teishoku-showa-1-item-4",
+        "teishoku-showa-1-item-5",
+        "teishoku-showa-1-item-6"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "portion",
+      "reason": "増量は従来の100g。通常量は同じカタログの定食屋に合わせた設定。",
+      "sources": [
+        "portions"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-item-10"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "reference",
+      "reason": "学生街の食事やカレー1皿の例と比べ、主菜と汁物を含む定食の価格を維持。ご飯は架空店の設定で、当時の実測値は不明。",
+      "sources": [
+        "waseda",
+        "tokyo",
+        "portions"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-signature-1",
+        "teishoku-showa-2-item-1",
+        "teishoku-showa-2-item-2",
+        "teishoku-showa-2-item-3",
+        "teishoku-showa-2-item-4",
+        "teishoku-showa-2-item-5",
+        "teishoku-showa-2-item-6"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "portion",
+      "reason": "増量は従来の100g。通常量は同じカタログの定食屋に合わせた設定。",
+      "sources": [
+        "portions"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-item-10"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "reference",
+      "reason": "学生街の食事やカレー1皿の例と比べ、主菜と汁物を含む定食の価格を維持。ご飯は架空店の設定で、当時の実測値は不明。",
+      "sources": [
+        "waseda",
+        "tokyo",
+        "portions"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-signature-1",
+        "teishoku-showa-3-item-1",
+        "teishoku-showa-3-item-2",
+        "teishoku-showa-3-item-3",
+        "teishoku-showa-3-item-4",
+        "teishoku-showa-3-item-5",
+        "teishoku-showa-3-item-6"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "portion",
+      "reason": "増量は従来の100g。通常量は同じカタログの定食屋に合わせた設定。",
+      "sources": [
+        "portions"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-item-10"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "unagi-showa-1",
+      "basis": "reference",
+      "reason": "633ml瓶の小売から店内料金は求められない。瓶の容量と生ビールの実量を分けて維持。",
+      "sources": [
+        "kirin",
+        "tokyo"
+      ],
+      "itemIds": [
+        "unagi-showa-1-signature-3"
+      ],
+      "decision": "price-retained"
+    }
+  ],
+  "unverified": [
+    {
+      "groups": [
+        "modern/supermarket",
+        "modern/convenience-store",
+        "modern/student-cafeteria"
+      ],
+      "reason": "スーパーの同規格の無洗米1kg、通常サイズ混合卵6個、産地や部位の組み合わせが同じ小容量の精肉は直接比較できない。おにぎりの具を除く重量や麺量は実測していない。"
+    },
+    {
+      "groups": [
+        "modern/karaoke",
+        "modern/net-cafe"
+      ],
+      "reason": "時間と人数をそろえて比較したが、会員条件、利用設備、パックの対象時間まで同じ事例は未確認。"
+    },
+    {
+      "groups": [
+        "showa",
+        "heisei"
+      ],
+      "reason": "1968年の店内ビールと定食の重量、1998年のポークカツ定食の重量、中ジョッキの実量、同年の焼餃子五個の実売額は未確認。"
+    },
+    {
+      "groups": [
+        "victorian/confectionery",
+        "victorian/stationery"
+      ],
+      "reason": "1890年の同規格品の売価は特定できていない。別年や別の包装の資料を参考にした。"
+    },
+    {
+      "groups": [
+        "america-1920s/cinema",
+        "america-1920s/delicatessen"
+      ],
+      "reason": "1926年の映画館売店の個別価格、パン一本の重量やサンドイッチ一食の具の量、重量売りのポテトサラダの価格は未確認。"
+    }
+  ],
+  "notCheckedInTargetCategories": [
+    {
+      "shopId": "chinese-showa-1",
+      "itemIds": [
+        "chinese-showa-1-signature-1",
+        "chinese-showa-1-item-1",
+        "chinese-showa-1-item-2",
+        "chinese-showa-1-item-3",
+        "chinese-showa-1-item-4",
+        "chinese-showa-1-item-5",
+        "chinese-showa-1-item-6",
+        "chinese-showa-1-signature-2",
+        "chinese-showa-1-item-7",
+        "chinese-showa-1-item-8",
+        "chinese-showa-1-item-9",
+        "chinese-showa-1-item-10",
+        "chinese-showa-1-item-11",
+        "chinese-showa-1-item-12",
+        "chinese-showa-1-signature-3",
+        "chinese-showa-1-item-13",
+        "chinese-showa-1-item-14",
+        "chinese-showa-1-item-15",
+        "chinese-showa-1-item-17",
+        "chinese-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "itemIds": [
+        "chinese-showa-2-signature-1",
+        "chinese-showa-2-item-1",
+        "chinese-showa-2-item-2",
+        "chinese-showa-2-item-3",
+        "chinese-showa-2-item-4",
+        "chinese-showa-2-item-5",
+        "chinese-showa-2-item-6",
+        "chinese-showa-2-signature-2",
+        "chinese-showa-2-item-7",
+        "chinese-showa-2-item-8",
+        "chinese-showa-2-item-9",
+        "chinese-showa-2-item-10",
+        "chinese-showa-2-item-11",
+        "chinese-showa-2-item-12",
+        "chinese-showa-2-signature-3",
+        "chinese-showa-2-item-13",
+        "chinese-showa-2-item-14",
+        "chinese-showa-2-item-15",
+        "chinese-showa-2-item-17",
+        "chinese-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "itemIds": [
+        "chinese-showa-3-signature-1",
+        "chinese-showa-3-item-1",
+        "chinese-showa-3-item-2",
+        "chinese-showa-3-item-3",
+        "chinese-showa-3-item-4",
+        "chinese-showa-3-item-5",
+        "chinese-showa-3-item-6",
+        "chinese-showa-3-signature-2",
+        "chinese-showa-3-item-7",
+        "chinese-showa-3-item-8",
+        "chinese-showa-3-item-9",
+        "chinese-showa-3-item-10",
+        "chinese-showa-3-item-11",
+        "chinese-showa-3-item-12",
+        "chinese-showa-3-signature-3",
+        "chinese-showa-3-item-13",
+        "chinese-showa-3-item-14",
+        "chinese-showa-3-item-15",
+        "chinese-showa-3-item-17",
+        "chinese-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "itemIds": [
+        "cinema-america-1920s-1-item-2",
+        "cinema-america-1920s-1-item-5",
+        "cinema-america-1920s-1-item-6",
+        "cinema-america-1920s-1-signature-2",
+        "cinema-america-1920s-1-item-8",
+        "cinema-america-1920s-1-item-9",
+        "cinema-america-1920s-1-item-10",
+        "cinema-america-1920s-1-item-11",
+        "cinema-america-1920s-1-item-12",
+        "cinema-america-1920s-1-signature-3",
+        "cinema-america-1920s-1-item-13",
+        "cinema-america-1920s-1-item-14",
+        "cinema-america-1920s-1-item-15",
+        "cinema-america-1920s-1-item-16",
+        "cinema-america-1920s-1-item-17",
+        "cinema-america-1920s-1-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "itemIds": [
+        "cinema-america-1920s-2-item-2",
+        "cinema-america-1920s-2-item-5",
+        "cinema-america-1920s-2-item-6",
+        "cinema-america-1920s-2-signature-2",
+        "cinema-america-1920s-2-item-8",
+        "cinema-america-1920s-2-item-9",
+        "cinema-america-1920s-2-item-10",
+        "cinema-america-1920s-2-item-11",
+        "cinema-america-1920s-2-item-12",
+        "cinema-america-1920s-2-signature-3",
+        "cinema-america-1920s-2-item-13",
+        "cinema-america-1920s-2-item-14",
+        "cinema-america-1920s-2-item-15",
+        "cinema-america-1920s-2-item-16",
+        "cinema-america-1920s-2-item-17",
+        "cinema-america-1920s-2-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "itemIds": [
+        "cinema-america-1920s-3-item-2",
+        "cinema-america-1920s-3-item-5",
+        "cinema-america-1920s-3-item-6",
+        "cinema-america-1920s-3-item-8",
+        "cinema-america-1920s-3-item-9",
+        "cinema-america-1920s-3-item-10",
+        "cinema-america-1920s-3-item-11",
+        "cinema-america-1920s-3-item-12",
+        "cinema-america-1920s-3-signature-3",
+        "cinema-america-1920s-3-item-13",
+        "cinema-america-1920s-3-item-14",
+        "cinema-america-1920s-3-item-15",
+        "cinema-america-1920s-3-item-16",
+        "cinema-america-1920s-3-item-17",
+        "cinema-america-1920s-3-item-18"
+      ]
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "itemIds": [
+        "confectionery-victorian-1-item-5",
+        "confectionery-victorian-1-item-6",
+        "confectionery-victorian-1-signature-2",
+        "confectionery-victorian-1-item-7",
+        "confectionery-victorian-1-item-12",
+        "confectionery-victorian-1-signature-3",
+        "confectionery-victorian-1-item-14",
+        "confectionery-victorian-1-item-15",
+        "confectionery-victorian-1-item-18"
+      ]
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "itemIds": [
+        "confectionery-victorian-2-item-5",
+        "confectionery-victorian-2-item-6",
+        "confectionery-victorian-2-item-7",
+        "confectionery-victorian-2-item-12",
+        "confectionery-victorian-2-signature-3",
+        "confectionery-victorian-2-item-14",
+        "confectionery-victorian-2-item-15",
+        "confectionery-victorian-2-item-18"
+      ]
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "itemIds": [
+        "confectionery-victorian-3-item-5",
+        "confectionery-victorian-3-item-6",
+        "confectionery-victorian-3-item-7",
+        "confectionery-victorian-3-item-12",
+        "confectionery-victorian-3-signature-3",
+        "confectionery-victorian-3-item-14",
+        "confectionery-victorian-3-item-15",
+        "confectionery-victorian-3-item-18"
+      ]
+    },
+    {
+      "shopId": "convenience-store-1",
+      "itemIds": [
+        "convenience-store-1-item-3",
+        "convenience-store-1-item-4",
+        "convenience-store-1-item-5",
+        "convenience-store-1-review-20261001-1",
+        "convenience-store-1-item-6",
+        "convenience-store-1-item-7",
+        "convenience-store-1-item-8",
+        "convenience-store-1-item-9",
+        "convenience-store-1-item-10",
+        "convenience-store-1-item-11",
+        "convenience-store-1-item-12",
+        "convenience-store-1-item-13",
+        "convenience-store-1-item-14",
+        "convenience-store-1-item-15",
+        "convenience-store-1-curated-3",
+        "convenience-store-1-editorial-1",
+        "convenience-store-1-editorial-2",
+        "convenience-store-1-editorial-3"
+      ]
+    },
+    {
+      "shopId": "convenience-store-2",
+      "itemIds": [
+        "convenience-store-2-item-1",
+        "convenience-store-2-curated-1",
+        "convenience-store-2-item-3",
+        "convenience-store-2-curated-2",
+        "convenience-store-2-item-5",
+        "convenience-store-2-item-6",
+        "convenience-store-2-curated-4",
+        "convenience-store-2-item-8",
+        "convenience-store-2-curated-5",
+        "convenience-store-2-item-10",
+        "convenience-store-2-curated-6",
+        "convenience-store-2-item-11",
+        "convenience-store-2-curated-7",
+        "convenience-store-2-item-13",
+        "convenience-store-2-curated-8",
+        "convenience-store-2-item-15",
+        "convenience-store-2-curated-9",
+        "convenience-store-2-curated-10",
+        "convenience-store-2-editorial-1",
+        "convenience-store-2-editorial-2",
+        "convenience-store-2-editorial-3"
+      ]
+    },
+    {
+      "shopId": "convenience-store-3",
+      "itemIds": [
+        "convenience-store-3-original-2",
+        "convenience-store-3-original-3",
+        "convenience-store-3-staple-4",
+        "convenience-store-3-original-4",
+        "convenience-store-3-original-5",
+        "convenience-store-3-original-6",
+        "convenience-store-3-staple-5",
+        "convenience-store-3-staple-6",
+        "convenience-store-3-staple-7",
+        "convenience-store-3-staple-8",
+        "convenience-store-3-review-20261001-1",
+        "convenience-store-3-original-7",
+        "convenience-store-3-original-8",
+        "convenience-store-3-original-9",
+        "convenience-store-3-staple-9",
+        "convenience-store-3-staple-10",
+        "convenience-store-3-staple-11",
+        "convenience-store-3-staple-12"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "itemIds": [
+        "delicatessen-america-1920s-1-signature-1",
+        "delicatessen-america-1920s-1-item-1",
+        "delicatessen-america-1920s-1-item-5",
+        "delicatessen-america-1920s-1-item-6",
+        "delicatessen-america-1920s-1-signature-2",
+        "delicatessen-america-1920s-1-item-8",
+        "delicatessen-america-1920s-1-item-9",
+        "delicatessen-america-1920s-1-item-15",
+        "delicatessen-america-1920s-1-item-16",
+        "delicatessen-america-1920s-1-item-17",
+        "delicatessen-america-1920s-1-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "itemIds": [
+        "delicatessen-america-1920s-2-signature-1",
+        "delicatessen-america-1920s-2-item-1",
+        "delicatessen-america-1920s-2-item-5",
+        "delicatessen-america-1920s-2-item-6",
+        "delicatessen-america-1920s-2-signature-2",
+        "delicatessen-america-1920s-2-item-8",
+        "delicatessen-america-1920s-2-item-9",
+        "delicatessen-america-1920s-2-signature-3",
+        "delicatessen-america-1920s-2-item-15",
+        "delicatessen-america-1920s-2-item-16",
+        "delicatessen-america-1920s-2-item-17",
+        "delicatessen-america-1920s-2-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "itemIds": [
+        "delicatessen-america-1920s-3-signature-1",
+        "delicatessen-america-1920s-3-item-1",
+        "delicatessen-america-1920s-3-item-5",
+        "delicatessen-america-1920s-3-item-6",
+        "delicatessen-america-1920s-3-signature-2",
+        "delicatessen-america-1920s-3-item-8",
+        "delicatessen-america-1920s-3-item-9",
+        "delicatessen-america-1920s-3-signature-3",
+        "delicatessen-america-1920s-3-item-15",
+        "delicatessen-america-1920s-3-item-16",
+        "delicatessen-america-1920s-3-item-17",
+        "delicatessen-america-1920s-3-item-18"
+      ]
+    },
+    {
+      "shopId": "family-restaurant-heisei-1",
+      "itemIds": [
+        "family-restaurant-heisei-1-signature-1",
+        "family-restaurant-heisei-1-item-1",
+        "family-restaurant-heisei-1-item-2",
+        "family-restaurant-heisei-1-item-3",
+        "family-restaurant-heisei-1-item-4",
+        "family-restaurant-heisei-1-item-6",
+        "family-restaurant-heisei-1-signature-2",
+        "family-restaurant-heisei-1-item-7",
+        "family-restaurant-heisei-1-item-8",
+        "family-restaurant-heisei-1-item-9",
+        "family-restaurant-heisei-1-item-10",
+        "family-restaurant-heisei-1-item-11",
+        "family-restaurant-heisei-1-item-12",
+        "family-restaurant-heisei-1-signature-3",
+        "family-restaurant-heisei-1-item-13",
+        "family-restaurant-heisei-1-item-14",
+        "family-restaurant-heisei-1-item-15",
+        "family-restaurant-heisei-1-item-16",
+        "family-restaurant-heisei-1-item-18"
+      ]
+    },
+    {
+      "shopId": "family-restaurant-heisei-2",
+      "itemIds": [
+        "family-restaurant-heisei-2-signature-1",
+        "family-restaurant-heisei-2-item-1",
+        "family-restaurant-heisei-2-item-2",
+        "family-restaurant-heisei-2-item-3",
+        "family-restaurant-heisei-2-item-4",
+        "family-restaurant-heisei-2-item-6",
+        "family-restaurant-heisei-2-signature-2",
+        "family-restaurant-heisei-2-item-7",
+        "family-restaurant-heisei-2-item-8",
+        "family-restaurant-heisei-2-item-9",
+        "family-restaurant-heisei-2-item-10",
+        "family-restaurant-heisei-2-item-11",
+        "family-restaurant-heisei-2-item-12",
+        "family-restaurant-heisei-2-signature-3",
+        "family-restaurant-heisei-2-item-13",
+        "family-restaurant-heisei-2-item-14",
+        "family-restaurant-heisei-2-item-15",
+        "family-restaurant-heisei-2-item-16",
+        "family-restaurant-heisei-2-item-18"
+      ]
+    },
+    {
+      "shopId": "family-restaurant-heisei-3",
+      "itemIds": [
+        "family-restaurant-heisei-3-signature-1",
+        "family-restaurant-heisei-3-item-1",
+        "family-restaurant-heisei-3-item-2",
+        "family-restaurant-heisei-3-item-3",
+        "family-restaurant-heisei-3-item-4",
+        "family-restaurant-heisei-3-item-6",
+        "family-restaurant-heisei-3-signature-2",
+        "family-restaurant-heisei-3-item-7",
+        "family-restaurant-heisei-3-item-8",
+        "family-restaurant-heisei-3-item-9",
+        "family-restaurant-heisei-3-item-10",
+        "family-restaurant-heisei-3-item-11",
+        "family-restaurant-heisei-3-item-12",
+        "family-restaurant-heisei-3-signature-3",
+        "family-restaurant-heisei-3-item-13",
+        "family-restaurant-heisei-3-item-14",
+        "family-restaurant-heisei-3-item-15",
+        "family-restaurant-heisei-3-item-16",
+        "family-restaurant-heisei-3-item-18"
+      ]
+    },
+    {
+      "shopId": "izakaya-showa-1",
+      "itemIds": [
+        "izakaya-showa-1-signature-1",
+        "izakaya-showa-1-item-1",
+        "izakaya-showa-1-item-2",
+        "izakaya-showa-1-item-3",
+        "izakaya-showa-1-item-4",
+        "izakaya-showa-1-item-5",
+        "izakaya-showa-1-item-6",
+        "izakaya-showa-1-signature-2",
+        "izakaya-showa-1-item-7",
+        "izakaya-showa-1-item-8",
+        "izakaya-showa-1-item-9",
+        "izakaya-showa-1-item-10",
+        "izakaya-showa-1-item-11",
+        "izakaya-showa-1-item-12",
+        "izakaya-showa-1-signature-3",
+        "izakaya-showa-1-item-14",
+        "izakaya-showa-1-item-15",
+        "izakaya-showa-1-item-16",
+        "izakaya-showa-1-item-17",
+        "izakaya-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "izakaya-showa-2",
+      "itemIds": [
+        "izakaya-showa-2-signature-1",
+        "izakaya-showa-2-item-1",
+        "izakaya-showa-2-item-2",
+        "izakaya-showa-2-item-3",
+        "izakaya-showa-2-item-4",
+        "izakaya-showa-2-item-5",
+        "izakaya-showa-2-item-6",
+        "izakaya-showa-2-signature-2",
+        "izakaya-showa-2-item-7",
+        "izakaya-showa-2-item-8",
+        "izakaya-showa-2-item-9",
+        "izakaya-showa-2-item-10",
+        "izakaya-showa-2-item-11",
+        "izakaya-showa-2-item-12",
+        "izakaya-showa-2-signature-3",
+        "izakaya-showa-2-item-14",
+        "izakaya-showa-2-item-15",
+        "izakaya-showa-2-item-16",
+        "izakaya-showa-2-item-17",
+        "izakaya-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "izakaya-showa-3",
+      "itemIds": [
+        "izakaya-showa-3-signature-1",
+        "izakaya-showa-3-item-1",
+        "izakaya-showa-3-item-2",
+        "izakaya-showa-3-item-3",
+        "izakaya-showa-3-item-4",
+        "izakaya-showa-3-item-5",
+        "izakaya-showa-3-item-6",
+        "izakaya-showa-3-signature-2",
+        "izakaya-showa-3-item-7",
+        "izakaya-showa-3-item-8",
+        "izakaya-showa-3-item-9",
+        "izakaya-showa-3-item-10",
+        "izakaya-showa-3-item-11",
+        "izakaya-showa-3-item-12",
+        "izakaya-showa-3-signature-3",
+        "izakaya-showa-3-item-14",
+        "izakaya-showa-3-item-15",
+        "izakaya-showa-3-item-16",
+        "izakaya-showa-3-item-17",
+        "izakaya-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "karaoke-1",
+      "itemIds": [
+        "karaoke-1-item-6",
+        "karaoke-1-item-7",
+        "karaoke-1-item-8",
+        "karaoke-1-item-9",
+        "karaoke-1-item-10",
+        "karaoke-1-curated-2",
+        "karaoke-1-item-11",
+        "karaoke-1-item-12",
+        "karaoke-1-item-13",
+        "karaoke-1-item-14",
+        "karaoke-1-item-15",
+        "karaoke-1-curated-3",
+        "karaoke-1-editorial-1",
+        "karaoke-1-editorial-2"
+      ]
+    },
+    {
+      "shopId": "karaoke-2",
+      "itemIds": [
+        "karaoke-2-item-6",
+        "karaoke-2-curated-4",
+        "karaoke-2-item-8",
+        "karaoke-2-curated-5",
+        "karaoke-2-item-10",
+        "karaoke-2-curated-6",
+        "karaoke-2-item-11",
+        "karaoke-2-curated-7",
+        "karaoke-2-item-13",
+        "karaoke-2-curated-8",
+        "karaoke-2-item-15",
+        "karaoke-2-curated-9",
+        "karaoke-2-curated-10",
+        "karaoke-2-editorial-1",
+        "karaoke-2-editorial-2",
+        "karaoke-2-editorial-3"
+      ]
+    },
+    {
+      "shopId": "karaoke-3",
+      "itemIds": [
+        "karaoke-3-original-4",
+        "karaoke-3-original-5",
+        "karaoke-3-original-6",
+        "karaoke-3-staple-5",
+        "karaoke-3-staple-6",
+        "karaoke-3-staple-7",
+        "karaoke-3-staple-8",
+        "karaoke-3-original-7",
+        "karaoke-3-original-8",
+        "karaoke-3-original-9",
+        "karaoke-3-staple-9",
+        "karaoke-3-staple-10",
+        "karaoke-3-staple-11",
+        "karaoke-3-staple-12"
+      ]
+    },
+    {
+      "shopId": "karaoke-heisei-1",
+      "itemIds": [
+        "karaoke-heisei-1-signature-1",
+        "karaoke-heisei-1-item-1",
+        "karaoke-heisei-1-item-2",
+        "karaoke-heisei-1-item-3",
+        "karaoke-heisei-1-item-4",
+        "karaoke-heisei-1-item-5",
+        "karaoke-heisei-1-item-6",
+        "karaoke-heisei-1-signature-2",
+        "karaoke-heisei-1-item-7",
+        "karaoke-heisei-1-item-8",
+        "karaoke-heisei-1-item-9",
+        "karaoke-heisei-1-item-10",
+        "karaoke-heisei-1-item-11",
+        "karaoke-heisei-1-item-12",
+        "karaoke-heisei-1-signature-3",
+        "karaoke-heisei-1-item-13",
+        "karaoke-heisei-1-item-15",
+        "karaoke-heisei-1-item-16",
+        "karaoke-heisei-1-item-17",
+        "karaoke-heisei-1-item-18"
+      ]
+    },
+    {
+      "shopId": "karaoke-heisei-2",
+      "itemIds": [
+        "karaoke-heisei-2-signature-1",
+        "karaoke-heisei-2-item-1",
+        "karaoke-heisei-2-item-2",
+        "karaoke-heisei-2-item-3",
+        "karaoke-heisei-2-item-4",
+        "karaoke-heisei-2-item-5",
+        "karaoke-heisei-2-item-6",
+        "karaoke-heisei-2-signature-2",
+        "karaoke-heisei-2-item-7",
+        "karaoke-heisei-2-item-8",
+        "karaoke-heisei-2-item-9",
+        "karaoke-heisei-2-item-10",
+        "karaoke-heisei-2-item-11",
+        "karaoke-heisei-2-item-12",
+        "karaoke-heisei-2-signature-3",
+        "karaoke-heisei-2-item-13",
+        "karaoke-heisei-2-item-15",
+        "karaoke-heisei-2-item-16",
+        "karaoke-heisei-2-item-17",
+        "karaoke-heisei-2-item-18"
+      ]
+    },
+    {
+      "shopId": "karaoke-heisei-3",
+      "itemIds": [
+        "karaoke-heisei-3-signature-1",
+        "karaoke-heisei-3-item-1",
+        "karaoke-heisei-3-item-2",
+        "karaoke-heisei-3-item-3",
+        "karaoke-heisei-3-item-4",
+        "karaoke-heisei-3-item-5",
+        "karaoke-heisei-3-item-6",
+        "karaoke-heisei-3-signature-2",
+        "karaoke-heisei-3-item-7",
+        "karaoke-heisei-3-item-8",
+        "karaoke-heisei-3-item-9",
+        "karaoke-heisei-3-item-10",
+        "karaoke-heisei-3-item-11",
+        "karaoke-heisei-3-item-12",
+        "karaoke-heisei-3-signature-3",
+        "karaoke-heisei-3-item-13",
+        "karaoke-heisei-3-item-15",
+        "karaoke-heisei-3-item-16",
+        "karaoke-heisei-3-item-17",
+        "karaoke-heisei-3-item-18"
+      ]
+    },
+    {
+      "shopId": "kissaten-showa-1",
+      "itemIds": [
+        "kissaten-showa-1-signature-1",
+        "kissaten-showa-1-item-2",
+        "kissaten-showa-1-item-3",
+        "kissaten-showa-1-item-4",
+        "kissaten-showa-1-item-5",
+        "kissaten-showa-1-item-6",
+        "kissaten-showa-1-signature-2",
+        "kissaten-showa-1-item-7",
+        "kissaten-showa-1-item-8",
+        "kissaten-showa-1-item-9",
+        "kissaten-showa-1-item-10",
+        "kissaten-showa-1-item-11",
+        "kissaten-showa-1-item-12",
+        "kissaten-showa-1-signature-3",
+        "kissaten-showa-1-item-13",
+        "kissaten-showa-1-item-14",
+        "kissaten-showa-1-item-15",
+        "kissaten-showa-1-item-16",
+        "kissaten-showa-1-item-17",
+        "kissaten-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "kissaten-showa-2",
+      "itemIds": [
+        "kissaten-showa-2-signature-1",
+        "kissaten-showa-2-item-2",
+        "kissaten-showa-2-item-3",
+        "kissaten-showa-2-item-4",
+        "kissaten-showa-2-item-5",
+        "kissaten-showa-2-item-6",
+        "kissaten-showa-2-signature-2",
+        "kissaten-showa-2-item-7",
+        "kissaten-showa-2-item-8",
+        "kissaten-showa-2-item-9",
+        "kissaten-showa-2-item-10",
+        "kissaten-showa-2-item-11",
+        "kissaten-showa-2-item-12",
+        "kissaten-showa-2-signature-3",
+        "kissaten-showa-2-item-13",
+        "kissaten-showa-2-item-14",
+        "kissaten-showa-2-item-15",
+        "kissaten-showa-2-item-16",
+        "kissaten-showa-2-item-17",
+        "kissaten-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "kissaten-showa-3",
+      "itemIds": [
+        "kissaten-showa-3-signature-1",
+        "kissaten-showa-3-item-2",
+        "kissaten-showa-3-item-3",
+        "kissaten-showa-3-item-4",
+        "kissaten-showa-3-item-5",
+        "kissaten-showa-3-item-6",
+        "kissaten-showa-3-signature-2",
+        "kissaten-showa-3-item-7",
+        "kissaten-showa-3-item-8",
+        "kissaten-showa-3-item-9",
+        "kissaten-showa-3-item-10",
+        "kissaten-showa-3-item-11",
+        "kissaten-showa-3-item-12",
+        "kissaten-showa-3-signature-3",
+        "kissaten-showa-3-item-13",
+        "kissaten-showa-3-item-14",
+        "kissaten-showa-3-item-15",
+        "kissaten-showa-3-item-16",
+        "kissaten-showa-3-item-17",
+        "kissaten-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "net-cafe-1",
+      "itemIds": [
+        "net-cafe-1-item-6",
+        "net-cafe-1-item-7",
+        "net-cafe-1-item-8",
+        "net-cafe-1-item-9",
+        "net-cafe-1-item-10",
+        "net-cafe-1-curated-2",
+        "net-cafe-1-item-11",
+        "net-cafe-1-item-12",
+        "net-cafe-1-item-13",
+        "net-cafe-1-item-14",
+        "net-cafe-1-item-15",
+        "net-cafe-1-curated-3",
+        "net-cafe-1-editorial-1",
+        "net-cafe-1-editorial-2"
+      ]
+    },
+    {
+      "shopId": "net-cafe-2",
+      "itemIds": [
+        "net-cafe-2-item-6",
+        "net-cafe-2-curated-4",
+        "net-cafe-2-item-8",
+        "net-cafe-2-curated-5",
+        "net-cafe-2-item-10",
+        "net-cafe-2-curated-6",
+        "net-cafe-2-item-11",
+        "net-cafe-2-curated-7",
+        "net-cafe-2-item-13",
+        "net-cafe-2-curated-8",
+        "net-cafe-2-item-15",
+        "net-cafe-2-curated-9",
+        "net-cafe-2-editorial-1",
+        "net-cafe-2-editorial-2",
+        "net-cafe-2-editorial-3"
+      ]
+    },
+    {
+      "shopId": "net-cafe-3",
+      "itemIds": [
+        "net-cafe-3-original-4",
+        "net-cafe-3-original-5",
+        "net-cafe-3-original-6",
+        "net-cafe-3-staple-5",
+        "net-cafe-3-staple-6",
+        "net-cafe-3-staple-7",
+        "net-cafe-3-staple-8",
+        "net-cafe-3-original-7",
+        "net-cafe-3-original-8",
+        "net-cafe-3-original-9",
+        "net-cafe-3-staple-9",
+        "net-cafe-3-staple-10",
+        "net-cafe-3-staple-11",
+        "net-cafe-3-staple-12"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "itemIds": [
+        "ramen-heisei-1-signature-1",
+        "ramen-heisei-1-item-2",
+        "ramen-heisei-1-item-3",
+        "ramen-heisei-1-item-5",
+        "ramen-heisei-1-item-6",
+        "ramen-heisei-1-signature-2",
+        "ramen-heisei-1-item-8",
+        "ramen-heisei-1-item-9",
+        "ramen-heisei-1-item-10",
+        "ramen-heisei-1-item-11",
+        "ramen-heisei-1-item-12",
+        "ramen-heisei-1-signature-3",
+        "ramen-heisei-1-item-13",
+        "ramen-heisei-1-item-14",
+        "ramen-heisei-1-item-15",
+        "ramen-heisei-1-item-17",
+        "ramen-heisei-1-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "itemIds": [
+        "ramen-heisei-2-signature-1",
+        "ramen-heisei-2-item-2",
+        "ramen-heisei-2-item-3",
+        "ramen-heisei-2-item-5",
+        "ramen-heisei-2-item-6",
+        "ramen-heisei-2-signature-2",
+        "ramen-heisei-2-item-8",
+        "ramen-heisei-2-item-9",
+        "ramen-heisei-2-item-10",
+        "ramen-heisei-2-item-11",
+        "ramen-heisei-2-item-12",
+        "ramen-heisei-2-signature-3",
+        "ramen-heisei-2-item-13",
+        "ramen-heisei-2-item-14",
+        "ramen-heisei-2-item-15",
+        "ramen-heisei-2-item-17",
+        "ramen-heisei-2-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "itemIds": [
+        "ramen-heisei-3-signature-1",
+        "ramen-heisei-3-item-2",
+        "ramen-heisei-3-item-3",
+        "ramen-heisei-3-item-5",
+        "ramen-heisei-3-item-6",
+        "ramen-heisei-3-signature-2",
+        "ramen-heisei-3-item-8",
+        "ramen-heisei-3-item-9",
+        "ramen-heisei-3-item-10",
+        "ramen-heisei-3-item-11",
+        "ramen-heisei-3-item-12",
+        "ramen-heisei-3-signature-3",
+        "ramen-heisei-3-item-13",
+        "ramen-heisei-3-item-14",
+        "ramen-heisei-3-item-15",
+        "ramen-heisei-3-item-17",
+        "ramen-heisei-3-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "itemIds": [
+        "ramen-showa-1-signature-1",
+        "ramen-showa-1-item-2",
+        "ramen-showa-1-item-3",
+        "ramen-showa-1-item-4",
+        "ramen-showa-1-item-5",
+        "ramen-showa-1-item-6",
+        "ramen-showa-1-signature-2",
+        "ramen-showa-1-item-7",
+        "ramen-showa-1-item-8",
+        "ramen-showa-1-item-9",
+        "ramen-showa-1-item-10",
+        "ramen-showa-1-item-11",
+        "ramen-showa-1-item-12",
+        "ramen-showa-1-signature-3",
+        "ramen-showa-1-item-13",
+        "ramen-showa-1-item-14",
+        "ramen-showa-1-item-15",
+        "ramen-showa-1-item-17",
+        "ramen-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "itemIds": [
+        "ramen-showa-2-signature-1",
+        "ramen-showa-2-item-2",
+        "ramen-showa-2-item-3",
+        "ramen-showa-2-item-4",
+        "ramen-showa-2-item-5",
+        "ramen-showa-2-item-6",
+        "ramen-showa-2-signature-2",
+        "ramen-showa-2-item-7",
+        "ramen-showa-2-item-8",
+        "ramen-showa-2-item-9",
+        "ramen-showa-2-item-10",
+        "ramen-showa-2-item-11",
+        "ramen-showa-2-item-12",
+        "ramen-showa-2-signature-3",
+        "ramen-showa-2-item-13",
+        "ramen-showa-2-item-14",
+        "ramen-showa-2-item-15",
+        "ramen-showa-2-item-17",
+        "ramen-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "itemIds": [
+        "ramen-showa-3-signature-1",
+        "ramen-showa-3-item-2",
+        "ramen-showa-3-item-3",
+        "ramen-showa-3-item-4",
+        "ramen-showa-3-item-5",
+        "ramen-showa-3-item-6",
+        "ramen-showa-3-signature-2",
+        "ramen-showa-3-item-7",
+        "ramen-showa-3-item-8",
+        "ramen-showa-3-item-9",
+        "ramen-showa-3-item-10",
+        "ramen-showa-3-item-11",
+        "ramen-showa-3-item-12",
+        "ramen-showa-3-signature-3",
+        "ramen-showa-3-item-13",
+        "ramen-showa-3-item-14",
+        "ramen-showa-3-item-15",
+        "ramen-showa-3-item-17",
+        "ramen-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "soba-showa-1",
+      "itemIds": [
+        "soba-showa-1-signature-1",
+        "soba-showa-1-item-1",
+        "soba-showa-1-item-2",
+        "soba-showa-1-item-3",
+        "soba-showa-1-item-4",
+        "soba-showa-1-item-5",
+        "soba-showa-1-item-6",
+        "soba-showa-1-signature-2",
+        "soba-showa-1-item-8",
+        "soba-showa-1-item-9",
+        "soba-showa-1-item-10",
+        "soba-showa-1-item-11",
+        "soba-showa-1-item-12",
+        "soba-showa-1-signature-3",
+        "soba-showa-1-item-13",
+        "soba-showa-1-item-14",
+        "soba-showa-1-item-15",
+        "soba-showa-1-item-16",
+        "soba-showa-1-item-17",
+        "soba-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "soba-showa-2",
+      "itemIds": [
+        "soba-showa-2-signature-1",
+        "soba-showa-2-item-1",
+        "soba-showa-2-item-2",
+        "soba-showa-2-item-3",
+        "soba-showa-2-item-4",
+        "soba-showa-2-item-5",
+        "soba-showa-2-item-6",
+        "soba-showa-2-signature-2",
+        "soba-showa-2-item-8",
+        "soba-showa-2-item-9",
+        "soba-showa-2-item-10",
+        "soba-showa-2-item-11",
+        "soba-showa-2-item-12",
+        "soba-showa-2-signature-3",
+        "soba-showa-2-item-13",
+        "soba-showa-2-item-14",
+        "soba-showa-2-item-15",
+        "soba-showa-2-item-16",
+        "soba-showa-2-item-17",
+        "soba-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "soba-showa-3",
+      "itemIds": [
+        "soba-showa-3-signature-1",
+        "soba-showa-3-item-1",
+        "soba-showa-3-item-2",
+        "soba-showa-3-item-3",
+        "soba-showa-3-item-4",
+        "soba-showa-3-item-5",
+        "soba-showa-3-item-6",
+        "soba-showa-3-signature-2",
+        "soba-showa-3-item-8",
+        "soba-showa-3-item-9",
+        "soba-showa-3-item-10",
+        "soba-showa-3-item-11",
+        "soba-showa-3-item-12",
+        "soba-showa-3-signature-3",
+        "soba-showa-3-item-13",
+        "soba-showa-3-item-14",
+        "soba-showa-3-item-15",
+        "soba-showa-3-item-16",
+        "soba-showa-3-item-17",
+        "soba-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "stationery-victorian-1",
+      "itemIds": [
+        "stationery-victorian-1-signature-1",
+        "stationery-victorian-1-item-9",
+        "stationery-victorian-1-item-10",
+        "stationery-victorian-1-item-11",
+        "stationery-victorian-1-item-12",
+        "stationery-victorian-1-signature-3",
+        "stationery-victorian-1-item-14",
+        "stationery-victorian-1-item-15",
+        "stationery-victorian-1-item-16",
+        "stationery-victorian-1-item-17",
+        "stationery-victorian-1-item-18"
+      ]
+    },
+    {
+      "shopId": "stationery-victorian-2",
+      "itemIds": [
+        "stationery-victorian-2-signature-2",
+        "stationery-victorian-2-item-9",
+        "stationery-victorian-2-item-10",
+        "stationery-victorian-2-item-11",
+        "stationery-victorian-2-item-12",
+        "stationery-victorian-2-signature-3",
+        "stationery-victorian-2-item-14",
+        "stationery-victorian-2-item-15",
+        "stationery-victorian-2-item-16",
+        "stationery-victorian-2-item-17",
+        "stationery-victorian-2-item-18"
+      ]
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "itemIds": [
+        "stationery-victorian-3-signature-2",
+        "stationery-victorian-3-item-9",
+        "stationery-victorian-3-item-10",
+        "stationery-victorian-3-item-11",
+        "stationery-victorian-3-item-12",
+        "stationery-victorian-3-item-14",
+        "stationery-victorian-3-item-15",
+        "stationery-victorian-3-item-16",
+        "stationery-victorian-3-item-17",
+        "stationery-victorian-3-item-18"
+      ]
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "itemIds": [
+        "student-cafeteria-1-item-4",
+        "student-cafeteria-1-item-5",
+        "student-cafeteria-1-curated-1",
+        "student-cafeteria-1-item-8",
+        "student-cafeteria-1-item-9",
+        "student-cafeteria-1-item-10",
+        "student-cafeteria-1-curated-2",
+        "student-cafeteria-1-item-11",
+        "student-cafeteria-1-item-12",
+        "student-cafeteria-1-item-13",
+        "student-cafeteria-1-item-14",
+        "student-cafeteria-1-curated-3",
+        "student-cafeteria-1-editorial-1",
+        "student-cafeteria-1-editorial-3"
+      ]
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "itemIds": [
+        "student-cafeteria-2-curated-2",
+        "student-cafeteria-2-item-5",
+        "student-cafeteria-2-curated-3",
+        "student-cafeteria-2-curated-4",
+        "student-cafeteria-2-item-8",
+        "student-cafeteria-2-curated-5",
+        "student-cafeteria-2-item-10",
+        "student-cafeteria-2-curated-6",
+        "student-cafeteria-2-item-11",
+        "student-cafeteria-2-curated-7",
+        "student-cafeteria-2-item-13",
+        "student-cafeteria-2-curated-8",
+        "student-cafeteria-2-curated-9",
+        "student-cafeteria-2-editorial-1",
+        "student-cafeteria-2-editorial-2",
+        "student-cafeteria-2-editorial-3"
+      ]
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "itemIds": [
+        "student-cafeteria-3-original-1",
+        "student-cafeteria-3-staple-2",
+        "student-cafeteria-3-staple-4",
+        "student-cafeteria-3-original-4",
+        "student-cafeteria-3-original-5",
+        "student-cafeteria-3-original-6",
+        "student-cafeteria-3-staple-6",
+        "student-cafeteria-3-staple-8",
+        "student-cafeteria-3-original-7",
+        "student-cafeteria-3-original-8",
+        "student-cafeteria-3-original-9",
+        "student-cafeteria-3-staple-9",
+        "student-cafeteria-3-staple-10",
+        "student-cafeteria-3-staple-11"
+      ]
+    },
+    {
+      "shopId": "supermarket-1",
+      "itemIds": [
+        "supermarket-1-item-1",
+        "supermarket-1-item-3",
+        "supermarket-1-item-5",
+        "supermarket-1-review-20261201-1",
+        "supermarket-1-item-6",
+        "supermarket-1-item-7",
+        "supermarket-1-item-8",
+        "supermarket-1-item-9",
+        "supermarket-1-item-10",
+        "supermarket-1-curated-2",
+        "supermarket-1-item-11",
+        "supermarket-1-item-12",
+        "supermarket-1-item-13",
+        "supermarket-1-item-14",
+        "supermarket-1-item-15",
+        "supermarket-1-curated-3",
+        "supermarket-1-editorial-1",
+        "supermarket-1-editorial-2",
+        "supermarket-1-editorial-3"
+      ]
+    },
+    {
+      "shopId": "supermarket-2",
+      "itemIds": [
+        "supermarket-2-item-1",
+        "supermarket-2-curated-1",
+        "supermarket-2-item-3",
+        "supermarket-2-item-5",
+        "supermarket-2-curated-3",
+        "supermarket-2-item-6",
+        "supermarket-2-curated-4",
+        "supermarket-2-item-8",
+        "supermarket-2-curated-5",
+        "supermarket-2-item-10",
+        "supermarket-2-curated-6",
+        "supermarket-2-item-11",
+        "supermarket-2-curated-7",
+        "supermarket-2-item-13",
+        "supermarket-2-curated-8",
+        "supermarket-2-item-15",
+        "supermarket-2-curated-9",
+        "supermarket-2-editorial-1",
+        "supermarket-2-editorial-2",
+        "supermarket-2-editorial-3"
+      ]
+    },
+    {
+      "shopId": "supermarket-3",
+      "itemIds": [
+        "supermarket-3-original-1",
+        "supermarket-3-original-3",
+        "supermarket-3-staple-1",
+        "supermarket-3-staple-2",
+        "supermarket-3-staple-4",
+        "supermarket-3-original-4",
+        "supermarket-3-original-5",
+        "supermarket-3-original-6",
+        "supermarket-3-staple-5",
+        "supermarket-3-staple-6",
+        "supermarket-3-staple-7",
+        "supermarket-3-staple-8",
+        "supermarket-3-original-7",
+        "supermarket-3-original-8",
+        "supermarket-3-original-9",
+        "supermarket-3-staple-9",
+        "supermarket-3-staple-10",
+        "supermarket-3-staple-11",
+        "supermarket-3-staple-12"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemIds": [
+        "teishoku-showa-1-review-20260914-1",
+        "teishoku-showa-1-signature-2",
+        "teishoku-showa-1-item-7",
+        "teishoku-showa-1-item-8",
+        "teishoku-showa-1-item-9",
+        "teishoku-showa-1-item-11",
+        "teishoku-showa-1-item-12",
+        "teishoku-showa-1-signature-3",
+        "teishoku-showa-1-item-14",
+        "teishoku-showa-1-item-15",
+        "teishoku-showa-1-item-16",
+        "teishoku-showa-1-item-17",
+        "teishoku-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemIds": [
+        "teishoku-showa-2-signature-2",
+        "teishoku-showa-2-item-7",
+        "teishoku-showa-2-item-8",
+        "teishoku-showa-2-item-9",
+        "teishoku-showa-2-item-11",
+        "teishoku-showa-2-item-12",
+        "teishoku-showa-2-review-20260914-1",
+        "teishoku-showa-2-signature-3",
+        "teishoku-showa-2-item-14",
+        "teishoku-showa-2-item-15",
+        "teishoku-showa-2-item-16",
+        "teishoku-showa-2-item-17",
+        "teishoku-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemIds": [
+        "teishoku-showa-3-review-20260914-1",
+        "teishoku-showa-3-signature-2",
+        "teishoku-showa-3-item-7",
+        "teishoku-showa-3-item-8",
+        "teishoku-showa-3-item-9",
+        "teishoku-showa-3-item-11",
+        "teishoku-showa-3-item-12",
+        "teishoku-showa-3-signature-3",
+        "teishoku-showa-3-item-14",
+        "teishoku-showa-3-item-15",
+        "teishoku-showa-3-item-16",
+        "teishoku-showa-3-item-17",
+        "teishoku-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "unagi-showa-1",
+      "itemIds": [
+        "unagi-showa-1-signature-1",
+        "unagi-showa-1-item-1",
+        "unagi-showa-1-item-2",
+        "unagi-showa-1-item-3",
+        "unagi-showa-1-item-4",
+        "unagi-showa-1-item-5",
+        "unagi-showa-1-item-6",
+        "unagi-showa-1-signature-2",
+        "unagi-showa-1-item-7",
+        "unagi-showa-1-item-8",
+        "unagi-showa-1-item-9",
+        "unagi-showa-1-item-10",
+        "unagi-showa-1-item-11",
+        "unagi-showa-1-item-12",
+        "unagi-showa-1-item-13",
+        "unagi-showa-1-item-14",
+        "unagi-showa-1-item-15",
+        "unagi-showa-1-item-16",
+        "unagi-showa-1-item-17",
+        "unagi-showa-1-item-18"
+      ]
+    }
+  ],
+  "nextTargets": [
+    "英国の1890年の菓子店、文具店の数量付き小売広告",
+    "米国の1926年の映画館売店の料金表と重量売りの惣菜広告",
+    "当時の店内メニューで量を併記した日本の飲食店の例",
+    "容量、産地、販売条件が一致する小容量パックと学食の麺量"
+  ],
+  "changes": [
+    {
+      "shopId": "convenience-store-1",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-1-item-1",
+      "before": {
+        "description": "塩鮭のほぐし身を包んだ定番おにぎり。"
+      },
+      "after": {
+        "description": "塩鮭のほぐし身を包んだ定番おにぎり。ご飯は一個あたり約100g。"
+      }
+    },
+    {
+      "shopId": "convenience-store-1",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-1-item-2",
+      "before": {
+        "description": "ツナとマヨネーズのまろやかな具。"
+      },
+      "after": {
+        "description": "ツナとマヨネーズのまろやかな具。ご飯は一個あたり約100g。"
+      }
+    },
+    {
+      "shopId": "convenience-store-1",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-1-curated-1",
+      "before": {
+        "description": "甘辛い昆布を包んだ手軽な一個。"
+      },
+      "after": {
+        "description": "甘辛い昆布を包んだ手軽な一個。ご飯は一個あたり約100g。"
+      }
+    },
+    {
+      "shopId": "convenience-store-2",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-2-curated-3",
+      "before": {
+        "description": "高菜と明太風の具材を包んだ一個。"
+      },
+      "after": {
+        "description": "高菜と明太風の具材を包んだ一個。ご飯は一個あたり約100g。"
+      }
+    },
+    {
+      "shopId": "convenience-store-3",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-3-original-1",
+      "before": {
+        "description": "鮭と刻んだ野沢菜を合わせたおにぎり。"
+      },
+      "after": {
+        "description": "鮭と刻んだ野沢菜を合わせたおにぎり。ご飯は一個あたり約100g。"
+      }
+    },
+    {
+      "shopId": "convenience-store-3",
+      "basis": "reference",
+      "reason": "駅前店の通常価格を見直した。鮭は胡麻さけと熟成紅鮭の間で、野沢菜入り198円より安く設定。ツナマヨは171円に近づけた。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-3-staple-1",
+      "before": {
+        "description": "塩鮭のほぐし身を包んだ定番おにぎり。",
+        "price": 168
+      },
+      "after": {
+        "description": "塩鮭のほぐし身を包んだ定番おにぎり。ご飯は一個あたり約100g。",
+        "price": 188
+      }
+    },
+    {
+      "shopId": "convenience-store-3",
+      "basis": "reference",
+      "reason": "同系統の具材の一包装と比較。手頃な店の価格や具材による差を保つ。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-3-staple-2",
+      "before": {
+        "description": "高菜と明太風の具材を包んだ一個。"
+      },
+      "after": {
+        "description": "高菜と明太風の具材を包んだ一個。ご飯は一個あたり約100g。"
+      }
+    },
+    {
+      "shopId": "convenience-store-3",
+      "basis": "reference",
+      "reason": "駅前店の通常価格を見直した。鮭は胡麻さけと熟成紅鮭の間で、野沢菜入り198円より安く設定。ツナマヨは171円に近づけた。ご飯の重さは同カテゴリの既存品に合わせた。",
+      "sources": [
+        "musubi",
+        "portions"
+      ],
+      "itemId": "convenience-store-3-staple-3",
+      "before": {
+        "description": "ツナとマヨネーズのまろやかな具。",
+        "price": 158
+      },
+      "after": {
+        "description": "ツナとマヨネーズのまろやかな具。ご飯は一個あたり約100g。",
+        "price": 168
+      }
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "reference",
+      "reason": "560円などの例と比較し、低価格の学食として480円を維持。ご飯は普通盛の提供例を参考に設定。",
+      "sources": [
+        "keiwa",
+        "nichidai",
+        "aut"
+      ],
+      "itemId": "student-cafeteria-1-item-1",
+      "before": {
+        "description": "主菜と小鉢、ご飯、味噌汁。"
+      },
+      "after": {
+        "description": "日替わりの主菜と小鉢、ご飯200g、味噌汁。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "reference",
+      "reason": "4個の提供例と普通盛200gの例は別の大学。両方を参考に架空店の一食分を明記。価格は大学ごとの違いを考慮して維持。",
+      "sources": [
+        "nichidai",
+        "aut"
+      ],
+      "itemId": "student-cafeteria-1-item-2",
+      "before": {
+        "description": "鶏唐揚げとたっぷりキャベツ。"
+      },
+      "after": {
+        "description": "鶏の唐揚げ四個にキャベツを添え、ご飯200gを付ける。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-1",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemId": "student-cafeteria-1-editorial-2",
+      "before": {
+        "description": "豆腐入りの主菜に大根おろし、ご飯と味噌汁。"
+      },
+      "after": {
+        "description": "豆腐入りの主菜に大根おろし、ご飯200gと味噌汁。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemId": "student-cafeteria-2-item-1",
+      "before": {
+        "description": "鯖の味噌煮とご飯、小鉢。"
+      },
+      "after": {
+        "description": "鯖の味噌煮とご飯200g、小鉢。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-2",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemId": "student-cafeteria-2-curated-1",
+      "before": {
+        "description": "塩麹に漬けた鶏肉と蒸し野菜。"
+      },
+      "after": {
+        "description": "塩麹に漬けた鶏肉と蒸し野菜。ご飯200g付き。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemId": "student-cafeteria-3-original-2",
+      "before": {
+        "description": "魚の揚げ物に野菜の甘酢あんをかける。"
+      },
+      "after": {
+        "description": "魚の揚げ物に野菜の甘酢あんをかける。ご飯200g付き。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "portion",
+      "reason": "学食の普通盛の例を参考に、ご飯の量を同じ200gに設定。主菜の量や価格は未照合。",
+      "sources": [
+        "aut"
+      ],
+      "itemId": "student-cafeteria-3-original-3",
+      "before": {
+        "description": "厚揚げと豚肉を炒めた主菜にご飯と汁物。"
+      },
+      "after": {
+        "description": "厚揚げと豚肉を炒めた主菜にご飯200gと汁物。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "reference",
+      "reason": "560円などの例と比較し、低価格の学食として480円を維持。ご飯は普通盛の提供例を参考に設定。",
+      "sources": [
+        "keiwa",
+        "nichidai",
+        "aut"
+      ],
+      "itemId": "student-cafeteria-3-staple-1",
+      "before": {
+        "description": "主菜と小鉢、ご飯、味噌汁。"
+      },
+      "after": {
+        "description": "日替わりの主菜と小鉢、ご飯200g、味噌汁。"
+      }
+    },
+    {
+      "shopId": "student-cafeteria-3",
+      "basis": "reference",
+      "reason": "4個の提供例と普通盛200gの例は別の大学。両方を参考に架空店の一食分を明記。価格は大学ごとの違いを考慮して維持。",
+      "sources": [
+        "nichidai",
+        "aut"
+      ],
+      "itemId": "student-cafeteria-3-staple-3",
+      "before": {
+        "description": "鶏唐揚げとたっぷりキャベツ。"
+      },
+      "after": {
+        "description": "鶏の唐揚げ四個にキャベツを添え、ご飯200gを付ける。"
+      }
+    },
+    {
+      "shopId": "supermarket-1",
+      "basis": "comparable",
+      "reason": "同じ5kg換算で2,880円はブレンド米等の平均を404円上回り、銘柄米の平均より高い。普段使いの割安な商品として平均に近い2,480円に変更。",
+      "sources": [
+        "pos"
+      ],
+      "itemId": "supermarket-1-review-20261001-1",
+      "before": {
+        "price": 2880
+      },
+      "after": {
+        "price": 2480
+      }
+    },
+    {
+      "shopId": "supermarket-2",
+      "basis": "reference",
+      "reason": "180gの税込価格から100gあたり約161円。小分けの豚挽肉が同店群の大容量の豚こま肉よりも安かったため、税込158円に調整。産地や解凍の有無は固定しない。",
+      "sources": [
+        "mince"
+      ],
+      "itemId": "supermarket-2-curated-2",
+      "before": {
+        "price": 138
+      },
+      "after": {
+        "price": 158
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "食料品店の3枚10セントは売店の個別販売と条件が違う。価格は維持し、小板の重量は売店の菓子の小袋の半量に設定。",
+      "sources": [
+        "bcr",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-1-item-1",
+      "before": {
+        "description": "ロビーで売る小さな板。"
+      },
+      "after": {
+        "description": "ロビーで売る小さな板チョコ一枚。正味一オンス（約28g）。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-1-item-3",
+      "before": {
+        "description": "柔らかな甘い菓子。"
+      },
+      "after": {
+        "description": "柔らかな甘い菓子。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-1-item-4",
+      "before": {
+        "description": "果実風味の飴玉。"
+      },
+      "after": {
+        "description": "果実風味の飴玉。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-1-item-7",
+      "before": {
+        "description": "瓶に入った炭酸飲料。"
+      },
+      "after": {
+        "description": "瓶に入った炭酸飲料。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-2-signature-1",
+      "before": {
+        "description": "ナッツを甘く焼く。"
+      },
+      "after": {
+        "description": "ナッツを甘く焼く。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "食料品店の3枚10セントは売店の個別販売と条件が違う。価格は維持し、小板の重量は売店の菓子の小袋の半量に設定。",
+      "sources": [
+        "bcr",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-2-item-1",
+      "before": {
+        "description": "ロビーで売る小さな板。"
+      },
+      "after": {
+        "description": "ロビーで売る小さな板チョコ一枚。正味一オンス（約28g）。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-2-item-3",
+      "before": {
+        "description": "柔らかな甘い菓子。"
+      },
+      "after": {
+        "description": "柔らかな甘い菓子。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-2-item-4",
+      "before": {
+        "description": "果実風味の飴玉。"
+      },
+      "after": {
+        "description": "果実風味の飴玉。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-2-item-7",
+      "before": {
+        "description": "瓶に入った炭酸飲料。"
+      },
+      "after": {
+        "description": "瓶に入った炭酸飲料。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "食料品店の3枚10セントは売店の個別販売と条件が違う。価格は維持し、小板の重量は売店の菓子の小袋の半量に設定。",
+      "sources": [
+        "bcr",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-3-item-1",
+      "before": {
+        "description": "ロビーで売る小さな板。"
+      },
+      "after": {
+        "description": "ロビーで売る小さな板チョコ一枚。正味一オンス（約28g）。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-3-item-3",
+      "before": {
+        "description": "柔らかな甘い菓子。"
+      },
+      "after": {
+        "description": "柔らかな甘い菓子。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "portion",
+      "reason": "映画館売店の既存の菓子やナッツと同じ小袋に設定。重量換算のみ確認。",
+      "sources": [
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-3-item-4",
+      "before": {
+        "description": "果実風味の飴玉。"
+      },
+      "after": {
+        "description": "果実風味の飴玉。一袋に正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "配達牛乳の単価では4分の1クォートが3.5セント。温めて売る一杯は別料金のため価格を維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-3-signature-2",
+      "before": {
+        "description": "牛乳を温めて出す。"
+      },
+      "after": {
+        "description": "温めた牛乳一杯。八米液量オンス（約237ml）。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "cinema-america-1920s-3-item-7",
+      "before": {
+        "description": "瓶に入った炭酸飲料。"
+      },
+      "after": {
+        "description": "瓶に入った炭酸飲料。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-signature-1",
+      "before": {
+        "description": "小さな花形に固める。"
+      },
+      "after": {
+        "description": "小さな花形に固める。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-item-3",
+      "before": {
+        "description": "バター風味の柔らかい菓子。"
+      },
+      "after": {
+        "description": "バター風味の柔らかい菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-item-4",
+      "before": {
+        "description": "糖蜜を煮詰めた飴。"
+      },
+      "after": {
+        "description": "糖蜜を煮詰めた飴。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-1-item-8",
+      "before": {
+        "description": "ココア入りの焼き菓子。"
+      },
+      "after": {
+        "description": "ココア入りの焼き菓子。六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-1-item-9",
+      "before": {
+        "description": "生姜を利かせた菓子。"
+      },
+      "after": {
+        "description": "生姜を利かせた菓子。四枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-item-10",
+      "before": {
+        "description": "柑橘の皮を甘く煮る。"
+      },
+      "after": {
+        "description": "柑橘の皮を甘く煮る。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-item-11",
+      "before": {
+        "description": "果実風味の柔らかな菓子。"
+      },
+      "after": {
+        "description": "果実風味の柔らかな菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-item-13",
+      "before": {
+        "description": "三種類の飴を包む。"
+      },
+      "after": {
+        "description": "三種類の飴を包む。三種合わせて正味六オンス（約170g）。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-1-item-16",
+      "before": {
+        "description": "焼き菓子の詰め合わせ。"
+      },
+      "after": {
+        "description": "焼き菓子の詰め合わせ。十六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-1",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-1-item-17",
+      "before": {
+        "description": "トフィーを多めに包む。"
+      },
+      "after": {
+        "description": "トフィーを多めに包む。正味四オンス（約113g）。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-signature-1",
+      "before": {
+        "description": "蜂蜜と柑橘の風味。"
+      },
+      "after": {
+        "description": "蜂蜜と柑橘の風味。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-item-3",
+      "before": {
+        "description": "バター風味の柔らかい菓子。"
+      },
+      "after": {
+        "description": "バター風味の柔らかい菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-item-4",
+      "before": {
+        "description": "糖蜜を煮詰めた飴。"
+      },
+      "after": {
+        "description": "糖蜜を煮詰めた飴。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-2-signature-2",
+      "before": {
+        "description": "ナッツを薄く焼く。"
+      },
+      "after": {
+        "description": "ナッツを薄く焼く。八枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-2-item-8",
+      "before": {
+        "description": "ココア入りの焼き菓子。"
+      },
+      "after": {
+        "description": "ココア入りの焼き菓子。六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-2-item-9",
+      "before": {
+        "description": "生姜を利かせた菓子。"
+      },
+      "after": {
+        "description": "生姜を利かせた菓子。四枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-item-10",
+      "before": {
+        "description": "柑橘の皮を甘く煮る。"
+      },
+      "after": {
+        "description": "柑橘の皮を甘く煮る。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-item-11",
+      "before": {
+        "description": "果実風味の柔らかな菓子。"
+      },
+      "after": {
+        "description": "果実風味の柔らかな菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-item-13",
+      "before": {
+        "description": "三種類の飴を包む。"
+      },
+      "after": {
+        "description": "三種類の飴を包む。三種合わせて正味六オンス（約170g）。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-2-item-16",
+      "before": {
+        "description": "焼き菓子の詰め合わせ。"
+      },
+      "after": {
+        "description": "焼き菓子の詰め合わせ。十六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-2",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-2-item-17",
+      "before": {
+        "description": "トフィーを多めに包む。"
+      },
+      "after": {
+        "description": "トフィーを多めに包む。正味四オンス（約113g）。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-signature-1",
+      "before": {
+        "description": "甘酸っぱい果実の菓子。"
+      },
+      "after": {
+        "description": "甘酸っぱい果実の菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-item-3",
+      "before": {
+        "description": "バター風味の柔らかい菓子。"
+      },
+      "after": {
+        "description": "バター風味の柔らかい菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-item-4",
+      "before": {
+        "description": "糖蜜を煮詰めた飴。"
+      },
+      "after": {
+        "description": "糖蜜を煮詰めた飴。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-3-signature-2",
+      "before": {
+        "description": "干し果実入りの菓子。"
+      },
+      "after": {
+        "description": "干し果実入りの菓子。六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-3-item-8",
+      "before": {
+        "description": "ココア入りの焼き菓子。"
+      },
+      "after": {
+        "description": "ココア入りの焼き菓子。六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-3-item-9",
+      "before": {
+        "description": "生姜を利かせた菓子。"
+      },
+      "after": {
+        "description": "生姜を利かせた菓子。四枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-item-10",
+      "before": {
+        "description": "柑橘の皮を甘く煮る。"
+      },
+      "after": {
+        "description": "柑橘の皮を甘く煮る。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "砂糖漬けの箱売りは包装や内容が違う。量は同店の小袋に合わせ、価格は維持。",
+      "sources": [
+        "bromley",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-item-11",
+      "before": {
+        "description": "果実風味の柔らかな菓子。"
+      },
+      "after": {
+        "description": "果実風味の柔らかな菓子。正味二オンス（約57g）入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-item-13",
+      "before": {
+        "description": "三種類の飴を包む。"
+      },
+      "after": {
+        "description": "三種類の飴を包む。三種合わせて正味六オンス（約170g）。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "別の焼き菓子の1枚½dを参考に、現行価格に対応する枚数を設定。生地の重量は焼き上がりの重量に使わない。",
+      "sources": [
+        "baker"
+      ],
+      "itemId": "confectionery-victorian-3-item-16",
+      "before": {
+        "description": "焼き菓子の詰め合わせ。"
+      },
+      "after": {
+        "description": "焼き菓子の詰め合わせ。十六枚入り。"
+      }
+    },
+    {
+      "shopId": "confectionery-victorian-3",
+      "basis": "reference",
+      "reason": "混合煮飴の特売と比較。小分けで種類や包装が異なるため値段は維持。量は同店の小袋を基準に設定。",
+      "sources": [
+        "petworth",
+        "units"
+      ],
+      "itemId": "confectionery-victorian-3-item-17",
+      "before": {
+        "description": "トフィーを多めに包む。"
+      },
+      "after": {
+        "description": "トフィーを多めに包む。正味四オンス（約113g）。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "燻製ハムなら2オンスで約7.2セント。パンの重さと加工条件が違うため一食の価格は維持。",
+      "sources": [
+        "bls",
+        "rye",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-1-item-2",
+      "before": {
+        "description": "ハムをライ麦パンに。"
+      },
+      "after": {
+        "description": "ライ麦パンにハム二オンス（約57g）を挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "ローストビーフだけで2オンスあたり約6.9セント。パンや調理を含む一食30セントを維持。肉量は架空店の設定。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-1-item-3",
+      "before": {
+        "description": "焼いた牛肉を挟む。"
+      },
+      "after": {
+        "description": "ローストビーフ二オンス（約57g）をパンに挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "全乳チーズ1オンス換算で約2.3セント。具材の一部だけの比較なので価格は維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-1-item-4",
+      "before": {
+        "description": "チーズと酢漬けを挟む。"
+      },
+      "after": {
+        "description": "チーズ一オンス（約28g）とピクルスを挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-1-signature-3",
+      "before": {
+        "description": "柑橘と生姜の飲料。"
+      },
+      "after": {
+        "description": "柑橘と生姜の飲料。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-1-item-13",
+      "before": {
+        "description": "生姜風味の炭酸。"
+      },
+      "after": {
+        "description": "生姜風味の炭酸。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-1-item-14",
+      "before": {
+        "description": "無糖の炭酸水。"
+      },
+      "after": {
+        "description": "無糖の炭酸水。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "燻製ハムなら2オンスで約7.2セント。パンの重さと加工条件が違うため一食の価格は維持。",
+      "sources": [
+        "bls",
+        "rye",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-2-item-2",
+      "before": {
+        "description": "ハムをライ麦パンに。"
+      },
+      "after": {
+        "description": "ライ麦パンにハム二オンス（約57g）を挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "ローストビーフだけで2オンスあたり約6.9セント。パンや調理を含む一食30セントを維持。肉量は架空店の設定。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-2-item-3",
+      "before": {
+        "description": "焼いた牛肉を挟む。"
+      },
+      "after": {
+        "description": "ローストビーフ二オンス（約57g）をパンに挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "全乳チーズ1オンス換算で約2.3セント。具材の一部だけの比較なので価格は維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-2-item-4",
+      "before": {
+        "description": "チーズと酢漬けを挟む。"
+      },
+      "after": {
+        "description": "チーズ一オンス（約28g）とピクルスを挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-2-item-13",
+      "before": {
+        "description": "生姜風味の炭酸。"
+      },
+      "after": {
+        "description": "生姜風味の炭酸。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-2-item-14",
+      "before": {
+        "description": "無糖の炭酸水。"
+      },
+      "after": {
+        "description": "無糖の炭酸水。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "燻製ハムなら2オンスで約7.2セント。パンの重さと加工条件が違うため一食の価格は維持。",
+      "sources": [
+        "bls",
+        "rye",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-3-item-2",
+      "before": {
+        "description": "ハムをライ麦パンに。"
+      },
+      "after": {
+        "description": "ライ麦パンにハム二オンス（約57g）を挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "ローストビーフだけで2オンスあたり約6.9セント。パンや調理を含む一食30セントを維持。肉量は架空店の設定。",
+      "sources": [
+        "eugene",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-3-item-3",
+      "before": {
+        "description": "焼いた牛肉を挟む。"
+      },
+      "after": {
+        "description": "ローストビーフ二オンス（約57g）をパンに挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "全乳チーズ1オンス換算で約2.3セント。具材の一部だけの比較なので価格は維持。",
+      "sources": [
+        "bls",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-3-item-4",
+      "before": {
+        "description": "チーズと酢漬けを挟む。"
+      },
+      "after": {
+        "description": "チーズ一オンス（約28g）とピクルスを挟んだ一人前。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-3-item-13",
+      "before": {
+        "description": "生姜風味の炭酸。"
+      },
+      "after": {
+        "description": "生姜風味の炭酸。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "瓶入り飲料1本5セントの例と比較。銘柄や風味が違うため価格は維持し、同時代の瓶の規格を参考に容量を設定。",
+      "sources": [
+        "bottle",
+        "nickel",
+        "units"
+      ],
+      "itemId": "delicatessen-america-1920s-3-item-14",
+      "before": {
+        "description": "無糖の炭酸水。"
+      },
+      "after": {
+        "description": "無糖の炭酸水。一本6.5米液量オンス（約192ml）。瓶代込み。"
+      }
+    },
+    {
+      "shopId": "family-restaurant-heisei-1",
+      "basis": "reference",
+      "reason": "当時の別業態の昼食700円と比較し、厚切りカツの定食780円を維持。ご飯の量は架空店の設定。",
+      "sources": [
+        "shinjuku",
+        "portions"
+      ],
+      "itemId": "family-restaurant-heisei-1-item-5",
+      "before": {
+        "description": "厚切り豚カツにご飯、味噌汁、小鉢付き。"
+      },
+      "after": {
+        "description": "厚切り豚カツにご飯180g、味噌汁、小鉢付き。"
+      }
+    },
+    {
+      "shopId": "family-restaurant-heisei-1",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "family-restaurant-heisei-1-item-17",
+      "before": {
+        "description": "中ジョッキで提供する冷たい一杯。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      }
+    },
+    {
+      "shopId": "family-restaurant-heisei-2",
+      "basis": "reference",
+      "reason": "当時の別業態の昼食700円と比較し、厚切りカツの定食780円を維持。ご飯の量は架空店の設定。",
+      "sources": [
+        "shinjuku",
+        "portions"
+      ],
+      "itemId": "family-restaurant-heisei-2-item-5",
+      "before": {
+        "description": "厚切り豚カツにご飯、味噌汁、小鉢付き。"
+      },
+      "after": {
+        "description": "厚切り豚カツにご飯180g、味噌汁、小鉢付き。"
+      }
+    },
+    {
+      "shopId": "family-restaurant-heisei-2",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "family-restaurant-heisei-2-item-17",
+      "before": {
+        "description": "中ジョッキで提供する冷たい一杯。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      }
+    },
+    {
+      "shopId": "family-restaurant-heisei-3",
+      "basis": "reference",
+      "reason": "当時の別業態の昼食700円と比較し、厚切りカツの定食780円を維持。ご飯の量は架空店の設定。",
+      "sources": [
+        "shinjuku",
+        "portions"
+      ],
+      "itemId": "family-restaurant-heisei-3-item-5",
+      "before": {
+        "description": "厚切り豚カツにご飯、味噌汁、小鉢付き。"
+      },
+      "after": {
+        "description": "厚切り豚カツにご飯180g、味噌汁、小鉢付き。"
+      }
+    },
+    {
+      "shopId": "family-restaurant-heisei-3",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "family-restaurant-heisei-3-item-17",
+      "before": {
+        "description": "中ジョッキで提供する冷たい一杯。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      }
+    },
+    {
+      "shopId": "karaoke-heisei-1",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "karaoke-heisei-1-item-14",
+      "before": {
+        "description": "中ジョッキのビール。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      }
+    },
+    {
+      "shopId": "karaoke-heisei-2",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "karaoke-heisei-2-item-14",
+      "before": {
+        "description": "中ジョッキのビール。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      }
+    },
+    {
+      "shopId": "karaoke-heisei-3",
+      "basis": "reference",
+      "reason": "中瓶とジョッキは容量や提供方法が違うため価格は維持。泡を除いた実量は同じカタログの中ジョッキに合わせた設定。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "karaoke-heisei-3-item-14",
+      "before": {
+        "description": "中ジョッキのビール。"
+      },
+      "after": {
+        "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。"
+      }
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "basis": "reference",
+      "reason": "同年の低価格店180円、前後の年の新潟市で1人前406〜411円。個数は不明。五個で醤油ラーメンの9割に当たる450円を見直し、350円とした。",
+      "sources": [
+        "kiden",
+        "niigata"
+      ],
+      "itemId": "ramen-heisei-1-item-7",
+      "before": {
+        "price": 450
+      },
+      "after": {
+        "price": 350
+      }
+    },
+    {
+      "shopId": "ramen-heisei-1",
+      "basis": "comparable",
+      "reason": "同年の外食用中瓶500mlは仙台市543円、大牟田市590円。両市の例を下回る450円を見直し、一般的な価格帯の店として550円に変更。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "ramen-heisei-1-item-16",
+      "before": {
+        "price": 450
+      },
+      "after": {
+        "price": 550
+      }
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "basis": "reference",
+      "reason": "同年の低価格店180円、前後の年の新潟市で1人前406〜411円。個数は不明。五個で醤油ラーメンの9割に当たる450円を見直し、350円とした。",
+      "sources": [
+        "kiden",
+        "niigata"
+      ],
+      "itemId": "ramen-heisei-2-item-7",
+      "before": {
+        "price": 450
+      },
+      "after": {
+        "price": 350
+      }
+    },
+    {
+      "shopId": "ramen-heisei-2",
+      "basis": "comparable",
+      "reason": "同年の外食用中瓶500mlは仙台市543円、大牟田市590円。両市の例を下回る450円を見直し、一般的な価格帯の店として550円に変更。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "ramen-heisei-2-item-16",
+      "before": {
+        "price": 450
+      },
+      "after": {
+        "price": 550
+      }
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "basis": "reference",
+      "reason": "同年の低価格店180円、前後の年の新潟市で1人前406〜411円。個数は不明。五個で醤油ラーメンの9割に当たる450円を見直し、350円とした。",
+      "sources": [
+        "kiden",
+        "niigata"
+      ],
+      "itemId": "ramen-heisei-3-item-7",
+      "before": {
+        "price": 450
+      },
+      "after": {
+        "price": 350
+      }
+    },
+    {
+      "shopId": "ramen-heisei-3",
+      "basis": "comparable",
+      "reason": "同年の外食用中瓶500mlは仙台市543円、大牟田市590円。両市の例を下回る450円を見直し、一般的な価格帯の店として550円に変更。",
+      "sources": [
+        "sendai",
+        "omuta"
+      ],
+      "itemId": "ramen-heisei-3-item-16",
+      "before": {
+        "price": 450
+      },
+      "after": {
+        "price": 550
+      }
+    },
+    {
+      "shopId": "stationery-victorian-1",
+      "basis": "reference",
+      "reason": "街頭販売の12枚1½dと比較。年代と販路の違いから店売りの価格を維持し、切手代を含まないことを明記。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemId": "stationery-victorian-1-item-8",
+      "before": {
+        "description": "手紙を入れる封筒。"
+      },
+      "after": {
+        "description": "手紙用の封筒十二枚。切手は付かない。"
+      }
+    },
+    {
+      "shopId": "stationery-victorian-1",
+      "basis": "reference",
+      "reason": "1887年の業界誌で棒状の封蝋は1〜3d。箱入りとの混同を避け、標準品1本を中間の2dに設定。",
+      "sources": [
+        "trade",
+        "mayhew"
+      ],
+      "itemId": "stationery-victorian-1-item-13",
+      "before": {
+        "price": 4,
+        "description": "封をするための蝋。"
+      },
+      "after": {
+        "price": 2,
+        "description": "手紙の封に使う棒状の蝋一本。"
+      }
+    },
+    {
+      "shopId": "stationery-victorian-2",
+      "basis": "reference",
+      "reason": "街頭販売の12枚1½dと比較。年代と販路の違いから店売りの価格を維持し、切手代を含まないことを明記。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemId": "stationery-victorian-2-item-8",
+      "before": {
+        "description": "手紙を入れる封筒。"
+      },
+      "after": {
+        "description": "手紙用の封筒十二枚。切手は付かない。"
+      }
+    },
+    {
+      "shopId": "stationery-victorian-2",
+      "basis": "reference",
+      "reason": "1887年の業界誌で棒状の封蝋は1〜3d。箱入りとの混同を避け、標準品1本を中間の2dに設定。",
+      "sources": [
+        "trade",
+        "mayhew"
+      ],
+      "itemId": "stationery-victorian-2-item-13",
+      "before": {
+        "price": 4,
+        "description": "封をするための蝋。"
+      },
+      "after": {
+        "price": 2,
+        "description": "手紙の封に使う棒状の蝋一本。"
+      }
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "basis": "reference",
+      "reason": "街頭販売の12枚1½dと比較。年代と販路の違いから店売りの価格を維持し、切手代を含まないことを明記。",
+      "sources": [
+        "mayhew"
+      ],
+      "itemId": "stationery-victorian-3-item-8",
+      "before": {
+        "description": "手紙を入れる封筒。"
+      },
+      "after": {
+        "description": "手紙用の封筒十二枚。切手は付かない。"
+      }
+    },
+    {
+      "shopId": "stationery-victorian-3",
+      "basis": "reference",
+      "reason": "1887年の業界誌で棒状の封蝋は1〜3d。箱入りとの混同を避け、標準品1本を中間の2dに設定。",
+      "sources": [
+        "trade",
+        "mayhew"
+      ],
+      "itemId": "stationery-victorian-3-item-13",
+      "before": {
+        "price": 4,
+        "description": "封をするための蝋。"
+      },
+      "after": {
+        "price": 2,
+        "description": "手紙の封に使う棒状の蝋一本。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "portion",
+      "reason": "増量は従来の100g。通常量は同じカタログの定食屋に合わせた設定。",
+      "sources": [
+        "portions"
+      ],
+      "itemId": "teishoku-showa-1-item-10",
+      "before": {
+        "description": "定食一人前のご飯を、炊き上がりの重さで100g増やす追加料金。主菜と汁物の量は変わらない。"
+      },
+      "after": {
+        "description": "定食のご飯を炊き上がり180gから280gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "portion",
+      "reason": "増量は従来の100g。通常量は同じカタログの定食屋に合わせた設定。",
+      "sources": [
+        "portions"
+      ],
+      "itemId": "teishoku-showa-2-item-10",
+      "before": {
+        "description": "定食一人前のご飯を、炊き上がりの重さで100g増やす追加料金。主菜と汁物の量は変わらない。"
+      },
+      "after": {
+        "description": "定食のご飯を炊き上がり180gから280gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "portion",
+      "reason": "増量は従来の100g。通常量は同じカタログの定食屋に合わせた設定。",
+      "sources": [
+        "portions"
+      ],
+      "itemId": "teishoku-showa-3-item-10",
+      "before": {
+        "description": "定食一人前のご飯を、炊き上がりの重さで100g増やす追加料金。主菜と汁物の量は変わらない。"
+      },
+      "after": {
+        "description": "定食のご飯を炊き上がり180gから280gに増やす追加料金。増量は100gで、主菜と汁物の量は変わらない。"
+      }
+    }
+  ],
+  "shopChanges": [
+    {
+      "shopId": "teishoku-showa-1",
+      "reason": "大盛りで増える100gの基準を明確にする。通常量は現代の定食屋と同じ架空設定。お粥の膳や小鉢の条件は維持。",
+      "sources": [
+        "waseda",
+        "portions"
+      ],
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、炊き上がり180gのご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "reason": "大盛りで増える100gの基準を明確にする。通常量は現代の定食屋と同じ架空設定。お粥の膳や小鉢の条件は維持。",
+      "sources": [
+        "waseda",
+        "portions"
+      ],
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯の大盛りは別料金です。定食には、選べる小鉢二品も付きます。三品目からは単品料金です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、炊き上がり180gのご飯、汁物が付きます。ご飯の大盛りは別料金です。定食には、選べる小鉢二品も付きます。三品目からは単品料金です。"
+      }
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "reason": "大盛りで増える100gの基準を明確にする。通常量は現代の定食屋と同じ架空設定。お粥の膳や小鉢の条件は維持。",
+      "sources": [
+        "waseda",
+        "portions"
+      ],
+      "before": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、ご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      },
+      "after": {
+        "priceNote": "1968年を想定した円の架空価格。表示額で会計する卓用設定です。定食には主菜、炊き上がり180gのご飯、汁物が付きます。ご飯の大盛りは別料金です。"
+      }
+    }
+  ],
+  "additions": [],
+  "validation": {
+    "tests": {
+      "passed": 45,
+      "failed": 0
+    },
+    "productionBuild": "passed (TypeScript, Vite chunk size warning)",
+    "catalogAudit": {
+      "shops": 315,
+      "items": 6669,
+      "errors": 0,
+      "candidates": 0
+    },
+    "pagesPaths": [
+      "/",
+      "/machikado-menu-catalog/"
+    ],
+    "lint": {
+      "baseline": 82,
+      "current": 82,
+      "comparison": "same files, rules and messages"
+    },
+    "edgeWidths": [
+      390,
+      820,
+      1280,
+      1680
+    ],
+    "exports": [
+      "JSON",
+      "CSV",
+      "HTML",
+      "SVG",
+      "PNG"
+    ],
+    "backupRestore": "passed"
+  }
+}

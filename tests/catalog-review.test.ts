@@ -253,3 +253,55 @@ void test('朝の営業、飲料の分類、説明だけにある小袋の分量
     assert.ok(review.candidates.some(c => c.code === code));
   }
 });
+
+void test('再照合の台帳は商品ごとに根拠を持ち、価格の変更と分量だけの確認を区別する', () => {
+  const review = JSON.parse(readFileSync('docs/reviews/2026-12-26_followup.json', 'utf8'));
+  const refs = new Set(review.sources.map((s: { id: string }) => s.id));
+  assert.equal(refs.size, review.sources.length);
+  const checked = new Map<string, string>();
+  const counts = { comparable: 0, reference: 0, portion: 0 };
+  for (const entry of review.checks) {
+    const shop = shops.find(s => s.id === entry.shopId)!;
+    assert.ok(entry.sources.length && entry.sources.every((id: string) => refs.has(id)));
+    assert.ok(Object.hasOwn(counts, entry.basis));
+    if (entry.basis === 'portion') assert.equal(entry.decision, 'portion-only');
+    for (const id of entry.itemIds) {
+      assert.ok(items(shop).some(i => i.id === id), id);
+      assert.ok(!checked.has(id), id);
+      checked.set(id, entry.decision);
+      counts[entry.basis as keyof typeof counts]++;
+    }
+  }
+  assert.deepEqual(counts, review.summary.byBasis);
+  assert.equal(checked.size, review.summary.checkedItems);
+  assert.equal(review.changes.length, review.summary.editedItems);
+  const changed = new Set<string>();
+  for (const change of review.changes) {
+    assert.ok(checked.has(change.itemId));
+    if (change.before.price !== change.after.price) changed.add(change.itemId);
+  }
+  assert.equal(changed.size, review.summary.priceChanges);
+  for (const [id, decision] of checked) assert.equal(changed.has(id), decision === 'price-changed', id);
+});
+
+void test('店別の税込価格、定食の増量と英米の分量をメニュー出力と合計に反映する', () => {
+  function selected(id: string, names: string[], total: number) {
+    const s = shops.find(shop => shop.id === id)!;
+    const itemIds = names.map(name => items(s).find(i => i.name === name)!.id);
+    const doc = toMenuDocument(s, { itemIds });
+    assert.equal(menuTotal(doc), total, id);
+    return menuPlainText(doc);
+  }
+  selected('supermarket-1', ['家計用ブレンド米 5kg', '牛乳 1L'], 2738);
+  selected('supermarket-2', ['少量の豚挽肉 100g'], 158);
+  selected('convenience-store-1', ['鮭おにぎり', 'ツナマヨおにぎり'], 326);
+  assert.match(selected('convenience-store-3', ['鮭おにぎり', 'ツナマヨおにぎり'], 356), /一個あたり約100g/);
+  assert.match(selected('student-cafeteria-3', ['唐揚げ定食'], 520), /四個.*ご飯200g/);
+  assert.match(selected('teishoku-showa-2', ['豚の生姜焼き定食', 'ご飯大盛り'], 170), /180gから280g.*100g/);
+  assert.match(selected('ramen-heisei-1', ['焼餃子 五個', '瓶ビール'], 900), /500ml/);
+  selected('stationery-victorian-2', ['封蝋 一本', '封筒 十二枚'], 5);
+  assert.match(selected('confectionery-victorian-3', ['生姜ビスケット'], 2), /四枚/);
+  const lunch = selected('delicatessen-america-1920s-1', ['ローストビーフサンド', '瓶ソーダ水'], 35);
+  assert.match(lunch, /二オンス（約57g）/);
+  assert.match(lunch, /6\.5米液量オンス（約192ml）/);
+});

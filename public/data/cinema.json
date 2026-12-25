@@ -754,7 +754,7 @@
               "name": "板チョコレート",
               "price": 10,
               "kind": "goods",
-              "description": "ロビーで売る小さな板。",
+              "description": "ロビーで売る小さな板チョコ一枚。正味一オンス（約28g）。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-1-item-1",
               "recommended": false
@@ -772,7 +772,7 @@
               "name": "キャラメル",
               "price": 5,
               "kind": "goods",
-              "description": "柔らかな甘い菓子。",
+              "description": "柔らかな甘い菓子。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-1-item-3",
               "recommended": false
@@ -781,7 +781,7 @@
               "name": "果実ドロップ",
               "price": 5,
               "kind": "goods",
-              "description": "果実風味の飴玉。",
+              "description": "果実風味の飴玉。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-1-item-4",
               "recommended": false
@@ -823,7 +823,7 @@
               "name": "瓶ソーダ",
               "price": 5,
               "kind": "drink",
-              "description": "瓶に入った炭酸飲料。",
+              "description": "瓶に入った炭酸飲料。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "cinema-america-1920s-1-item-7",
               "recommended": false
@@ -982,7 +982,7 @@
               "name": "蜂蜜ローストナッツ",
               "price": 10,
               "kind": "goods",
-              "description": "ナッツを甘く焼く。",
+              "description": "ナッツを甘く焼く。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-2-signature-1",
               "recommended": true
@@ -991,7 +991,7 @@
               "name": "板チョコレート",
               "price": 10,
               "kind": "goods",
-              "description": "ロビーで売る小さな板。",
+              "description": "ロビーで売る小さな板チョコ一枚。正味一オンス（約28g）。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-2-item-1",
               "recommended": false
@@ -1009,7 +1009,7 @@
               "name": "キャラメル",
               "price": 5,
               "kind": "goods",
-              "description": "柔らかな甘い菓子。",
+              "description": "柔らかな甘い菓子。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-2-item-3",
               "recommended": false
@@ -1018,7 +1018,7 @@
               "name": "果実ドロップ",
               "price": 5,
               "kind": "goods",
-              "description": "果実風味の飴玉。",
+              "description": "果実風味の飴玉。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-2-item-4",
               "recommended": false
@@ -1060,7 +1060,7 @@
               "name": "瓶ソーダ",
               "price": 5,
               "kind": "drink",
-              "description": "瓶に入った炭酸飲料。",
+              "description": "瓶に入った炭酸飲料。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "cinema-america-1920s-2-item-7",
               "recommended": false
@@ -1228,7 +1228,7 @@
               "name": "板チョコレート",
               "price": 10,
               "kind": "goods",
-              "description": "ロビーで売る小さな板。",
+              "description": "ロビーで売る小さな板チョコ一枚。正味一オンス（約28g）。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-3-item-1",
               "recommended": false
@@ -1246,7 +1246,7 @@
               "name": "キャラメル",
               "price": 5,
               "kind": "goods",
-              "description": "柔らかな甘い菓子。",
+              "description": "柔らかな甘い菓子。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-3-item-3",
               "recommended": false
@@ -1255,7 +1255,7 @@
               "name": "果実ドロップ",
               "price": 5,
               "kind": "goods",
-              "description": "果実風味の飴玉。",
+              "description": "果実風味の飴玉。一袋に正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "cinema-america-1920s-3-item-4",
               "recommended": false
@@ -1288,7 +1288,7 @@
               "name": "温かいミルク",
               "price": 10,
               "kind": "drink",
-              "description": "牛乳を温めて出す。",
+              "description": "温めた牛乳一杯。八米液量オンス（約237ml）。",
               "recommendationGroup": "drink",
               "id": "cinema-america-1920s-3-signature-2",
               "recommended": true
@@ -1297,7 +1297,7 @@
               "name": "瓶ソーダ",
               "price": 5,
               "kind": "drink",
-              "description": "瓶に入った炭酸飲料。",
+              "description": "瓶に入った炭酸飲料。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "cinema-america-1920s-3-item-7",
               "recommended": false

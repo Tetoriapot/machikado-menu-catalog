@@ -832,7 +832,7 @@
               "name": "封筒 十二枚",
               "price": 3,
               "kind": "goods",
-              "description": "手紙を入れる封筒。",
+              "description": "手紙用の封筒十二枚。切手は付かない。",
               "recommendationGroup": "goods",
               "id": "stationery-victorian-1-item-8",
               "recommended": false
@@ -890,9 +890,9 @@
             },
             {
               "name": "封蝋 一本",
-              "price": 4,
+              "price": 2,
               "kind": "goods",
-              "description": "封をするための蝋。",
+              "description": "手紙の封に使う棒状の蝋一本。",
               "recommendationGroup": "goods",
               "id": "stationery-victorian-1-item-13",
               "recommended": false
@@ -1069,7 +1069,7 @@
               "name": "封筒 十二枚",
               "price": 3,
               "kind": "goods",
-              "description": "手紙を入れる封筒。",
+              "description": "手紙用の封筒十二枚。切手は付かない。",
               "recommendationGroup": "goods",
               "id": "stationery-victorian-2-item-8",
               "recommended": false
@@ -1127,9 +1127,9 @@
             },
             {
               "name": "封蝋 一本",
-              "price": 4,
+              "price": 2,
               "kind": "goods",
-              "description": "封をするための蝋。",
+              "description": "手紙の封に使う棒状の蝋一本。",
               "recommendationGroup": "goods",
               "id": "stationery-victorian-2-item-13",
               "recommended": false
@@ -1306,7 +1306,7 @@
               "name": "封筒 十二枚",
               "price": 3,
               "kind": "goods",
-              "description": "手紙を入れる封筒。",
+              "description": "手紙用の封筒十二枚。切手は付かない。",
               "recommendationGroup": "goods",
               "id": "stationery-victorian-3-item-8",
               "recommended": false
@@ -1364,9 +1364,9 @@
             },
             {
               "name": "封蝋 一本",
-              "price": 4,
+              "price": 2,
               "kind": "goods",
-              "description": "封をするための蝋。",
+              "description": "手紙の封に使う棒状の蝋一本。",
               "recommendationGroup": "goods",
               "id": "stationery-victorian-3-item-13",
               "recommended": false

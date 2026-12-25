@@ -798,7 +798,7 @@
               "name": "ポークカツ定食",
               "price": 780,
               "kind": "food",
-              "description": "厚切り豚カツにご飯、味噌汁、小鉢付き。",
+              "description": "厚切り豚カツにご飯180g、味噌汁、小鉢付き。",
               "recommendationGroup": "main",
               "id": "family-restaurant-heisei-1-item-5",
               "recommended": false
@@ -935,7 +935,7 @@
               "name": "生ビール",
               "price": 420,
               "kind": "drink",
-              "description": "中ジョッキで提供する冷たい一杯。",
+              "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。",
               "recommendationGroup": "drink",
               "id": "family-restaurant-heisei-1-item-17",
               "recommended": false
@@ -1034,7 +1034,7 @@
               "name": "ポークカツ定食",
               "price": 780,
               "kind": "food",
-              "description": "厚切り豚カツにご飯、味噌汁、小鉢付き。",
+              "description": "厚切り豚カツにご飯180g、味噌汁、小鉢付き。",
               "recommendationGroup": "main",
               "id": "family-restaurant-heisei-2-item-5",
               "recommended": false
@@ -1171,7 +1171,7 @@
               "name": "生ビール",
               "price": 420,
               "kind": "drink",
-              "description": "中ジョッキで提供する冷たい一杯。",
+              "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。",
               "recommendationGroup": "drink",
               "id": "family-restaurant-heisei-2-item-17",
               "recommended": false
@@ -1270,7 +1270,7 @@
               "name": "ポークカツ定食",
               "price": 780,
               "kind": "food",
-              "description": "厚切り豚カツにご飯、味噌汁、小鉢付き。",
+              "description": "厚切り豚カツにご飯180g、味噌汁、小鉢付き。",
               "recommendationGroup": "main",
               "id": "family-restaurant-heisei-3-item-5",
               "recommended": false
@@ -1407,7 +1407,7 @@
               "name": "生ビール",
               "price": 420,
               "kind": "drink",
-              "description": "中ジョッキで提供する冷たい一杯。",
+              "description": "冷やした中ジョッキ一杯。ビールは泡を除いて約300ml。",
               "recommendationGroup": "drink",
               "id": "family-restaurant-heisei-3-item-17",
               "recommended": false

@@ -42,7 +42,7 @@
               "name": "花形のミント飴",
               "price": 3,
               "kind": "goods",
-              "description": "小さな花形に固める。",
+              "description": "小さな花形に固める。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-signature-1",
               "recommended": true
@@ -69,7 +69,7 @@
               "name": "バタートフィー",
               "price": 3,
               "kind": "goods",
-              "description": "バター風味の柔らかい菓子。",
+              "description": "バター風味の柔らかい菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-3",
               "recommended": false
@@ -78,7 +78,7 @@
               "name": "糖蜜飴",
               "price": 2,
               "kind": "goods",
-              "description": "糖蜜を煮詰めた飴。",
+              "description": "糖蜜を煮詰めた飴。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-4",
               "recommended": false
@@ -129,7 +129,7 @@
               "name": "ココアビスケット",
               "price": 3,
               "kind": "goods",
-              "description": "ココア入りの焼き菓子。",
+              "description": "ココア入りの焼き菓子。六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-8",
               "recommended": false
@@ -138,7 +138,7 @@
               "name": "生姜ビスケット",
               "price": 2,
               "kind": "goods",
-              "description": "生姜を利かせた菓子。",
+              "description": "生姜を利かせた菓子。四枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-9",
               "recommended": false
@@ -147,7 +147,7 @@
               "name": "オレンジピール糖漬け",
               "price": 3,
               "kind": "goods",
-              "description": "柑橘の皮を甘く煮る。",
+              "description": "柑橘の皮を甘く煮る。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-10",
               "recommended": false
@@ -156,7 +156,7 @@
               "name": "果実のゼリー菓子",
               "price": 3,
               "kind": "goods",
-              "description": "果実風味の柔らかな菓子。",
+              "description": "果実風味の柔らかな菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-11",
               "recommended": false
@@ -189,7 +189,7 @@
               "name": "飴の三種包み",
               "price": 5,
               "kind": "goods",
-              "description": "三種類の飴を包む。",
+              "description": "三種類の飴を包む。三種合わせて正味六オンス（約170g）。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-13",
               "recommended": false
@@ -216,7 +216,7 @@
               "name": "ビスケット詰め合わせ",
               "price": 8,
               "kind": "goods",
-              "description": "焼き菓子の詰め合わせ。",
+              "description": "焼き菓子の詰め合わせ。十六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-16",
               "recommended": false
@@ -225,7 +225,7 @@
               "name": "紙袋入りトフィー",
               "price": 6,
               "kind": "goods",
-              "description": "トフィーを多めに包む。",
+              "description": "トフィーを多めに包む。正味四オンス（約113g）。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-1-item-17",
               "recommended": false
@@ -279,7 +279,7 @@
               "name": "蜂蜜レモンの飴",
               "price": 3,
               "kind": "goods",
-              "description": "蜂蜜と柑橘の風味。",
+              "description": "蜂蜜と柑橘の風味。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-signature-1",
               "recommended": true
@@ -306,7 +306,7 @@
               "name": "バタートフィー",
               "price": 3,
               "kind": "goods",
-              "description": "バター風味の柔らかい菓子。",
+              "description": "バター風味の柔らかい菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-3",
               "recommended": false
@@ -315,7 +315,7 @@
               "name": "糖蜜飴",
               "price": 2,
               "kind": "goods",
-              "description": "糖蜜を煮詰めた飴。",
+              "description": "糖蜜を煮詰めた飴。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-4",
               "recommended": false
@@ -348,7 +348,7 @@
               "name": "薄焼きアーモンド菓子",
               "price": 4,
               "kind": "goods",
-              "description": "ナッツを薄く焼く。",
+              "description": "ナッツを薄く焼く。八枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-signature-2",
               "recommended": true
@@ -366,7 +366,7 @@
               "name": "ココアビスケット",
               "price": 3,
               "kind": "goods",
-              "description": "ココア入りの焼き菓子。",
+              "description": "ココア入りの焼き菓子。六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-8",
               "recommended": false
@@ -375,7 +375,7 @@
               "name": "生姜ビスケット",
               "price": 2,
               "kind": "goods",
-              "description": "生姜を利かせた菓子。",
+              "description": "生姜を利かせた菓子。四枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-9",
               "recommended": false
@@ -384,7 +384,7 @@
               "name": "オレンジピール糖漬け",
               "price": 3,
               "kind": "goods",
-              "description": "柑橘の皮を甘く煮る。",
+              "description": "柑橘の皮を甘く煮る。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-10",
               "recommended": false
@@ -393,7 +393,7 @@
               "name": "果実のゼリー菓子",
               "price": 3,
               "kind": "goods",
-              "description": "果実風味の柔らかな菓子。",
+              "description": "果実風味の柔らかな菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-11",
               "recommended": false
@@ -426,7 +426,7 @@
               "name": "飴の三種包み",
               "price": 5,
               "kind": "goods",
-              "description": "三種類の飴を包む。",
+              "description": "三種類の飴を包む。三種合わせて正味六オンス（約170g）。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-13",
               "recommended": false
@@ -453,7 +453,7 @@
               "name": "ビスケット詰め合わせ",
               "price": 8,
               "kind": "goods",
-              "description": "焼き菓子の詰め合わせ。",
+              "description": "焼き菓子の詰め合わせ。十六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-16",
               "recommended": false
@@ -462,7 +462,7 @@
               "name": "紙袋入りトフィー",
               "price": 6,
               "kind": "goods",
-              "description": "トフィーを多めに包む。",
+              "description": "トフィーを多めに包む。正味四オンス（約113g）。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-2-item-17",
               "recommended": false
@@ -516,7 +516,7 @@
               "name": "赤すぐりの砂糖菓子",
               "price": 4,
               "kind": "goods",
-              "description": "甘酸っぱい果実の菓子。",
+              "description": "甘酸っぱい果実の菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-signature-1",
               "recommended": true
@@ -543,7 +543,7 @@
               "name": "バタートフィー",
               "price": 3,
               "kind": "goods",
-              "description": "バター風味の柔らかい菓子。",
+              "description": "バター風味の柔らかい菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-3",
               "recommended": false
@@ -552,7 +552,7 @@
               "name": "糖蜜飴",
               "price": 2,
               "kind": "goods",
-              "description": "糖蜜を煮詰めた飴。",
+              "description": "糖蜜を煮詰めた飴。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-4",
               "recommended": false
@@ -585,7 +585,7 @@
               "name": "カラント入りビスケット",
               "price": 3,
               "kind": "goods",
-              "description": "干し果実入りの菓子。",
+              "description": "干し果実入りの菓子。六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-signature-2",
               "recommended": true
@@ -603,7 +603,7 @@
               "name": "ココアビスケット",
               "price": 3,
               "kind": "goods",
-              "description": "ココア入りの焼き菓子。",
+              "description": "ココア入りの焼き菓子。六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-8",
               "recommended": false
@@ -612,7 +612,7 @@
               "name": "生姜ビスケット",
               "price": 2,
               "kind": "goods",
-              "description": "生姜を利かせた菓子。",
+              "description": "生姜を利かせた菓子。四枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-9",
               "recommended": false
@@ -621,7 +621,7 @@
               "name": "オレンジピール糖漬け",
               "price": 3,
               "kind": "goods",
-              "description": "柑橘の皮を甘く煮る。",
+              "description": "柑橘の皮を甘く煮る。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-10",
               "recommended": false
@@ -630,7 +630,7 @@
               "name": "果実のゼリー菓子",
               "price": 3,
               "kind": "goods",
-              "description": "果実風味の柔らかな菓子。",
+              "description": "果実風味の柔らかな菓子。正味二オンス（約57g）入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-11",
               "recommended": false
@@ -663,7 +663,7 @@
               "name": "飴の三種包み",
               "price": 5,
               "kind": "goods",
-              "description": "三種類の飴を包む。",
+              "description": "三種類の飴を包む。三種合わせて正味六オンス（約170g）。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-13",
               "recommended": false
@@ -690,7 +690,7 @@
               "name": "ビスケット詰め合わせ",
               "price": 8,
               "kind": "goods",
-              "description": "焼き菓子の詰め合わせ。",
+              "description": "焼き菓子の詰め合わせ。十六枚入り。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-16",
               "recommended": false
@@ -699,7 +699,7 @@
               "name": "紙袋入りトフィー",
               "price": 6,
               "kind": "goods",
-              "description": "トフィーを多めに包む。",
+              "description": "トフィーを多めに包む。正味四オンス（約113g）。",
               "recommendationGroup": "goods",
               "id": "confectionery-victorian-3-item-17",
               "recommended": false

@@ -29,7 +29,7 @@
               "id": "convenience-store-1-item-1",
               "name": "鮭おにぎり",
               "price": 168,
-              "description": "塩鮭のほぐし身を包んだ定番おにぎり。",
+              "description": "塩鮭のほぐし身を包んだ定番おにぎり。ご飯は一個あたり約100g。",
               "recommended": true,
               "kind": "food",
               "recommendationGroup": "main"
@@ -38,7 +38,7 @@
               "id": "convenience-store-1-item-2",
               "name": "ツナマヨおにぎり",
               "price": 158,
-              "description": "ツナとマヨネーズのまろやかな具。",
+              "description": "ツナとマヨネーズのまろやかな具。ご飯は一個あたり約100g。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -74,7 +74,7 @@
               "id": "convenience-store-1-curated-1",
               "name": "昆布おにぎり",
               "price": 148,
-              "description": "甘辛い昆布を包んだ手軽な一個。",
+              "description": "甘辛い昆布を包んだ手軽な一個。ご飯は一個あたり約100g。",
               "recommended": true,
               "kind": "food",
               "recommendationGroup": "main"
@@ -319,7 +319,7 @@
               "id": "convenience-store-2-curated-3",
               "name": "高菜明太おにぎり",
               "price": 198,
-              "description": "高菜と明太風の具材を包んだ一個。",
+              "description": "高菜と明太風の具材を包んだ一個。ご飯は一個あたり約100g。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -529,7 +529,7 @@
               "id": "convenience-store-3-original-1",
               "name": "鮭ほぐしと野沢菜のおにぎり",
               "price": 198,
-              "description": "鮭と刻んだ野沢菜を合わせたおにぎり。",
+              "description": "鮭と刻んだ野沢菜を合わせたおにぎり。ご飯は一個あたり約100g。",
               "kind": "food",
               "recommendationGroup": "main",
               "recommended": true
@@ -555,8 +555,8 @@
             {
               "id": "convenience-store-3-staple-1",
               "name": "鮭おにぎり",
-              "price": 168,
-              "description": "塩鮭のほぐし身を包んだ定番おにぎり。",
+              "price": 188,
+              "description": "塩鮭のほぐし身を包んだ定番おにぎり。ご飯は一個あたり約100g。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -565,7 +565,7 @@
               "id": "convenience-store-3-staple-2",
               "name": "高菜明太おにぎり",
               "price": 198,
-              "description": "高菜と明太風の具材を包んだ一個。",
+              "description": "高菜と明太風の具材を包んだ一個。ご飯は一個あたり約100g。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -573,8 +573,8 @@
             {
               "id": "convenience-store-3-staple-3",
               "name": "ツナマヨおにぎり",
-              "price": 158,
-              "description": "ツナとマヨネーズのまろやかな具。",
+              "price": 168,
+              "description": "ツナとマヨネーズのまろやかな具。ご飯は一個あたり約100g。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"

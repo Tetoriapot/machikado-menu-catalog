@@ -808,7 +808,7 @@
             },
             {
               "name": "焼餃子 五個",
-              "price": 450,
+              "price": 350,
               "kind": "food",
               "description": "薄い皮で包んだ、野菜多めの焼餃子。",
               "recommendationGroup": "side",
@@ -900,7 +900,7 @@
             },
             {
               "name": "瓶ビール",
-              "price": 450,
+              "price": 550,
               "kind": "drink",
               "description": "中瓶一本（500ml）に小さなグラスを添える。",
               "recommendationGroup": "drink",
@@ -1040,7 +1040,7 @@
             },
             {
               "name": "焼餃子 五個",
-              "price": 450,
+              "price": 350,
               "kind": "food",
               "description": "薄い皮で包んだ、野菜多めの焼餃子。",
               "recommendationGroup": "side",
@@ -1132,7 +1132,7 @@
             },
             {
               "name": "瓶ビール",
-              "price": 450,
+              "price": 550,
               "kind": "drink",
               "description": "中瓶一本（500ml）に小さなグラスを添える。",
               "recommendationGroup": "drink",
@@ -1272,7 +1272,7 @@
             },
             {
               "name": "焼餃子 五個",
-              "price": 450,
+              "price": 350,
               "kind": "food",
               "description": "薄い皮で包んだ、野菜多めの焼餃子。",
               "recommendationGroup": "side",
@@ -1365,7 +1365,7 @@
             },
             {
               "name": "瓶ビール",
-              "price": 450,
+              "price": 550,
               "kind": "drink",
               "description": "中瓶一本（500ml）に小さなグラスを添える。",
               "recommendationGroup": "drink",

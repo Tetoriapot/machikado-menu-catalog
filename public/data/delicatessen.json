@@ -60,7 +60,7 @@
               "name": "ハムとライ麦パン",
               "price": 20,
               "kind": "food",
-              "description": "ハムをライ麦パンに。",
+              "description": "ライ麦パンにハム二オンス（約57g）を挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-1-item-2",
               "recommended": false
@@ -69,7 +69,7 @@
               "name": "ローストビーフサンド",
               "price": 30,
               "kind": "food",
-              "description": "焼いた牛肉を挟む。",
+              "description": "ローストビーフ二オンス（約57g）をパンに挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-1-item-3",
               "recommended": false
@@ -78,7 +78,7 @@
               "name": "チーズとピクルスサンド",
               "price": 20,
               "kind": "food",
-              "description": "チーズと酢漬けを挟む。",
+              "description": "チーズ一オンス（約28g）とピクルスを挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-1-item-4",
               "recommended": false
@@ -180,7 +180,7 @@
               "name": "レモンジンジャーの瓶飲料",
               "price": 10,
               "kind": "drink",
-              "description": "柑橘と生姜の飲料。",
+              "description": "柑橘と生姜の飲料。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-1-signature-3",
               "recommended": true
@@ -189,7 +189,7 @@
               "name": "瓶のジンジャーエール",
               "price": 10,
               "kind": "drink",
-              "description": "生姜風味の炭酸。",
+              "description": "生姜風味の炭酸。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-1-item-13",
               "recommended": false
@@ -198,7 +198,7 @@
               "name": "瓶ソーダ水",
               "price": 5,
               "kind": "drink",
-              "description": "無糖の炭酸水。",
+              "description": "無糖の炭酸水。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-1-item-14",
               "recommended": false
@@ -297,7 +297,7 @@
               "name": "ハムとライ麦パン",
               "price": 20,
               "kind": "food",
-              "description": "ハムをライ麦パンに。",
+              "description": "ライ麦パンにハム二オンス（約57g）を挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-2-item-2",
               "recommended": false
@@ -306,7 +306,7 @@
               "name": "ローストビーフサンド",
               "price": 30,
               "kind": "food",
-              "description": "焼いた牛肉を挟む。",
+              "description": "ローストビーフ二オンス（約57g）をパンに挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-2-item-3",
               "recommended": false
@@ -315,7 +315,7 @@
               "name": "チーズとピクルスサンド",
               "price": 20,
               "kind": "food",
-              "description": "チーズと酢漬けを挟む。",
+              "description": "チーズ一オンス（約28g）とピクルスを挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-2-item-4",
               "recommended": false
@@ -426,7 +426,7 @@
               "name": "瓶のジンジャーエール",
               "price": 10,
               "kind": "drink",
-              "description": "生姜風味の炭酸。",
+              "description": "生姜風味の炭酸。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-2-item-13",
               "recommended": false
@@ -435,7 +435,7 @@
               "name": "瓶ソーダ水",
               "price": 5,
               "kind": "drink",
-              "description": "無糖の炭酸水。",
+              "description": "無糖の炭酸水。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-2-item-14",
               "recommended": false
@@ -534,7 +534,7 @@
               "name": "ハムとライ麦パン",
               "price": 20,
               "kind": "food",
-              "description": "ハムをライ麦パンに。",
+              "description": "ライ麦パンにハム二オンス（約57g）を挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-3-item-2",
               "recommended": false
@@ -543,7 +543,7 @@
               "name": "ローストビーフサンド",
               "price": 30,
               "kind": "food",
-              "description": "焼いた牛肉を挟む。",
+              "description": "ローストビーフ二オンス（約57g）をパンに挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-3-item-3",
               "recommended": false
@@ -552,7 +552,7 @@
               "name": "チーズとピクルスサンド",
               "price": 20,
               "kind": "food",
-              "description": "チーズと酢漬けを挟む。",
+              "description": "チーズ一オンス（約28g）とピクルスを挟んだ一人前。",
               "recommendationGroup": "main",
               "id": "delicatessen-america-1920s-3-item-4",
               "recommended": false
@@ -663,7 +663,7 @@
               "name": "瓶のジンジャーエール",
               "price": 10,
               "kind": "drink",
-              "description": "生姜風味の炭酸。",
+              "description": "生姜風味の炭酸。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-3-item-13",
               "recommended": false
@@ -672,7 +672,7 @@
               "name": "瓶ソーダ水",
               "price": 5,
               "kind": "drink",
-              "description": "無糖の炭酸水。",
+              "description": "無糖の炭酸水。一本6.5米液量オンス（約192ml）。瓶代込み。",
               "recommendationGroup": "drink",
               "id": "delicatessen-america-1920s-3-item-14",
               "recommended": false

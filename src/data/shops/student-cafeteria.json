@@ -29,7 +29,7 @@
               "id": "student-cafeteria-1-item-1",
               "name": "日替わり定食",
               "price": 480,
-              "description": "主菜と小鉢、ご飯、味噌汁。",
+              "description": "日替わりの主菜と小鉢、ご飯200g、味噌汁。",
               "recommended": true,
               "kind": "food",
               "recommendationGroup": "main"
@@ -38,7 +38,7 @@
               "id": "student-cafeteria-1-item-2",
               "name": "唐揚げ定食",
               "price": 520,
-              "description": "鶏唐揚げとたっぷりキャベツ。",
+              "description": "鶏の唐揚げ四個にキャベツを添え、ご飯200gを付ける。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -218,7 +218,7 @@
               "id": "student-cafeteria-1-editorial-2",
               "name": "豆腐ハンバーグのおろし定食",
               "price": 650,
-              "description": "豆腐入りの主菜に大根おろし、ご飯と味噌汁。",
+              "description": "豆腐入りの主菜に大根おろし、ご飯200gと味噌汁。",
               "kind": "food",
               "recommendationGroup": "main",
               "recommended": false
@@ -265,7 +265,7 @@
               "id": "student-cafeteria-2-item-1",
               "name": "鯖味噌定食",
               "price": 620,
-              "description": "鯖の味噌煮とご飯、小鉢。",
+              "description": "鯖の味噌煮とご飯200g、小鉢。",
               "recommended": true,
               "kind": "food",
               "recommendationGroup": "main"
@@ -274,7 +274,7 @@
               "id": "student-cafeteria-2-curated-1",
               "name": "鶏と野菜の塩麹定食",
               "price": 620,
-              "description": "塩麹に漬けた鶏肉と蒸し野菜。",
+              "description": "塩麹に漬けた鶏肉と蒸し野菜。ご飯200g付き。",
               "recommended": true,
               "kind": "food",
               "recommendationGroup": "main"
@@ -511,7 +511,7 @@
               "id": "student-cafeteria-3-original-2",
               "name": "白身魚の甘酢あん定食",
               "price": 560,
-              "description": "魚の揚げ物に野菜の甘酢あんをかける。",
+              "description": "魚の揚げ物に野菜の甘酢あんをかける。ご飯200g付き。",
               "kind": "food",
               "recommendationGroup": "main",
               "recommended": false
@@ -520,7 +520,7 @@
               "id": "student-cafeteria-3-original-3",
               "name": "厚揚げと豚肉の味噌炒め定食",
               "price": 540,
-              "description": "厚揚げと豚肉を炒めた主菜にご飯と汁物。",
+              "description": "厚揚げと豚肉を炒めた主菜にご飯200gと汁物。",
               "kind": "food",
               "recommendationGroup": "main",
               "recommended": false
@@ -529,7 +529,7 @@
               "id": "student-cafeteria-3-staple-1",
               "name": "日替わり定食",
               "price": 480,
-              "description": "主菜と小鉢、ご飯、味噌汁。",
+              "description": "日替わりの主菜と小鉢、ご飯200g、味噌汁。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"
@@ -547,7 +547,7 @@
               "id": "student-cafeteria-3-staple-3",
               "name": "唐揚げ定食",
               "price": 520,
-              "description": "鶏唐揚げとたっぷりキャベツ。",
+              "description": "鶏の唐揚げ四個にキャベツを添え、ご飯200gを付ける。",
               "recommended": false,
               "kind": "food",
               "recommendationGroup": "main"

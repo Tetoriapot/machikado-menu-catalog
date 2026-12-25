@@ -150,7 +150,7 @@
             {
               "id": "supermarket-1-review-20261001-1",
               "name": "家計用ブレンド米 5kg",
-              "price": 2880,
+              "price": 2480,
               "kind": "goods",
               "description": "国産うるち米を混ぜた精米5kg一袋。銘柄指定のない普段炊き用。",
               "recommendationGroup": "goods"
@@ -308,7 +308,7 @@
             {
               "id": "supermarket-2-curated-2",
               "name": "少量の豚挽肉 100g",
-              "price": 138,
+              "price": 158,
               "description": "一人分に使いやすい豚挽肉。加熱調理前の正味100g入り一パック。",
               "recommended": false,
               "kind": "food",

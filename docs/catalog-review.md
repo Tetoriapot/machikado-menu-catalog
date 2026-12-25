@@ -2,7 +2,34 @@
 
 最終点検：2026-12-26。価格は創作・TRPG用の設定であり、実店舗の見積りではない。現代の価格例は参照日・適用日・地域・分量を確認する。歴史設定は1998年／1968年／1890年／1926年を維持し、現代の物価上昇率を一律に掛けない。
 
-## 2026-12-26の追加点検
+## 2026-12-26の再点検
+
+同日の初回点検で未確認だった商品を中心に、55店舗の265項目を38件の資料と照合した。店舗ごとに商品IDを1件と数え、同種・同単位で価格を比較できた21項目、条件の違う商品や別の年の価格を参考にした229項目、分量や換算だけを確認した15項目に分けた。全6,669項目の実売価格を確認したわけではない。
+
+32店舗の105項目を修正した。価格変更は次の13項目で、同じ商品を扱う店舗も個別に数えた。昭和の定食屋3店では価格注記も修正した。[再点検の台帳](reviews/2026-12-26_followup.json)に参照日、資料ごとの単位、商品ID、変更前後の値と判断理由を記録した。
+
+| 店舗・商品 | 変更前 → 変更後 | 判断の根拠 |
+| --- | --- | --- |
+| 食品館 ひだまり野の家計用ブレンド米5kg | 2,880円 → 2,480円 | [農林水産省の週次集計](https://www.maff.go.jp/j/nousan/kokumotu/ksppos.pdf#page=2)で12月14〜20日のブレンド米等は税込5kgあたり2,476円。従来の設定が銘柄米の平均2,783円を上回っていた。原表は随時更新されるため、参照時のファイルのハッシュ値も保存した。 |
+| まる葉ストアの豚挽肉100g | 138円 → 158円 | [西友の国産解凍品](https://netsuper.rakuten.co.jp/seiyu/search/320269/)は180gで税込289円。100g換算で約161円になる。小分けの価格を見直した。 |
+| 灯の駅前店の鮭、ツナマヨおにぎり | 鮭168円 → 188円、ツナマヨ158円 → 168円 | [ローソンの販売例](https://www.lawson.co.jp/recommend/original/rice/index.html)では胡麻さけ171円、炙り熟成紅鮭211円、シーチキンマヨネーズ171円。価格帯が「普通」の駅前店だけを調整した。 |
+| 平成のラーメン店3店の瓶ビール中瓶 | 450円 → 550円 | 1998年、飲食店の500ml中瓶は[仙台市の年平均](https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h11-01/documents/h11_10.pdf#page=6)が543円、[大牟田市の年平均](https://www.city.omuta.lg.jp/kiji0033991/5_3991_164_archive_TOKEI_H10.pdf#page=148)が590円。 |
+| 同3店の焼餃子五個 | 450円 → 350円 | [喜伝の1998年の出店資料](https://hd.kourakuen.co.jp/storage/ir/attachment/kiden.pdf#page=2)では180円。[新潟市の焼きぎょうざ](https://www.pref.niigata.lg.jp/uploaded/attachment/3840.pdf#page=13)は1995年に411円、2000年に406円。いずれも個数が不明のため、五個350円は創作用の設定とした。 |
+| 英国の文具店3店の封蝋一本 | 4d → 2d | [1887年1月の文具業界誌](https://www.blt19.co.uk/wp-content/uploads/2016/05/STR-Jan_1887.pdf#page=8)に一本1d・2d・3dの例がある。箱詰めの価格とは分けた。 |
+
+### 分量の根拠と据え置いた価格
+
+- [大阪屋ショップ](https://netsuper.rakuten.co.jp/ohsakaya/search/1901/)の大玉ミックス卵6個は税込213円。架空店の混合サイズ6個188円は、[農林水産省の調査](https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-73.pdf)の10個314円を6個に換算した188.4円に近いため維持した。[豚こま肉](https://netsuper.rakuten.co.jp/seiyu/search/210029/)と[鶏もも肉](https://netsuper.rakuten.co.jp/seiyu/search/320273/?page=1)は産地と重量をそろえて比較できるか確認した。[牛乳1L](https://www.topvalu.net/items/detail/4549414708639/)と[200ml](https://www.sej.co.jp/products/a/item/210365/)も別々に比較した。
+- 無洗米は[森ファームの1kg袋](https://morifarm.shop-pro.jp/?pid=122808405)が税込659円、[西友の2kg袋](https://netsuper.rakuten.co.jp/seiyu/search/100562/)が税込1,608円で1kgあたり804円。直販とスーパーでは銘柄や売り方が違う。架空店の1kg袋は780円を維持した。精米前の玄米1kgを基準とする価格は比較から除いた。
+- [敬和学園大学の7月21日以降のメニュー](https://www.keiwa-c.ac.jp/regional/facilityuse/cafeteria/)と[日本大学工学部の2025年11月改定版](https://www.ce.nihon-u.ac.jp/student/pdf/R7_11gakusyoku_menu.pdf)を比較した。かけうどんは順に390円と280円。架空の学食は280〜310円を維持した。唐揚げ四個は日本大学の提供例、ご飯200gは[愛知工科大学の普通盛り](https://www.aut.ac.jp/cms/wp-content/uploads/2026/03/menu_202604.pdf#page=4)を参考にした。おにぎりのご飯約100gは、既存商品と[農林水産省の料理例](https://www.maff.go.jp/j/balance_guide/b_report/attach/pdf/index-8.pdf#page=5)を参考にした設定で、実在商品の実測値ではない。
+- [ビッグエコー守谷店](https://big-echo.jp/shop_info/%E3%83%93%E3%83%83%E3%82%B0%E3%82%A8%E3%82%B3%E3%83%BC%E5%AE%88%E8%B0%B7%E5%BA%97)は一人30分の室料、[マンボー錦糸町店](https://www.manboo.co.jp/stores/nr_kinshicho.php)は平日会員の基本30分、延長10分、3時間・6時間の料金を参照した。会員区分やパックへの自動切替などの違いを考慮し、架空店の料金と注文条件を維持した。
+- [早稲田の学生街の記録](https://www.waseda.jp/inst/weekly/feature/2026/10/19/147352/)や[新宿の大衆食堂の事例](https://www.seiei.or.jp/advice/doukou1998/014.html)では、同じ定食のご飯の重量までは分からない。昭和の定食屋では、既存の大盛り料金でご飯が180gから280gに増える設定にした。平成の生ビールは中ジョッキ一杯につき泡を除いて約300mlとした。
+- 英国の焼き菓子は[製パン・製菓書の第79項](https://foodsofengland.info/book1890breadassistant.html)にある一枚½dの別のビスケットを参考に枚数を設定した。[1894年の特売広告](https://atom.petworthsociety.co.uk/uploads/magazines/June_1988_No_052.pdf#page=13)の混合煮飴と小袋の価格は直接比較できない。
+- [1926年3月の米国のデリの広告](https://oregonnews.uoregon.edu/lccn/sn96088115/1926-03-25/ed-1/seq-3.pdf)ではローストビーフ1ポンド55セント、ポテトサラダ1米液量パイント25セント。サラダの密度は不明なので、重さで売る113gの価格には換算しなかった。[同年10月の板チョコの広告](https://www.buchananlibrary.org/files/839585c2a/1926-10-08_BCR.pdf#page=3)は食料品店のまとめ売りで、映画館の価格は分からない。瓶飲料は[当時の瓶の例](https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle)を参考に一本約192mlとした。
+
+次回は、1890年の英国で同じ包装の菓子・文具、1926年の米国の映画館売店と重量売りの惣菜、昭和・平成の店内メニューで重量を明記した例を優先する。現代はスーパーで扱う1kgの無洗米、サイズを限定しない卵6個、産地と量の合う精肉、学食の麺量が引き続き確認対象となる。
+
+## 2026-12-26の初回点検
 
 全315店舗、延べ6,664項目を点検した。変更対象は92店舗。既存305項目を修正し、時間料金を5件追加した。うち20店舗では基本情報も修正した。現在は延べ6,669項目で、現代4,122、平成636、昭和636、英国636、米国639項目。既存の店舗・商品ID、保存形式、通貨は維持した。[変更台帳](reviews/2026-12-26.json)に変更前後の値、判断理由、価格を比較した商品のIDを記録した。
 
