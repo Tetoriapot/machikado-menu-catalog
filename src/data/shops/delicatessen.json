@@ -169,6 +169,15 @@
               "recommendationGroup": "goods",
               "id": "delicatessen-america-1920s-1-item-12",
               "recommended": false
+            },
+            {
+              "id": "delicatessen-america-1920s-1-review-20270102-1",
+              "name": "ローストビーフ 一ポンド",
+              "price": 55,
+              "description": "焼いた牛のリブロースを薄切りにして紙で包む。肉だけで一ポンド（約454g）。パンは別売り。",
+              "recommended": false,
+              "kind": "food",
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -406,6 +415,15 @@
               "recommendationGroup": "goods",
               "id": "delicatessen-america-1920s-2-item-12",
               "recommended": false
+            },
+            {
+              "id": "delicatessen-america-1920s-2-review-20270102-1",
+              "name": "クラブサラダ 一パイント",
+              "price": 25,
+              "description": "刻み野菜を和えた惣菜。持ち帰り容器一つに一米液量パイント（約473ml）入り。容器代込み。",
+              "recommended": false,
+              "kind": "food",
+              "recommendationGroup": "side"
             }
           ]
         },
@@ -643,6 +661,15 @@
               "recommendationGroup": "goods",
               "id": "delicatessen-america-1920s-3-item-12",
               "recommended": false
+            },
+            {
+              "id": "delicatessen-america-1920s-3-review-20270102-1",
+              "name": "ローストポーク 一ポンド",
+              "price": 65,
+              "description": "焼いた豚もも肉を切り分けて紙で包む。肉だけで一ポンド（約454g）。",
+              "recommended": false,
+              "kind": "food",
+              "recommendationGroup": "side"
             }
           ]
         },

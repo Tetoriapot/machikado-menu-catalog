@@ -781,7 +781,7 @@
               "name": "タンメン",
               "price": 150,
               "kind": "food",
-              "description": "炒め野菜を盛った塩味の麺。",
+              "description": "炒め野菜を盛った塩味の麺。麺はゆでる前で約150g。",
               "recommendationGroup": "main",
               "id": "chinese-showa-1-item-4",
               "recommended": false
@@ -1018,7 +1018,7 @@
               "name": "タンメン",
               "price": 150,
               "kind": "food",
-              "description": "炒め野菜を盛った塩味の麺。",
+              "description": "炒め野菜を盛った塩味の麺。麺はゆでる前で約150g。",
               "recommendationGroup": "main",
               "id": "chinese-showa-2-item-4",
               "recommended": false
@@ -1255,7 +1255,7 @@
               "name": "タンメン",
               "price": 150,
               "kind": "food",
-              "description": "炒め野菜を盛った塩味の麺。",
+              "description": "炒め野菜を盛った塩味の麺。麺はゆでる前で約150g。",
               "recommendationGroup": "main",
               "id": "chinese-showa-3-item-4",
               "recommended": false

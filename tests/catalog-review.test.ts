@@ -341,3 +341,62 @@ void test('映画館の板チョコは一枚の価格で合計し、昭和のパ
     for (const weight of ['約90g', '約80g', '約95g']) assert.ok(menuPlainText(bread).includes(weight));
   }
 });
+
+void test('映画館の入場券とオイルは商品予算・おすすめから外し、選択した分だけ会計に加える', () => {
+  const summaries: ShopSummary[] = JSON.parse(readFileSync('src/data/generated-index.json', 'utf8')).shops;
+  for (const shop of shops.filter(s => s.category === 'cinema')) {
+    const summary = summaries.find(s => s.id === shop.id)!;
+    const modern = shop.era === 'modern';
+    const charges = items(shop).filter(i => i.kind === (modern ? 'addon' : 'fee'));
+    const prices = modern ? [50] : shop.id.endsWith('-3') ? [40, 10, 50, 15] : [20, 35, 10];
+    assert.deepEqual(charges.map(i => i.price), prices);
+    assert.deepEqual(recommendItems(charges), []);
+    for (const charge of charges) {
+      const section = shop.menuSections.findIndex(t => t.items.includes(charge));
+      assert.equal(kindOf(shop, section, charge), charge.kind);
+      assert.equal(matchingItems(summary, charge.name)[0]?.id, charge.id);
+      assert.ok(!matchingItems(summary, charge.name, '100').some(i => i.id === charge.id));
+    }
+    const snack = items(shop).find(i => i.name === (modern ? 'ハーフポップコーン L' : '板チョコレート'))!;
+    const doc = toMenuDocument(shop, { itemIds: [charges[0].id, snack.id] });
+    if (modern) {
+      assert.equal(menuTotal(doc), shop.id === 'cinema-2' ? 770 : 700);
+      assert.match(menuPlainText(doc), /10ml/);
+      const pair = items(shop).find(i => i.name === 'ペアセット');
+      if (pair) {
+        assert.match(pair.description, /ハーフポップコーンL.*Mサイズ二杯/);
+        assert.equal(menuTotal(toMenuDocument(shop, { itemIds: [pair.id] })), 1280);
+      }
+    } else {
+      assert.equal(menuTotal(doc), prices[0] + 5);
+      assert.match(menuPlainText(doc), /\$0\.05/);
+      assert.match(menuPlainText(doc), /窓口で一人一枚/);
+      assert.equal(items(shop).find(i => i.name === '上映プログラム')!.kind, 'goods');
+    }
+  }
+});
+
+void test('米国デリの重量と容量、昭和の麺の調理段階と大盛りの料金を区別する', () => {
+  for (const [shopId, name, price, quantity] of [
+    ['delicatessen-america-1920s-1', 'ローストビーフ 一ポンド', 55, /約454g/],
+    ['delicatessen-america-1920s-2', 'クラブサラダ 一パイント', 25, /米液量パイント.*約473ml/],
+    ['delicatessen-america-1920s-3', 'ローストポーク 一ポンド', 65, /約454g/],
+    ['soba-showa-1', 'もりそば', 70, /ゆで上がりで約250g/],
+    ['udon-showa-2', 'きつねうどん', 90, /ゆで上がりで約270g/],
+    ['chinese-showa-3', 'タンメン', 150, /ゆでる前で約150g/],
+  ] as const) {
+    const shop = shops.find(s => s.id === shopId)!;
+    const item = items(shop).find(i => i.name === name)!;
+    const doc = toMenuDocument(shop, { itemIds: [item.id] });
+    assert.match(menuPlainText(doc), quantity);
+    assert.equal(menuTotal(doc), price);
+  }
+  for (const shop of shops.filter(s => s.era === 'showa' && s.category === 'ramen')) {
+    const meal = items(shop).find(i => i.name === '醤油ラーメン')!;
+    const extra = items(shop).find(i => i.name === '麺大盛り')!;
+    assert.match(meal.description, /ゆでる前.*150g/);
+    assert.match(extra.description, /75g.*225g/);
+    assert.equal(extra.kind, 'addon');
+    assert.equal(menuTotal(toMenuDocument(shop, { itemIds: [meal.id, extra.id] })), 110);
+  }
+});

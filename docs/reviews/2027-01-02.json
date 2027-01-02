@@ -1,0 +1,2407 @@
+{
+  "date": "2027-01-02",
+  "baselineCommit": "f6b92961f9c2193e4f80d72c8e581fb78c230551",
+  "before": {
+    "shops": 315,
+    "items": 6669
+  },
+  "after": {
+    "shops": 315,
+    "items": 6686
+  },
+  "baselineItemIdsSha256": "b2e4fa945032bf39fb2a0e62405a76a3c11cbda6213812e23477e7e091cb6fd7",
+  "baselineShopIdsSha256": "54343faff3deb2d1f92d18bb0871357e3be41216dac2fe4113e3e012e3c3939e",
+  "summary": {
+    "editedItems": 34,
+    "priceChanges": 2,
+    "addedItems": 17,
+    "editedShops": 21,
+    "checkedItems": 75,
+    "checkedShops": 24,
+    "byBasis": {
+      "reference": 39,
+      "comparable": 3,
+      "context": 6,
+      "portion": 21,
+      "same-year": 6
+    }
+  },
+  "byEra": {
+    "modern": {
+      "shops": 195,
+      "items": 4126
+    },
+    "showa": {
+      "shops": 30,
+      "items": 636
+    },
+    "victorian": {
+      "shops": 30,
+      "items": 636
+    },
+    "america-1920s": {
+      "shops": 30,
+      "items": 652
+    },
+    "heisei": {
+      "shops": 30,
+      "items": 636
+    }
+  },
+  "scope": "前回の保留分と、照合の記録が少ない現代の映画館・昭和の麺類を優先。checksは既存品のみで、入場券や量り売りなど新規項目はadditionsに別記。全店の構造検査と資料照合を分けた。",
+  "basisDefinitions": {
+    "comparable": "同じ商品・呼称サイズを現代の公式メニューで比較。量や店舗差は残る。",
+    "same-year": "設定年の価格統計と同じ種類の料理一杯を比較。分量は別途判断。",
+    "portion": "近接年の調査を参考に分量だけを設定。",
+    "reference": "提供条件や組み合わせが異なる資料を参照。",
+    "context": "関連資料に該当商品の価格なし。入場料との区別だけを確認。"
+  },
+  "sources": [
+    {
+      "id": "eugene26",
+      "name": "Morning Register, 1926-03-25, p.3（オレゴン大学所蔵）",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088115/1926-03-25/ed-1/seq-3.pdf",
+      "area": "米国オレゴン州ユージーン",
+      "period": "1926-03-25",
+      "observed": "紙面右上のMcDonald Theatreの通常料金は昼20、夜35、子ども10セント。右下のCentral Marketの惣菜部は調理済みの牛リブローストが1ポンド55セント、豚もも肉のローストが同65セント。クラブサラダとポテトサラダは各1パイント25セント。原紙画像で確認。",
+      "limits": "精肉部の生肉価格と区別。パイントは架空店では米液量パイントとする。他都市の実売額、サラダの重さ、年齢区分、売店の値札は未確認。",
+      "sha256": "8ebd45b6fa90920e2dfb3d8ea282cb283011c8866bb2b12898ad9f77b34e7842",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "iowa26",
+      "name": "The Daily Iowan, 1926-02-28, p.4（アイオワ大学所蔵）",
+      "url": "https://dailyiowan.lib.uiowa.edu/DI/1926/di1926-02-28.pdf#page=4",
+      "area": "米国アイオワ州アイオワシティ",
+      "period": "1926-02-28",
+      "observed": "上映広告の抽出本文で、平日午後は大人40・子ども10セント、日曜午後と夜は大人50・子ども15セントと確認。",
+      "limits": "紙面画像は未確認。別の劇場の広告と区別。架空店では日曜以外の昼を月〜土、夜は全曜日と定めた。開始時刻と子どもの年齢は史料から特定できない。",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "noodles65",
+      "name": "平山昌子「外食に関する研究（その1）」栄養学雑誌29巻4号（1971年）pp.168–176、表1・表2",
+      "url": "https://www.jstage.jst.go.jp/article/eiyogakuzashi1941/29/4/29_4_168/_pdf",
+      "area": "東京都杉並区・新宿区、神奈川県小田原市",
+      "period": "1965-05〜1966-10",
+      "observed": "表の画像を確認。ゆでめんの重量は、もりそば260・199・274g、かけそば273・270g、たぬきそば292・245g、月見そば260g、きつねうどん260・280g。中華そばの麺は調理前に換算して148・182・155g、タンメンは151g。",
+      "limits": "1968年の調査ではない。重量は麺のみ。ゆでた状態と調理前の換算値を混ぜず、分量の参考に限った。",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "tokyo68",
+      "name": "総務省統計局「主要品目の東京都区部小売価格」",
+      "url": "https://www.stat.go.jp/data/kouri/doukou/zuhyou/kubu_chouki.xls",
+      "catalogUrl": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "area": "東京都区部",
+      "period": "1968年",
+      "observed": "再取得した原表のSHA-256が2026-12-26の台帳のtokyo-1968-1998と一致。前回の読取値はかけうどん並一杯63.8円、中華そば一杯76.9円、ビール大瓶633ml一本126円。",
+      "limits": "大瓶の小売額から、食堂の中瓶500mlの値段は決められない。麺の分量は別資料を使う。",
+      "sha256": "94875f9c3bea88a2c43372d90c78894fc8034eaea1691e853c6c065a0faeb920",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "ike",
+      "name": "池袋HUMAXシネマズ フードメニュー",
+      "url": "https://humax-cinema.co.jp/ikebukuro/food",
+      "area": "東京都豊島区",
+      "period": "参照時の掲載例。適用開始日未確認",
+      "observed": "ポップコーンM 550円、ハーフ＆ハーフL 650円。Mとドリンク一杯880円、Lと二杯1,260円。冷たいドリンクの例は400円。バター風味オイル10mlの追加は50円。",
+      "limits": "カップの容量やセットで選べる味は各店で違う。",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "narita",
+      "name": "成田HUMAXシネマズ フードメニュー",
+      "url": "https://humax-cinema.co.jp/narita/food",
+      "area": "千葉県成田市",
+      "period": "参照時の掲載例。適用開始日未確認",
+      "observed": "ハーフ＆ハーフL 650円。バターしょうゆM 550円、バター風味オイルの追加は10mlで50円。Mとドリンクバー950円、Lとドリンクバー二人分1,500円。",
+      "limits": "ドリンクバーのセットは杯数が決まったセットの直接比較から除外。",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "sanko",
+      "name": "セントラルシネマ三光 フードメニュー（1ページ）",
+      "url": "https://www.mcc-9.jp/mcc9/wp-content/uploads/2026/01/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E8%A1%A8-%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC-1.pdf",
+      "area": "大分県中津市",
+      "period": "参照時の掲載例。適用開始日未確認",
+      "observed": "原表の画像で税込価格を確認。塩M 470円・L 570円、キャラメルM 520円・L 620円、ハーフL 620円。飲料M 340円・L 380円。Lと飲料L二杯のセットは塩1,250円、ハーフ1,300円。",
+      "limits": "架空店のペアセットは飲料M二杯。L二杯の値段を直接当てはめない。",
+      "sha256": "edc10b27fe850ca7462bff94915a5b057e6707d83b2d9f4a1006b27cbd21f6a7",
+      "checkedAt": "2027-01-02"
+    }
+  ],
+  "checks": [
+    {
+      "shopId": "cinema-1",
+      "basis": "reference",
+      "reason": "M一杯340円と冷たい飲料400円の例を参考に、各店の350〜390円を維持。容量と銘柄は一致しない。",
+      "sources": [
+        "sanko",
+        "ike"
+      ],
+      "itemIds": [
+        "cinema-1-item-6",
+        "cinema-1-item-7",
+        "cinema-1-item-8",
+        "cinema-1-item-10"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "reference",
+      "reason": "Mの塩470〜550円、キャラメル520〜550円の例を参照。単品の味ごとの価格差を残し、480円と580円を維持。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-1-item-1",
+        "cinema-1-item-2"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "comparable",
+      "reason": "成田の同じ味・サイズの550円と一致。",
+      "sources": [
+        "narita"
+      ],
+      "itemIds": [
+        "cinema-1-curated-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "comparable",
+      "reason": "公式3館で同じ味のLは620円または650円。セットと単品の差を見直し、池袋・成田の650円を採用。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-1-item-3"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "reference",
+      "reason": "Mと飲料一杯の組み合わせを参考に、対象の飲料を明記。単品の合計は830円以上。セットは750円のまま。",
+      "sources": [
+        "ike",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-1-item-11"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "reference",
+      "reason": "実例はLと飲料二杯。各店でカップの大きさやおかわりの条件が違う。単品計1,350円以上に対して1,280円を維持。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-1-item-12"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "context",
+      "reason": "新聞の上映広告には売店の値札がない。一枚5セントは前回の架空設定を維持し、実売額は未確認。",
+      "sources": [
+        "eugene26",
+        "iowa26"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "context",
+      "reason": "入場料と冊子代を区別。広告には冊子代の記載がなく、10セントは据え置く。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-1-item-13"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "basis": "reference",
+      "reason": "サンドは肉二オンスにパンと調理代を含む。冷製ハムと豚のローストは別商品。サラダは四重量オンスで、密度不明のためパイント単価から換算しない。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-1-item-3",
+        "delicatessen-america-1920s-1-item-11",
+        "delicatessen-america-1920s-1-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-2",
+      "basis": "reference",
+      "reason": "M一杯340円と冷たい飲料400円の例を参考に、各店の350〜390円を維持。容量と銘柄は一致しない。",
+      "sources": [
+        "sanko",
+        "ike"
+      ],
+      "itemIds": [
+        "cinema-2-item-6",
+        "cinema-2-item-8",
+        "cinema-2-item-10"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-2",
+      "basis": "comparable",
+      "reason": "青幕のコーラMは390円、他の2店では350円。ハーフLの650円に同じ価格比390/350を掛け、10円単位に丸めた。720円は店ごとの価格差を残すための架空の設定。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-2-item-3"
+      ],
+      "decision": "price-changed"
+    },
+    {
+      "shopId": "cinema-2",
+      "basis": "reference",
+      "reason": "実例と味・品数が違う。単品合計1,010円と2,080円を下回り、飲み物と杯数の指定もあるため維持。",
+      "sources": [
+        "sanko",
+        "ike"
+      ],
+      "itemIds": [
+        "cinema-2-item-11",
+        "cinema-2-curated-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "context",
+      "reason": "新聞の上映広告には売店の値札がない。一枚5セントは前回の架空設定を維持し、実売額は未確認。",
+      "sources": [
+        "eugene26",
+        "iowa26"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "context",
+      "reason": "入場料と冊子代を区別。広告には冊子代の記載がなく、10セントは据え置く。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-2-item-13"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "basis": "reference",
+      "reason": "サンドは肉二オンスにパンと調理代を含む。冷製ハムと豚のローストは別商品。サラダは四重量オンスで、密度不明のためパイント単価から換算しない。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-2-item-3",
+        "delicatessen-america-1920s-2-item-11",
+        "delicatessen-america-1920s-2-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "M一杯340円と冷たい飲料400円の例を参考に、各店の350〜390円を維持。容量と銘柄は一致しない。",
+      "sources": [
+        "sanko",
+        "ike"
+      ],
+      "itemIds": [
+        "cinema-3-staple-5",
+        "cinema-3-staple-7",
+        "cinema-3-staple-8"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "Mの塩470〜550円、キャラメル520〜550円の例を参照。単品の味ごとの価格差を残し、480円と580円を維持。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-3-staple-1",
+        "cinema-3-staple-3"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "Mと飲料一杯の組み合わせを参考に、対象の飲料を明記。単品の合計は830円以上。セットは750円のまま。",
+      "sources": [
+        "ike",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-3-staple-9"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "実例はLと飲料二杯。各店でカップの大きさやおかわりの条件が違う。単品計1,350円以上に対して1,280円を維持。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-3-staple-11"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "二人用の組み合わせを参考に、この店の小袋とソーダを明記。単品合計2,000円。特製セットの同条件の実売額は不明。",
+      "sources": [
+        "ike",
+        "sanko"
+      ],
+      "itemIds": [
+        "cinema-3-original-7"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "context",
+      "reason": "新聞の上映広告には売店の値札がない。一枚5セントは前回の架空設定を維持し、実売額は未確認。",
+      "sources": [
+        "eugene26",
+        "iowa26"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "context",
+      "reason": "入場料と冊子代を区別。広告には冊子代の記載がなく、10セントは据え置く。",
+      "sources": [
+        "iowa26"
+      ],
+      "itemIds": [
+        "cinema-america-1920s-3-item-13"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "basis": "reference",
+      "reason": "サンドは肉二オンスにパンと調理代を含む。冷製ハムと豚のローストは別商品。サラダは四重量オンスで、密度不明のためパイント単価から換算しない。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemIds": [
+        "delicatessen-america-1920s-3-item-3",
+        "delicatessen-america-1920s-3-item-11",
+        "delicatessen-america-1920s-3-item-7"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺199〜274gの3例を参考に丸めた分量。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-1-item-1"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺273gと270gの例を参照。つゆは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-1-item-7"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "245gと292gの間で、同店のかけそばと同量に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-1-item-8"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺260gの例を参照。卵の重さは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-1-item-9"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "udon-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺260gと280gの中間に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "udon-showa-1-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "udon-showa-1",
+      "basis": "same-year",
+      "reason": "1968年のかけうどん並一杯63.8円に近いため60円を維持。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "udon-showa-1-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "same-year",
+      "reason": "1968年の中華そば一杯76.9円を参考に80円を維持。分量は別調査の調理前換算148〜182gを参考にした。",
+      "sources": [
+        "tokyo68",
+        "noodles65"
+      ],
+      "itemIds": [
+        "ramen-showa-1-item-1"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "portion",
+      "reason": "既存の半玉を並の150gの半分とした。調査に大盛りの価格例はない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "ramen-showa-1-item-14"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "chinese-showa-1",
+      "basis": "portion",
+      "reason": "調理前換算151gを参考にした。価格は調査年と具の量が異なるため据え置き。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "chinese-showa-1-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "ramen-showa-1-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "chinese-showa-1",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "chinese-showa-1-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "teishoku-showa-1-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺199〜274gの3例を参考に丸めた分量。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-2-item-1"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺273gと270gの例を参照。つゆは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-2-item-7"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "245gと292gの間で、同店のかけそばと同量に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-2-item-8"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺260gの例を参照。卵の重さは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-2-item-9"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "udon-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺260gと280gの中間に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "udon-showa-2-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "udon-showa-2",
+      "basis": "same-year",
+      "reason": "1968年のかけうどん並一杯63.8円に近いため60円を維持。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "udon-showa-2-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "same-year",
+      "reason": "1968年の中華そば一杯76.9円を参考に80円を維持。分量は別調査の調理前換算148〜182gを参考にした。",
+      "sources": [
+        "tokyo68",
+        "noodles65"
+      ],
+      "itemIds": [
+        "ramen-showa-2-item-1"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "portion",
+      "reason": "既存の半玉を並の150gの半分とした。調査に大盛りの価格例はない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "ramen-showa-2-item-14"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "basis": "portion",
+      "reason": "調理前換算151gを参考にした。価格は調査年と具の量が異なるため据え置き。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "chinese-showa-2-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "ramen-showa-2-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "chinese-showa-2-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "teishoku-showa-2-item-13"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺199〜274gの3例を参考に丸めた分量。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-3-item-1"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺273gと270gの例を参照。つゆは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-3-item-7"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "245gと292gの間で、同店のかけそばと同量に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-3-item-8"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺260gの例を参照。卵の重さは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "soba-showa-3-item-9"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "udon-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺260gと280gの中間に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "udon-showa-3-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "udon-showa-3",
+      "basis": "same-year",
+      "reason": "1968年のかけうどん並一杯63.8円に近いため60円を維持。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "udon-showa-3-item-1"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "same-year",
+      "reason": "1968年の中華そば一杯76.9円を参考に80円を維持。分量は別調査の調理前換算148〜182gを参考にした。",
+      "sources": [
+        "tokyo68",
+        "noodles65"
+      ],
+      "itemIds": [
+        "ramen-showa-3-item-1"
+      ],
+      "decision": "description-only"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "portion",
+      "reason": "既存の半玉を並の150gの半分とした。調査に大盛りの価格例はない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "ramen-showa-3-item-14"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "basis": "portion",
+      "reason": "調理前換算151gを参考にした。価格は調査年と具の量が異なるため据え置き。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemIds": [
+        "chinese-showa-3-item-4"
+      ],
+      "decision": "portion-only"
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "ramen-showa-3-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "chinese-showa-3-item-16"
+      ],
+      "decision": "price-retained"
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "basis": "reference",
+      "reason": "1968年の633ml大瓶の小売額126円と店内提供の500ml中瓶は条件が異なる。180円を維持し、同年の店内価格は未確認。",
+      "sources": [
+        "tokyo68"
+      ],
+      "itemIds": [
+        "teishoku-showa-3-item-13"
+      ],
+      "decision": "price-retained"
+    }
+  ],
+  "unverified": [
+    "資料照合はchecksとadditionsに記載した範囲に限る。平成・英国を含め、それ以外の商品は構造検査のみ。",
+    "1926年の映画館での菓子と冊子の実売額、広告掲載地以外の入場料・惣菜価格。",
+    "1968年の定食一食と米飯の量、店内提供のビール中瓶、調理段階をそろえた各店の麺量と価格。",
+    "現代の各館の正確なカップ容量、公式メニューの適用開始日、架空店独自のセットと同じ構成の実例。"
+  ],
+  "notCheckedInTargetCategories": [
+    {
+      "shopId": "chinese-showa-1",
+      "itemIds": [
+        "chinese-showa-1-signature-1",
+        "chinese-showa-1-item-1",
+        "chinese-showa-1-item-2",
+        "chinese-showa-1-item-3",
+        "chinese-showa-1-item-5",
+        "chinese-showa-1-item-6",
+        "chinese-showa-1-signature-2",
+        "chinese-showa-1-item-7",
+        "chinese-showa-1-item-8",
+        "chinese-showa-1-item-9",
+        "chinese-showa-1-item-10",
+        "chinese-showa-1-item-11",
+        "chinese-showa-1-item-12",
+        "chinese-showa-1-signature-3",
+        "chinese-showa-1-item-13",
+        "chinese-showa-1-item-14",
+        "chinese-showa-1-item-15",
+        "chinese-showa-1-item-17",
+        "chinese-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "itemIds": [
+        "chinese-showa-2-signature-1",
+        "chinese-showa-2-item-1",
+        "chinese-showa-2-item-2",
+        "chinese-showa-2-item-3",
+        "chinese-showa-2-item-5",
+        "chinese-showa-2-item-6",
+        "chinese-showa-2-signature-2",
+        "chinese-showa-2-item-7",
+        "chinese-showa-2-item-8",
+        "chinese-showa-2-item-9",
+        "chinese-showa-2-item-10",
+        "chinese-showa-2-item-11",
+        "chinese-showa-2-item-12",
+        "chinese-showa-2-signature-3",
+        "chinese-showa-2-item-13",
+        "chinese-showa-2-item-14",
+        "chinese-showa-2-item-15",
+        "chinese-showa-2-item-17",
+        "chinese-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "itemIds": [
+        "chinese-showa-3-signature-1",
+        "chinese-showa-3-item-1",
+        "chinese-showa-3-item-2",
+        "chinese-showa-3-item-3",
+        "chinese-showa-3-item-5",
+        "chinese-showa-3-item-6",
+        "chinese-showa-3-signature-2",
+        "chinese-showa-3-item-7",
+        "chinese-showa-3-item-8",
+        "chinese-showa-3-item-9",
+        "chinese-showa-3-item-10",
+        "chinese-showa-3-item-11",
+        "chinese-showa-3-item-12",
+        "chinese-showa-3-signature-3",
+        "chinese-showa-3-item-13",
+        "chinese-showa-3-item-14",
+        "chinese-showa-3-item-15",
+        "chinese-showa-3-item-17",
+        "chinese-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-1",
+      "itemIds": [
+        "cinema-1-item-4",
+        "cinema-1-item-5",
+        "cinema-1-item-9",
+        "cinema-1-curated-2",
+        "cinema-1-item-13",
+        "cinema-1-item-14",
+        "cinema-1-item-15",
+        "cinema-1-curated-3",
+        "cinema-1-editorial-1",
+        "cinema-1-editorial-2",
+        "cinema-1-editorial-3"
+      ]
+    },
+    {
+      "shopId": "cinema-2",
+      "itemIds": [
+        "cinema-2-item-1",
+        "cinema-2-curated-1",
+        "cinema-2-curated-2",
+        "cinema-2-item-5",
+        "cinema-2-curated-3",
+        "cinema-2-curated-4",
+        "cinema-2-curated-5",
+        "cinema-2-curated-6",
+        "cinema-2-item-13",
+        "cinema-2-curated-8",
+        "cinema-2-item-15",
+        "cinema-2-curated-9",
+        "cinema-2-editorial-1",
+        "cinema-2-editorial-2",
+        "cinema-2-editorial-3"
+      ]
+    },
+    {
+      "shopId": "cinema-3",
+      "itemIds": [
+        "cinema-3-original-1",
+        "cinema-3-original-2",
+        "cinema-3-original-3",
+        "cinema-3-staple-2",
+        "cinema-3-staple-4",
+        "cinema-3-original-4",
+        "cinema-3-original-5",
+        "cinema-3-original-6",
+        "cinema-3-staple-6",
+        "cinema-3-original-8",
+        "cinema-3-original-9",
+        "cinema-3-staple-10",
+        "cinema-3-staple-12"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "itemIds": [
+        "cinema-america-1920s-1-signature-1",
+        "cinema-america-1920s-1-item-2",
+        "cinema-america-1920s-1-item-3",
+        "cinema-america-1920s-1-item-4",
+        "cinema-america-1920s-1-item-5",
+        "cinema-america-1920s-1-item-6",
+        "cinema-america-1920s-1-signature-2",
+        "cinema-america-1920s-1-item-7",
+        "cinema-america-1920s-1-item-8",
+        "cinema-america-1920s-1-item-9",
+        "cinema-america-1920s-1-item-10",
+        "cinema-america-1920s-1-item-11",
+        "cinema-america-1920s-1-item-12",
+        "cinema-america-1920s-1-signature-3",
+        "cinema-america-1920s-1-item-14",
+        "cinema-america-1920s-1-item-15",
+        "cinema-america-1920s-1-item-16",
+        "cinema-america-1920s-1-item-17",
+        "cinema-america-1920s-1-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "itemIds": [
+        "cinema-america-1920s-2-signature-1",
+        "cinema-america-1920s-2-item-2",
+        "cinema-america-1920s-2-item-3",
+        "cinema-america-1920s-2-item-4",
+        "cinema-america-1920s-2-item-5",
+        "cinema-america-1920s-2-item-6",
+        "cinema-america-1920s-2-signature-2",
+        "cinema-america-1920s-2-item-7",
+        "cinema-america-1920s-2-item-8",
+        "cinema-america-1920s-2-item-9",
+        "cinema-america-1920s-2-item-10",
+        "cinema-america-1920s-2-item-11",
+        "cinema-america-1920s-2-item-12",
+        "cinema-america-1920s-2-signature-3",
+        "cinema-america-1920s-2-item-14",
+        "cinema-america-1920s-2-item-15",
+        "cinema-america-1920s-2-item-16",
+        "cinema-america-1920s-2-item-17",
+        "cinema-america-1920s-2-item-18"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "itemIds": [
+        "cinema-america-1920s-3-signature-1",
+        "cinema-america-1920s-3-item-2",
+        "cinema-america-1920s-3-item-3",
+        "cinema-america-1920s-3-item-4",
+        "cinema-america-1920s-3-item-5",
+        "cinema-america-1920s-3-item-6",
+        "cinema-america-1920s-3-signature-2",
+        "cinema-america-1920s-3-item-7",
+        "cinema-america-1920s-3-item-8",
+        "cinema-america-1920s-3-item-9",
+        "cinema-america-1920s-3-item-10",
+        "cinema-america-1920s-3-item-11",
+        "cinema-america-1920s-3-item-12",
+        "cinema-america-1920s-3-signature-3",
+        "cinema-america-1920s-3-item-14",
+        "cinema-america-1920s-3-item-15",
+        "cinema-america-1920s-3-item-16",
+        "cinema-america-1920s-3-item-17",
+        "cinema-america-1920s-3-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "itemIds": [
+        "delicatessen-america-1920s-1-signature-1",
+        "delicatessen-america-1920s-1-item-1",
+        "delicatessen-america-1920s-1-item-2",
+        "delicatessen-america-1920s-1-item-4",
+        "delicatessen-america-1920s-1-item-5",
+        "delicatessen-america-1920s-1-item-6",
+        "delicatessen-america-1920s-1-signature-2",
+        "delicatessen-america-1920s-1-item-8",
+        "delicatessen-america-1920s-1-item-9",
+        "delicatessen-america-1920s-1-item-10",
+        "delicatessen-america-1920s-1-item-12",
+        "delicatessen-america-1920s-1-signature-3",
+        "delicatessen-america-1920s-1-item-13",
+        "delicatessen-america-1920s-1-item-14",
+        "delicatessen-america-1920s-1-item-15",
+        "delicatessen-america-1920s-1-item-16",
+        "delicatessen-america-1920s-1-item-17",
+        "delicatessen-america-1920s-1-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "itemIds": [
+        "delicatessen-america-1920s-2-signature-1",
+        "delicatessen-america-1920s-2-item-1",
+        "delicatessen-america-1920s-2-item-2",
+        "delicatessen-america-1920s-2-item-4",
+        "delicatessen-america-1920s-2-item-5",
+        "delicatessen-america-1920s-2-item-6",
+        "delicatessen-america-1920s-2-signature-2",
+        "delicatessen-america-1920s-2-item-8",
+        "delicatessen-america-1920s-2-item-9",
+        "delicatessen-america-1920s-2-item-10",
+        "delicatessen-america-1920s-2-item-12",
+        "delicatessen-america-1920s-2-signature-3",
+        "delicatessen-america-1920s-2-item-13",
+        "delicatessen-america-1920s-2-item-14",
+        "delicatessen-america-1920s-2-item-15",
+        "delicatessen-america-1920s-2-item-16",
+        "delicatessen-america-1920s-2-item-17",
+        "delicatessen-america-1920s-2-item-18"
+      ]
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "itemIds": [
+        "delicatessen-america-1920s-3-signature-1",
+        "delicatessen-america-1920s-3-item-1",
+        "delicatessen-america-1920s-3-item-2",
+        "delicatessen-america-1920s-3-item-4",
+        "delicatessen-america-1920s-3-item-5",
+        "delicatessen-america-1920s-3-item-6",
+        "delicatessen-america-1920s-3-signature-2",
+        "delicatessen-america-1920s-3-item-8",
+        "delicatessen-america-1920s-3-item-9",
+        "delicatessen-america-1920s-3-item-10",
+        "delicatessen-america-1920s-3-item-12",
+        "delicatessen-america-1920s-3-signature-3",
+        "delicatessen-america-1920s-3-item-13",
+        "delicatessen-america-1920s-3-item-14",
+        "delicatessen-america-1920s-3-item-15",
+        "delicatessen-america-1920s-3-item-16",
+        "delicatessen-america-1920s-3-item-17",
+        "delicatessen-america-1920s-3-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "itemIds": [
+        "ramen-showa-1-signature-1",
+        "ramen-showa-1-item-2",
+        "ramen-showa-1-item-3",
+        "ramen-showa-1-item-4",
+        "ramen-showa-1-item-5",
+        "ramen-showa-1-item-6",
+        "ramen-showa-1-signature-2",
+        "ramen-showa-1-item-7",
+        "ramen-showa-1-item-8",
+        "ramen-showa-1-item-9",
+        "ramen-showa-1-item-10",
+        "ramen-showa-1-item-11",
+        "ramen-showa-1-item-12",
+        "ramen-showa-1-signature-3",
+        "ramen-showa-1-item-13",
+        "ramen-showa-1-item-15",
+        "ramen-showa-1-item-17",
+        "ramen-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "itemIds": [
+        "ramen-showa-2-signature-1",
+        "ramen-showa-2-item-2",
+        "ramen-showa-2-item-3",
+        "ramen-showa-2-item-4",
+        "ramen-showa-2-item-5",
+        "ramen-showa-2-item-6",
+        "ramen-showa-2-signature-2",
+        "ramen-showa-2-item-7",
+        "ramen-showa-2-item-8",
+        "ramen-showa-2-item-9",
+        "ramen-showa-2-item-10",
+        "ramen-showa-2-item-11",
+        "ramen-showa-2-item-12",
+        "ramen-showa-2-signature-3",
+        "ramen-showa-2-item-13",
+        "ramen-showa-2-item-15",
+        "ramen-showa-2-item-17",
+        "ramen-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "itemIds": [
+        "ramen-showa-3-signature-1",
+        "ramen-showa-3-item-2",
+        "ramen-showa-3-item-3",
+        "ramen-showa-3-item-4",
+        "ramen-showa-3-item-5",
+        "ramen-showa-3-item-6",
+        "ramen-showa-3-signature-2",
+        "ramen-showa-3-item-7",
+        "ramen-showa-3-item-8",
+        "ramen-showa-3-item-9",
+        "ramen-showa-3-item-10",
+        "ramen-showa-3-item-11",
+        "ramen-showa-3-item-12",
+        "ramen-showa-3-signature-3",
+        "ramen-showa-3-item-13",
+        "ramen-showa-3-item-15",
+        "ramen-showa-3-item-17",
+        "ramen-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "soba-showa-1",
+      "itemIds": [
+        "soba-showa-1-signature-1",
+        "soba-showa-1-item-2",
+        "soba-showa-1-item-3",
+        "soba-showa-1-item-4",
+        "soba-showa-1-item-5",
+        "soba-showa-1-item-6",
+        "soba-showa-1-signature-2",
+        "soba-showa-1-item-10",
+        "soba-showa-1-item-11",
+        "soba-showa-1-item-12",
+        "soba-showa-1-signature-3",
+        "soba-showa-1-item-13",
+        "soba-showa-1-item-14",
+        "soba-showa-1-item-15",
+        "soba-showa-1-item-16",
+        "soba-showa-1-item-17",
+        "soba-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "soba-showa-2",
+      "itemIds": [
+        "soba-showa-2-signature-1",
+        "soba-showa-2-item-2",
+        "soba-showa-2-item-3",
+        "soba-showa-2-item-4",
+        "soba-showa-2-item-5",
+        "soba-showa-2-item-6",
+        "soba-showa-2-signature-2",
+        "soba-showa-2-item-10",
+        "soba-showa-2-item-11",
+        "soba-showa-2-item-12",
+        "soba-showa-2-signature-3",
+        "soba-showa-2-item-13",
+        "soba-showa-2-item-14",
+        "soba-showa-2-item-15",
+        "soba-showa-2-item-16",
+        "soba-showa-2-item-17",
+        "soba-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "soba-showa-3",
+      "itemIds": [
+        "soba-showa-3-signature-1",
+        "soba-showa-3-item-2",
+        "soba-showa-3-item-3",
+        "soba-showa-3-item-4",
+        "soba-showa-3-item-5",
+        "soba-showa-3-item-6",
+        "soba-showa-3-signature-2",
+        "soba-showa-3-item-10",
+        "soba-showa-3-item-11",
+        "soba-showa-3-item-12",
+        "soba-showa-3-signature-3",
+        "soba-showa-3-item-13",
+        "soba-showa-3-item-14",
+        "soba-showa-3-item-15",
+        "soba-showa-3-item-16",
+        "soba-showa-3-item-17",
+        "soba-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-1",
+      "itemIds": [
+        "teishoku-showa-1-signature-1",
+        "teishoku-showa-1-item-1",
+        "teishoku-showa-1-item-2",
+        "teishoku-showa-1-item-3",
+        "teishoku-showa-1-item-4",
+        "teishoku-showa-1-item-5",
+        "teishoku-showa-1-item-6",
+        "teishoku-showa-1-review-20260914-1",
+        "teishoku-showa-1-signature-2",
+        "teishoku-showa-1-item-7",
+        "teishoku-showa-1-item-8",
+        "teishoku-showa-1-item-9",
+        "teishoku-showa-1-item-10",
+        "teishoku-showa-1-item-11",
+        "teishoku-showa-1-item-12",
+        "teishoku-showa-1-signature-3",
+        "teishoku-showa-1-item-14",
+        "teishoku-showa-1-item-15",
+        "teishoku-showa-1-item-16",
+        "teishoku-showa-1-item-17",
+        "teishoku-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-2",
+      "itemIds": [
+        "teishoku-showa-2-signature-1",
+        "teishoku-showa-2-item-1",
+        "teishoku-showa-2-item-2",
+        "teishoku-showa-2-item-3",
+        "teishoku-showa-2-item-4",
+        "teishoku-showa-2-item-5",
+        "teishoku-showa-2-item-6",
+        "teishoku-showa-2-signature-2",
+        "teishoku-showa-2-item-7",
+        "teishoku-showa-2-item-8",
+        "teishoku-showa-2-item-9",
+        "teishoku-showa-2-item-10",
+        "teishoku-showa-2-item-11",
+        "teishoku-showa-2-item-12",
+        "teishoku-showa-2-review-20260914-1",
+        "teishoku-showa-2-signature-3",
+        "teishoku-showa-2-item-14",
+        "teishoku-showa-2-item-15",
+        "teishoku-showa-2-item-16",
+        "teishoku-showa-2-item-17",
+        "teishoku-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "teishoku-showa-3",
+      "itemIds": [
+        "teishoku-showa-3-signature-1",
+        "teishoku-showa-3-item-1",
+        "teishoku-showa-3-item-2",
+        "teishoku-showa-3-item-3",
+        "teishoku-showa-3-item-4",
+        "teishoku-showa-3-item-5",
+        "teishoku-showa-3-item-6",
+        "teishoku-showa-3-review-20260914-1",
+        "teishoku-showa-3-signature-2",
+        "teishoku-showa-3-item-7",
+        "teishoku-showa-3-item-8",
+        "teishoku-showa-3-item-9",
+        "teishoku-showa-3-item-10",
+        "teishoku-showa-3-item-11",
+        "teishoku-showa-3-item-12",
+        "teishoku-showa-3-signature-3",
+        "teishoku-showa-3-item-14",
+        "teishoku-showa-3-item-15",
+        "teishoku-showa-3-item-16",
+        "teishoku-showa-3-item-17",
+        "teishoku-showa-3-item-18"
+      ]
+    },
+    {
+      "shopId": "udon-showa-1",
+      "itemIds": [
+        "udon-showa-1-signature-1",
+        "udon-showa-1-item-2",
+        "udon-showa-1-item-3",
+        "udon-showa-1-item-5",
+        "udon-showa-1-item-6",
+        "udon-showa-1-signature-2",
+        "udon-showa-1-item-7",
+        "udon-showa-1-item-8",
+        "udon-showa-1-item-9",
+        "udon-showa-1-item-10",
+        "udon-showa-1-item-11",
+        "udon-showa-1-item-12",
+        "udon-showa-1-signature-3",
+        "udon-showa-1-item-13",
+        "udon-showa-1-item-14",
+        "udon-showa-1-item-15",
+        "udon-showa-1-item-16",
+        "udon-showa-1-item-17",
+        "udon-showa-1-item-18"
+      ]
+    },
+    {
+      "shopId": "udon-showa-2",
+      "itemIds": [
+        "udon-showa-2-signature-1",
+        "udon-showa-2-item-2",
+        "udon-showa-2-item-3",
+        "udon-showa-2-item-5",
+        "udon-showa-2-item-6",
+        "udon-showa-2-signature-2",
+        "udon-showa-2-item-7",
+        "udon-showa-2-item-8",
+        "udon-showa-2-item-9",
+        "udon-showa-2-item-10",
+        "udon-showa-2-item-11",
+        "udon-showa-2-item-12",
+        "udon-showa-2-signature-3",
+        "udon-showa-2-item-13",
+        "udon-showa-2-item-14",
+        "udon-showa-2-item-15",
+        "udon-showa-2-item-16",
+        "udon-showa-2-item-17",
+        "udon-showa-2-item-18"
+      ]
+    },
+    {
+      "shopId": "udon-showa-3",
+      "itemIds": [
+        "udon-showa-3-signature-1",
+        "udon-showa-3-item-2",
+        "udon-showa-3-item-3",
+        "udon-showa-3-item-5",
+        "udon-showa-3-item-6",
+        "udon-showa-3-signature-2",
+        "udon-showa-3-item-7",
+        "udon-showa-3-item-8",
+        "udon-showa-3-item-9",
+        "udon-showa-3-item-10",
+        "udon-showa-3-item-11",
+        "udon-showa-3-item-12",
+        "udon-showa-3-signature-3",
+        "udon-showa-3-item-13",
+        "udon-showa-3-item-14",
+        "udon-showa-3-item-15",
+        "udon-showa-3-item-16",
+        "udon-showa-3-item-17",
+        "udon-showa-3-item-18"
+      ]
+    }
+  ],
+  "previousReview": "2026-12-26_history.json",
+  "nextTargets": [
+    "1890年英国の菓子と文具、1998年日本の定食・餃子の同量の販売例。",
+    "現代の小袋商品と学食の麺量を、正味量・調理段階を明記した資料で比較。",
+    "1926年米国映画館の売店伝票・菓子の値札、デリのサンドイッチ・重量売りサラダの値札。",
+    "1968年の定食と米飯量、店内の中瓶500ml、タンメンの具と一杯の値段を併記した資料。"
+  ],
+  "changes": [
+    {
+      "shopId": "cinema-1",
+      "basis": "comparable",
+      "reason": "公式3館で同じ味のLは620円または650円。セットと単品の差を見直し、池袋・成田の650円を採用。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemId": "cinema-1-item-3",
+      "before": {
+        "price": 780,
+        "description": "塩とキャラメルの二種類。"
+      },
+      "after": {
+        "price": 650,
+        "description": "Lサイズのカップ一つに、塩味とキャラメル味を半分ずつ。"
+      }
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "reference",
+      "reason": "Mと飲料一杯の組み合わせを参考に、対象の飲料を明記。単品の合計は830円以上。セットは750円のまま。",
+      "sources": [
+        "ike",
+        "sanko"
+      ],
+      "itemId": "cinema-1-item-11",
+      "before": {
+        "description": "塩MとソフトドリンクM。"
+      },
+      "after": {
+        "description": "塩ポップコーンM一つと、ドリンク欄のMサイズ一杯のセット。"
+      }
+    },
+    {
+      "shopId": "cinema-1",
+      "basis": "reference",
+      "reason": "実例はLと飲料二杯。各店でカップの大きさやおかわりの条件が違う。単品計1,350円以上に対して1,280円を維持。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemId": "cinema-1-item-12",
+      "before": {
+        "description": "ポップコーンLとドリンク二杯。"
+      },
+      "after": {
+        "description": "ハーフポップコーンL一つと、ドリンク欄のMサイズ二杯。同じ飲み物を二杯選んでもよい。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "basis": "context",
+      "reason": "入場料と冊子代を区別。広告には冊子代の記載がなく、10セントは据え置く。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemId": "cinema-america-1920s-1-item-13",
+      "before": {
+        "description": "架空作品の解説冊子。"
+      },
+      "after": {
+        "description": "上映作品を解説した冊子一部。入場料は含まない。"
+      }
+    },
+    {
+      "shopId": "cinema-2",
+      "basis": "comparable",
+      "reason": "青幕のコーラMは390円、他の2店では350円。ハーフLの650円に同じ価格比390/350を掛け、10円単位に丸めた。720円は店ごとの価格差を残すための架空の設定。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemId": "cinema-2-item-3",
+      "before": {
+        "price": 860,
+        "description": "塩とキャラメルの二種類。"
+      },
+      "after": {
+        "price": 720,
+        "description": "Lサイズのカップ一つに、塩味とキャラメル味を半分ずつ。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "basis": "context",
+      "reason": "入場料と冊子代を区別。広告には冊子代の記載がなく、10セントは据え置く。",
+      "sources": [
+        "eugene26"
+      ],
+      "itemId": "cinema-america-1920s-2-item-13",
+      "before": {
+        "description": "架空作品の解説冊子。"
+      },
+      "after": {
+        "description": "上映作品を解説した冊子一部。入場料は含まない。"
+      }
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "Mと飲料一杯の組み合わせを参考に、対象の飲料を明記。単品の合計は830円以上。セットは750円のまま。",
+      "sources": [
+        "ike",
+        "sanko"
+      ],
+      "itemId": "cinema-3-staple-9",
+      "before": {
+        "description": "塩MとソフトドリンクM。"
+      },
+      "after": {
+        "description": "塩ポップコーンM一つと、ドリンク欄のMサイズ一杯のセット。"
+      }
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "実例はLと飲料二杯。各店でカップの大きさやおかわりの条件が違う。単品計1,350円以上に対して1,280円を維持。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "itemId": "cinema-3-staple-11",
+      "before": {
+        "description": "ポップコーンLとドリンク二杯。"
+      },
+      "after": {
+        "description": "ハーフポップコーンL一つと、ドリンク欄のMサイズ二杯。同じ飲み物を二杯選んでもよい。"
+      }
+    },
+    {
+      "shopId": "cinema-3",
+      "basis": "reference",
+      "reason": "二人用の組み合わせを参考に、この店の小袋とソーダを明記。単品合計2,000円。特製セットの同条件の実売額は不明。",
+      "sources": [
+        "ike",
+        "sanko"
+      ],
+      "itemId": "cinema-3-original-7",
+      "before": {
+        "description": "小ポップコーン二袋とソーダ二杯のセット。"
+      },
+      "after": {
+        "description": "黒糖きなこポップコーンの小袋二つと、シトラスジンジャーソーダ二杯。"
+      }
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "basis": "context",
+      "reason": "入場料と冊子代を区別。広告には冊子代の記載がなく、10セントは据え置く。",
+      "sources": [
+        "iowa26"
+      ],
+      "itemId": "cinema-america-1920s-3-item-13",
+      "before": {
+        "description": "架空作品の解説冊子。"
+      },
+      "after": {
+        "description": "上映作品を解説した冊子一部。入場料は含まない。"
+      }
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺199〜274gの3例を参考に丸めた分量。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-1-item-1",
+      "before": {
+        "description": "蕎麦の香りを楽しむ基本の一枚。"
+      },
+      "after": {
+        "description": "冷たい蕎麦を一枚。麺はゆで上がりで約250g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺273gと270gの例を参照。つゆは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-1-item-7",
+      "before": {
+        "description": "出汁の香りが立つ温かい一杯。"
+      },
+      "after": {
+        "description": "温かいだしをかけた蕎麦。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "245gと292gの間で、同店のかけそばと同量に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-1-item-8",
+      "before": {
+        "description": "揚げ玉のコクを楽しむ蕎麦。"
+      },
+      "after": {
+        "description": "揚げ玉をのせた温かい蕎麦。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺260gの例を参照。卵の重さは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-1-item-9",
+      "before": {
+        "description": "卵を落としたやさしい味。"
+      },
+      "after": {
+        "description": "温かい蕎麦に卵を一つ落とす。麺はゆで上がりで約260g。"
+      }
+    },
+    {
+      "shopId": "udon-showa-1",
+      "basis": "portion",
+      "reason": "ゆでた麺260gと280gの中間に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "udon-showa-1-item-4",
+      "before": {
+        "description": "甘く炊いた大きなお揚げ。"
+      },
+      "after": {
+        "description": "甘く炊いた大きな油揚げをのせる。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "same-year",
+      "reason": "1968年の中華そば一杯76.9円を参考に80円を維持。分量は別調査の調理前換算148〜182gを参考にした。",
+      "sources": [
+        "tokyo68",
+        "noodles65"
+      ],
+      "itemId": "ramen-showa-1-item-1",
+      "before": {
+        "description": "鶏ガラの澄んだスープと細縮れ麺。"
+      },
+      "after": {
+        "description": "鶏ガラの澄んだスープに細い縮れ麺を合わせる。並はゆでる前の麺で約150g。"
+      }
+    },
+    {
+      "shopId": "ramen-showa-1",
+      "basis": "portion",
+      "reason": "既存の半玉を並の150gの半分とした。調査に大盛りの価格例はない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "ramen-showa-1-item-14",
+      "before": {
+        "description": "麺を半玉分追加。"
+      },
+      "after": {
+        "description": "麺一杯に半玉（ゆでる前で約75g）を足す追加料金。醤油ラーメンなら合計約225g。料理代は別。"
+      }
+    },
+    {
+      "shopId": "chinese-showa-1",
+      "basis": "portion",
+      "reason": "調理前換算151gを参考にした。価格は調査年と具の量が異なるため据え置き。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "chinese-showa-1-item-4",
+      "before": {
+        "description": "炒め野菜を盛った塩味の麺。"
+      },
+      "after": {
+        "description": "炒め野菜を盛った塩味の麺。麺はゆでる前で約150g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺199〜274gの3例を参考に丸めた分量。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-2-item-1",
+      "before": {
+        "description": "蕎麦の香りを楽しむ基本の一枚。"
+      },
+      "after": {
+        "description": "冷たい蕎麦を一枚。麺はゆで上がりで約250g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺273gと270gの例を参照。つゆは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-2-item-7",
+      "before": {
+        "description": "出汁の香りが立つ温かい一杯。"
+      },
+      "after": {
+        "description": "温かいだしをかけた蕎麦。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "245gと292gの間で、同店のかけそばと同量に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-2-item-8",
+      "before": {
+        "description": "揚げ玉のコクを楽しむ蕎麦。"
+      },
+      "after": {
+        "description": "揚げ玉をのせた温かい蕎麦。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺260gの例を参照。卵の重さは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-2-item-9",
+      "before": {
+        "description": "卵を落としたやさしい味。"
+      },
+      "after": {
+        "description": "温かい蕎麦に卵を一つ落とす。麺はゆで上がりで約260g。"
+      }
+    },
+    {
+      "shopId": "udon-showa-2",
+      "basis": "portion",
+      "reason": "ゆでた麺260gと280gの中間に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "udon-showa-2-item-4",
+      "before": {
+        "description": "甘く炊いた大きなお揚げ。"
+      },
+      "after": {
+        "description": "甘く炊いた大きな油揚げをのせる。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "same-year",
+      "reason": "1968年の中華そば一杯76.9円を参考に80円を維持。分量は別調査の調理前換算148〜182gを参考にした。",
+      "sources": [
+        "tokyo68",
+        "noodles65"
+      ],
+      "itemId": "ramen-showa-2-item-1",
+      "before": {
+        "description": "鶏ガラの澄んだスープと細縮れ麺。"
+      },
+      "after": {
+        "description": "鶏ガラの澄んだスープに細い縮れ麺を合わせる。並はゆでる前の麺で約150g。"
+      }
+    },
+    {
+      "shopId": "ramen-showa-2",
+      "basis": "portion",
+      "reason": "既存の半玉を並の150gの半分とした。調査に大盛りの価格例はない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "ramen-showa-2-item-14",
+      "before": {
+        "description": "麺を半玉分追加。"
+      },
+      "after": {
+        "description": "麺一杯に半玉（ゆでる前で約75g）を足す追加料金。醤油ラーメンなら合計約225g。料理代は別。"
+      }
+    },
+    {
+      "shopId": "chinese-showa-2",
+      "basis": "portion",
+      "reason": "調理前換算151gを参考にした。価格は調査年と具の量が異なるため据え置き。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "chinese-showa-2-item-4",
+      "before": {
+        "description": "炒め野菜を盛った塩味の麺。"
+      },
+      "after": {
+        "description": "炒め野菜を盛った塩味の麺。麺はゆでる前で約150g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺199〜274gの3例を参考に丸めた分量。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-3-item-1",
+      "before": {
+        "description": "蕎麦の香りを楽しむ基本の一枚。"
+      },
+      "after": {
+        "description": "冷たい蕎麦を一枚。麺はゆで上がりで約250g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺273gと270gの例を参照。つゆは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-3-item-7",
+      "before": {
+        "description": "出汁の香りが立つ温かい一杯。"
+      },
+      "after": {
+        "description": "温かいだしをかけた蕎麦。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "245gと292gの間で、同店のかけそばと同量に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-3-item-8",
+      "before": {
+        "description": "揚げ玉のコクを楽しむ蕎麦。"
+      },
+      "after": {
+        "description": "揚げ玉をのせた温かい蕎麦。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "soba-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺260gの例を参照。卵の重さは含めない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "soba-showa-3-item-9",
+      "before": {
+        "description": "卵を落としたやさしい味。"
+      },
+      "after": {
+        "description": "温かい蕎麦に卵を一つ落とす。麺はゆで上がりで約260g。"
+      }
+    },
+    {
+      "shopId": "udon-showa-3",
+      "basis": "portion",
+      "reason": "ゆでた麺260gと280gの中間に設定。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "udon-showa-3-item-4",
+      "before": {
+        "description": "甘く炊いた大きなお揚げ。"
+      },
+      "after": {
+        "description": "甘く炊いた大きな油揚げをのせる。麺はゆで上がりで約270g。"
+      }
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "same-year",
+      "reason": "1968年の中華そば一杯76.9円を参考に80円を維持。分量は別調査の調理前換算148〜182gを参考にした。",
+      "sources": [
+        "tokyo68",
+        "noodles65"
+      ],
+      "itemId": "ramen-showa-3-item-1",
+      "before": {
+        "description": "鶏ガラの澄んだスープと細縮れ麺。"
+      },
+      "after": {
+        "description": "鶏ガラの澄んだスープに細い縮れ麺を合わせる。並はゆでる前の麺で約150g。"
+      }
+    },
+    {
+      "shopId": "ramen-showa-3",
+      "basis": "portion",
+      "reason": "既存の半玉を並の150gの半分とした。調査に大盛りの価格例はない。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "ramen-showa-3-item-14",
+      "before": {
+        "description": "麺を半玉分追加。"
+      },
+      "after": {
+        "description": "麺一杯に半玉（ゆでる前で約75g）を足す追加料金。醤油ラーメンなら合計約225g。料理代は別。"
+      }
+    },
+    {
+      "shopId": "chinese-showa-3",
+      "basis": "portion",
+      "reason": "調理前換算151gを参考にした。価格は調査年と具の量が異なるため据え置き。",
+      "sources": [
+        "noodles65"
+      ],
+      "itemId": "chinese-showa-3-item-4",
+      "before": {
+        "description": "炒め野菜を盛った塩味の麺。"
+      },
+      "after": {
+        "description": "炒め野菜を盛った塩味の麺。麺はゆでる前で約150g。"
+      }
+    }
+  ],
+  "shopChanges": [
+    {
+      "shopId": "cinema-1",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "表示価格は税込です。映画の入場料は別です。セットに含まれる飲み物は各商品の説明で確認してください。"
+      },
+      "reason": "売店と入場料の区別、セットで注文できる単位を明示。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "before": {
+        "priceNote": "1926年を想定した米ドルの架空価格。$1＝100セント。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1926年を想定した米ドルの架空価格。$1＝100セント。表示額で会計する卓用設定です。入場券は窓口で一人一枚。昼と夜の区分は上映案内で確認してください。売店の商品は別料金です。"
+      },
+      "reason": "時間帯と人数の単位を示し、入場券と売店の商品を別会計にできるようにした。",
+      "sources": [
+        "eugene26"
+      ]
+    },
+    {
+      "shopId": "cinema-2",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "表示価格は税込です。映画の入場料は別です。セットに含まれる飲み物は各商品の説明で確認してください。"
+      },
+      "reason": "売店と入場料の区別、セットで注文できる単位を明示。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "before": {
+        "priceNote": "1926年を想定した米ドルの架空価格。$1＝100セント。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1926年を想定した米ドルの架空価格。$1＝100セント。表示額で会計する卓用設定です。入場券は窓口で一人一枚。昼と夜の区分は上映案内で確認してください。売店の商品は別料金です。"
+      },
+      "reason": "時間帯と人数の単位を示し、入場券と売店の商品を別会計にできるようにした。",
+      "sources": [
+        "eugene26"
+      ]
+    },
+    {
+      "shopId": "cinema-3",
+      "before": {
+        "priceNote": null
+      },
+      "after": {
+        "priceNote": "表示価格は税込です。映画の入場料は別です。セットに含まれる飲み物は各商品の説明で確認してください。"
+      },
+      "reason": "売店と入場料の区別、セットで注文できる単位を明示。",
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ]
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "before": {
+        "priceNote": "1926年を想定した米ドルの架空価格。$1＝100セント。表示額で会計する卓用設定です。"
+      },
+      "after": {
+        "priceNote": "1926年を想定した米ドルの架空価格。$1＝100セント。表示額で会計する卓用設定です。入場券は窓口で一人一枚。昼と夜の区分は上映案内で確認してください。売店の商品は別料金です。"
+      },
+      "reason": "時間帯と人数の単位を示し、入場券と売店の商品を別会計にできるようにした。",
+      "sources": [
+        "iowa26"
+      ]
+    }
+  ],
+  "addedSections": [
+    {
+      "shopId": "cinema-america-1920s-1",
+      "sectionId": "cinema-america-1920s-1-section-admission",
+      "title": "入場券（窓口）"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "sectionId": "cinema-america-1920s-2-section-admission",
+      "title": "入場券（窓口）"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "sectionId": "cinema-america-1920s-3-section-admission",
+      "title": "入場券（窓口）"
+    }
+  ],
+  "additions": [
+    {
+      "shopId": "cinema-1",
+      "sectionId": "cinema-1-section-1",
+      "item": {
+        "id": "cinema-1-review-20270102-1",
+        "name": "バター風味オイル追加 10ml",
+        "price": 50,
+        "description": "ポップコーンにかけるオイル一回分。単品かセットのポップコーンを注文したときの追加料金。",
+        "recommended": false,
+        "kind": "addon"
+      },
+      "sources": [
+        "ike",
+        "narita"
+      ],
+      "reason": "両館のオイル10mlの追加料金を採用。単品・セットどちらでも追加できるのは架空店の設定。"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "sectionId": "cinema-america-1920s-1-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-1-review-20270102-1",
+        "name": "昼の入場券（大人）",
+        "price": 20,
+        "description": "昼の上映一回。大人一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "1926年のオレゴン州の通常料金を参照。子どもは昼夜共通とした。"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "sectionId": "cinema-america-1920s-1-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-1-review-20270102-2",
+        "name": "夜の入場券（大人）",
+        "price": 35,
+        "description": "夜の上映一回。大人一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "1926年のオレゴン州の通常料金を参照。子どもは昼夜共通とした。"
+    },
+    {
+      "shopId": "cinema-america-1920s-1",
+      "sectionId": "cinema-america-1920s-1-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-1-review-20270102-3",
+        "name": "入場券（子ども）",
+        "price": 10,
+        "description": "昼夜共通。上映一回につき子ども一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "1926年のオレゴン州の通常料金を参照。子どもは昼夜共通とした。"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-1",
+      "sectionId": "delicatessen-america-1920s-1-section-2",
+      "item": {
+        "id": "delicatessen-america-1920s-1-review-20270102-1",
+        "name": "ローストビーフ 一ポンド",
+        "price": 55,
+        "description": "焼いた牛のリブロースを薄切りにして紙で包む。肉だけで一ポンド（約454g）。パンは別売り。",
+        "recommended": false,
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "惣菜部の調理済み商品と広告の販売単位を採用。切り方、具材、包装は架空店の設定。"
+    },
+    {
+      "shopId": "cinema-2",
+      "sectionId": "cinema-2-section-1",
+      "item": {
+        "id": "cinema-2-review-20270102-1",
+        "name": "バター風味オイル追加 10ml",
+        "price": 50,
+        "description": "ポップコーンにかけるオイル一回分。単品かセットのポップコーンを注文したときの追加料金。",
+        "recommended": false,
+        "kind": "addon"
+      },
+      "sources": [
+        "ike",
+        "narita"
+      ],
+      "reason": "両館のオイル10mlの追加料金を採用。単品・セットどちらでも追加できるのは架空店の設定。"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "sectionId": "cinema-america-1920s-2-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-2-review-20270102-1",
+        "name": "昼の入場券（大人）",
+        "price": 20,
+        "description": "昼の上映一回。大人一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "1926年のオレゴン州の通常料金を参照。子どもは昼夜共通とした。"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "sectionId": "cinema-america-1920s-2-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-2-review-20270102-2",
+        "name": "夜の入場券（大人）",
+        "price": 35,
+        "description": "夜の上映一回。大人一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "1926年のオレゴン州の通常料金を参照。子どもは昼夜共通とした。"
+    },
+    {
+      "shopId": "cinema-america-1920s-2",
+      "sectionId": "cinema-america-1920s-2-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-2-review-20270102-3",
+        "name": "入場券（子ども）",
+        "price": 10,
+        "description": "昼夜共通。上映一回につき子ども一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "1926年のオレゴン州の通常料金を参照。子どもは昼夜共通とした。"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-2",
+      "sectionId": "delicatessen-america-1920s-2-section-2",
+      "item": {
+        "id": "delicatessen-america-1920s-2-review-20270102-1",
+        "name": "クラブサラダ 一パイント",
+        "price": 25,
+        "description": "刻み野菜を和えた惣菜。持ち帰り容器一つに一米液量パイント（約473ml）入り。容器代込み。",
+        "recommended": false,
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "惣菜部の調理済み商品と広告の販売単位を採用。切り方、具材、包装は架空店の設定。"
+    },
+    {
+      "shopId": "cinema-3",
+      "sectionId": "cinema-3-section-1",
+      "item": {
+        "id": "cinema-3-review-20270102-1",
+        "name": "ハーフポップコーン L",
+        "price": 650,
+        "description": "Lサイズのカップ一つに、塩味とキャラメル味を半分ずつ。",
+        "recommended": false,
+        "kind": "food",
+        "recommendationGroup": "main"
+      },
+      "sources": [
+        "ike",
+        "narita",
+        "sanko"
+      ],
+      "reason": "ペアセットに含まれるLの単品がなかった。池袋・成田の同じ味とサイズの例を採用。"
+    },
+    {
+      "shopId": "cinema-3",
+      "sectionId": "cinema-3-section-1",
+      "item": {
+        "id": "cinema-3-review-20270102-2",
+        "name": "バター風味オイル追加 10ml",
+        "price": 50,
+        "description": "ポップコーンにかけるオイル一回分。単品かセットのポップコーンを注文したときの追加料金。",
+        "recommended": false,
+        "kind": "addon"
+      },
+      "sources": [
+        "ike",
+        "narita"
+      ],
+      "reason": "両館のオイル10mlの追加料金を採用。単品・セットどちらでも追加できるのは架空店の設定。"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "sectionId": "cinema-america-1920s-3-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-3-review-20270102-1",
+        "name": "昼の入場券（月〜土・大人）",
+        "price": 40,
+        "description": "月曜から土曜の昼の上映一回。大人一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "iowa26"
+      ],
+      "reason": "1926年のアイオワ州の広告を参照。月〜土と日曜の区分は架空館の設定。"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "sectionId": "cinema-america-1920s-3-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-3-review-20270102-2",
+        "name": "昼の入場券（月〜土・子ども）",
+        "price": 10,
+        "description": "月曜から土曜の昼の上映一回。子ども一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "iowa26"
+      ],
+      "reason": "1926年のアイオワ州の広告を参照。月〜土と日曜の区分は架空館の設定。"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "sectionId": "cinema-america-1920s-3-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-3-review-20270102-3",
+        "name": "日曜昼・各日夜の入場券（大人）",
+        "price": 50,
+        "description": "日曜の昼と毎日の夜に使える券。上映一回分。大人一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "iowa26"
+      ],
+      "reason": "1926年のアイオワ州の広告を参照。月〜土と日曜の区分は架空館の設定。"
+    },
+    {
+      "shopId": "cinema-america-1920s-3",
+      "sectionId": "cinema-america-1920s-3-section-admission",
+      "item": {
+        "id": "cinema-america-1920s-3-review-20270102-4",
+        "name": "日曜昼・各日夜の入場券（子ども）",
+        "price": 15,
+        "description": "日曜の昼と毎日の夜に使える券。上映一回分。子ども一人分。",
+        "recommended": false,
+        "kind": "fee"
+      },
+      "sources": [
+        "iowa26"
+      ],
+      "reason": "1926年のアイオワ州の広告を参照。月〜土と日曜の区分は架空館の設定。"
+    },
+    {
+      "shopId": "delicatessen-america-1920s-3",
+      "sectionId": "delicatessen-america-1920s-3-section-2",
+      "item": {
+        "id": "delicatessen-america-1920s-3-review-20270102-1",
+        "name": "ローストポーク 一ポンド",
+        "price": 65,
+        "description": "焼いた豚もも肉を切り分けて紙で包む。肉だけで一ポンド（約454g）。",
+        "recommended": false,
+        "kind": "food",
+        "recommendationGroup": "side"
+      },
+      "sources": [
+        "eugene26"
+      ],
+      "reason": "惣菜部の調理済み商品と広告の販売単位を採用。切り方、具材、包装は架空店の設定。"
+    }
+  ],
+  "validation": {
+    "catalogAudit": {
+      "shops": 315,
+      "items": 6686,
+      "errors": 0,
+      "candidates": 0
+    },
+    "tests": {
+      "passed": 49,
+      "failed": 0
+    },
+    "productionBuild": "passed (TypeScript, Vite chunk size warning)",
+    "pagesPaths": [
+      "/",
+      "/machikado-menu-catalog/"
+    ],
+    "lint": {
+      "baseline": 82,
+      "current": 82,
+      "comparison": "same counts by file and rule"
+    },
+    "edgeWidths": [
+      390,
+      820,
+      1280,
+      1680
+    ],
+    "exports": [
+      "JSON",
+      "CSV",
+      "HTML",
+      "SVG",
+      "PNG"
+    ],
+    "backupRestore": "passed",
+    "malformedBackup": "passed",
+    "loadRetry": "passed"
+  }
+}

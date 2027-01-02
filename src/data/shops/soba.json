@@ -754,7 +754,7 @@
               "name": "もりそば",
               "price": 70,
               "kind": "food",
-              "description": "蕎麦の香りを楽しむ基本の一枚。",
+              "description": "冷たい蕎麦を一枚。麺はゆで上がりで約250g。",
               "recommendationGroup": "main",
               "id": "soba-showa-1-item-1",
               "recommended": false
@@ -823,7 +823,7 @@
               "name": "かけそば",
               "price": 60,
               "kind": "food",
-              "description": "出汁の香りが立つ温かい一杯。",
+              "description": "温かいだしをかけた蕎麦。麺はゆで上がりで約270g。",
               "recommendationGroup": "main",
               "id": "soba-showa-1-item-7",
               "recommended": false
@@ -832,7 +832,7 @@
               "name": "たぬきそば",
               "price": 80,
               "kind": "food",
-              "description": "揚げ玉のコクを楽しむ蕎麦。",
+              "description": "揚げ玉をのせた温かい蕎麦。麺はゆで上がりで約270g。",
               "recommendationGroup": "main",
               "id": "soba-showa-1-item-8",
               "recommended": false
@@ -841,7 +841,7 @@
               "name": "月見そば",
               "price": 100,
               "kind": "food",
-              "description": "卵を落としたやさしい味。",
+              "description": "温かい蕎麦に卵を一つ落とす。麺はゆで上がりで約260g。",
               "recommendationGroup": "main",
               "id": "soba-showa-1-item-9",
               "recommended": false
@@ -991,7 +991,7 @@
               "name": "もりそば",
               "price": 70,
               "kind": "food",
-              "description": "蕎麦の香りを楽しむ基本の一枚。",
+              "description": "冷たい蕎麦を一枚。麺はゆで上がりで約250g。",
               "recommendationGroup": "main",
               "id": "soba-showa-2-item-1",
               "recommended": false
@@ -1060,7 +1060,7 @@
               "name": "かけそば",
               "price": 60,
               "kind": "food",
-              "description": "出汁の香りが立つ温かい一杯。",
+              "description": "温かいだしをかけた蕎麦。麺はゆで上がりで約270g。",
               "recommendationGroup": "main",
               "id": "soba-showa-2-item-7",
               "recommended": false
@@ -1069,7 +1069,7 @@
               "name": "たぬきそば",
               "price": 80,
               "kind": "food",
-              "description": "揚げ玉のコクを楽しむ蕎麦。",
+              "description": "揚げ玉をのせた温かい蕎麦。麺はゆで上がりで約270g。",
               "recommendationGroup": "main",
               "id": "soba-showa-2-item-8",
               "recommended": false
@@ -1078,7 +1078,7 @@
               "name": "月見そば",
               "price": 100,
               "kind": "food",
-              "description": "卵を落としたやさしい味。",
+              "description": "温かい蕎麦に卵を一つ落とす。麺はゆで上がりで約260g。",
               "recommendationGroup": "main",
               "id": "soba-showa-2-item-9",
               "recommended": false
@@ -1228,7 +1228,7 @@
               "name": "もりそば",
               "price": 70,
               "kind": "food",
-              "description": "蕎麦の香りを楽しむ基本の一枚。",
+              "description": "冷たい蕎麦を一枚。麺はゆで上がりで約250g。",
               "recommendationGroup": "main",
               "id": "soba-showa-3-item-1",
               "recommended": false
@@ -1297,7 +1297,7 @@
               "name": "かけそば",
               "price": 60,
               "kind": "food",
-              "description": "出汁の香りが立つ温かい一杯。",
+              "description": "温かいだしをかけた蕎麦。麺はゆで上がりで約270g。",
               "recommendationGroup": "main",
               "id": "soba-showa-3-item-7",
               "recommended": false
@@ -1306,7 +1306,7 @@
               "name": "たぬきそば",
               "price": 80,
               "kind": "food",
-              "description": "揚げ玉のコクを楽しむ蕎麦。",
+              "description": "揚げ玉をのせた温かい蕎麦。麺はゆで上がりで約270g。",
               "recommendationGroup": "main",
               "id": "soba-showa-3-item-8",
               "recommended": false
@@ -1315,7 +1315,7 @@
               "name": "月見そば",
               "price": 100,
               "kind": "food",
-              "description": "卵を落としたやさしい味。",
+              "description": "温かい蕎麦に卵を一つ落とす。麺はゆで上がりで約260g。",
               "recommendationGroup": "main",
               "id": "soba-showa-3-item-9",
               "recommended": false

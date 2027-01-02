@@ -4,6 +4,8 @@ import type { Shop,ItemKind,MenuItem } from '../src/data/types.ts';
 const retailCategories=['supermarket','drugstore','convenience-store','hundred-yen','bookstore','used-books','stationery','florist','general-store','hardware','toy-store'];
 export function kindOf(shop:Shop,sectionIndex:number,item:MenuItem):ItemKind{
  const name=item.name;
+ if(shop.category==='cinema'&&shop.menuSections[sectionIndex]?.title==='入場券（窓口）')return 'fee';
+ if(shop.category==='cinema'&&name==='上映プログラム')return 'goods';
  if(shop.category==='curry'&&['ゆで卵','チーズ'].includes(name))return 'addon';
  if(shop.category==='udon'&&name==='温泉卵')return 'addon';
  if((shop.category==='cafe'&&name==='アールグレイ')||(shop.category==='pizza'&&name==='エスプレッソ'))return 'drink';

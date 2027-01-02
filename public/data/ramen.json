@@ -1438,7 +1438,7 @@
               "name": "醤油ラーメン",
               "price": 80,
               "kind": "food",
-              "description": "鶏ガラの澄んだスープと細縮れ麺。",
+              "description": "鶏ガラの澄んだスープに細い縮れ麺を合わせる。並はゆでる前の麺で約150g。",
               "recommendationGroup": "main",
               "id": "ramen-showa-1-item-1",
               "recommended": false
@@ -1583,7 +1583,7 @@
               "name": "麺大盛り",
               "price": 30,
               "kind": "addon",
-              "description": "麺を半玉分追加。",
+              "description": "麺一杯に半玉（ゆでる前で約75g）を足す追加料金。醤油ラーメンなら合計約225g。料理代は別。",
               "id": "ramen-showa-1-item-14",
               "recommended": false
             },
@@ -1670,7 +1670,7 @@
               "name": "醤油ラーメン",
               "price": 80,
               "kind": "food",
-              "description": "鶏ガラの澄んだスープと細縮れ麺。",
+              "description": "鶏ガラの澄んだスープに細い縮れ麺を合わせる。並はゆでる前の麺で約150g。",
               "recommendationGroup": "main",
               "id": "ramen-showa-2-item-1",
               "recommended": false
@@ -1815,7 +1815,7 @@
               "name": "麺大盛り",
               "price": 30,
               "kind": "addon",
-              "description": "麺を半玉分追加。",
+              "description": "麺一杯に半玉（ゆでる前で約75g）を足す追加料金。醤油ラーメンなら合計約225g。料理代は別。",
               "id": "ramen-showa-2-item-14",
               "recommended": false
             },
@@ -1902,7 +1902,7 @@
               "name": "醤油ラーメン",
               "price": 80,
               "kind": "food",
-              "description": "鶏ガラの澄んだスープと細縮れ麺。",
+              "description": "鶏ガラの澄んだスープに細い縮れ麺を合わせる。並はゆでる前の麺で約150g。",
               "recommendationGroup": "main",
               "id": "ramen-showa-3-item-1",
               "recommended": false
@@ -2048,7 +2048,7 @@
               "name": "麺大盛り",
               "price": 30,
               "kind": "addon",
-              "description": "麺を半玉分追加。",
+              "description": "麺一杯に半玉（ゆでる前で約75g）を足す追加料金。醤油ラーメンなら合計約225g。料理代は別。",
               "id": "ramen-showa-3-item-14",
               "recommended": false
             },
